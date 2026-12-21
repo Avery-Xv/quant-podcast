@@ -1,0 +1,3592 @@
+1
+00:00:00,080 --> 00:00:03,919
+Everybody claim they use AI, we use AI
+
+2
+00:00:02,639 --> 00:00:06,160
+like different people can mean different
+
+3
+00:00:03,919 --> 00:00:07,600
+things about AI. Data mining, pattern
+
+4
+00:00:06,160 --> 00:00:09,120
+recognition, history, repeated self
+
+5
+00:00:07,600 --> 00:00:11,360
+assumption is how traditional machine
+
+6
+00:00:09,120 --> 00:00:13,679
+learning works and because of that you
+
+7
+00:00:11,360 --> 00:00:15,679
+need a lot of manpower to help you find
+
+8
+00:00:13,679 --> 00:00:17,840
+diversified RFS. Some of the larger
+
+9
+00:00:15,679 --> 00:00:19,840
+firms they have like hundred thousand
+
+10
+00:00:17,840 --> 00:00:21,680
+researchers globally their edge rely on
+
+11
+00:00:19,840 --> 00:00:24,480
+exhausting human power to try to come up
+
+12
+00:00:21,680 --> 00:00:26,960
+with new office new ideas. I ask myself
+
+13
+00:00:24,480 --> 00:00:28,560
+what is my edge going to be? Am I going
+
+14
+00:00:26,960 --> 00:00:30,400
+to replicate the second generation Quan
+
+15
+00:00:28,560 --> 00:00:31,599
+business model or I'm going to build
+
+16
+00:00:30,400 --> 00:00:33,760
+something completely new?
+
+17
+00:00:31,599 --> 00:00:35,520
+>> My guest this week is Renee Yao. She
+
+18
+00:00:33,760 --> 00:00:37,600
+began her career at Citadel, then worked
+
+19
+00:00:35,520 --> 00:00:40,399
+at Millennium. Now she's the founder and
+
+20
+00:00:37,600 --> 00:00:42,719
+CIO of NeoB Capital, a quant hedge fund
+
+21
+00:00:40,399 --> 00:00:44,480
+with over $1 billion in AUM, focused on
+
+22
+00:00:42,719 --> 00:00:47,280
+using artificial intelligence strategies
+
+23
+00:00:44,480 --> 00:00:49,200
+to trade the markets. In 2020, Business
+
+24
+00:00:47,280 --> 00:00:51,280
+Insider declared Renee as among the
+
+25
+00:00:49,200 --> 00:00:51,840
+leaders transforming investing in North
+
+26
+00:00:51,280 --> 00:00:53,840
+America.
+
+27
+00:00:51,840 --> 00:00:55,600
+>> We're not relying on human power.
+
+28
+00:00:53,840 --> 00:00:57,920
+Instead our researchers are spending the
+
+29
+00:00:55,600 --> 00:00:59,760
+time to develop the latest version of
+
+30
+00:00:57,920 --> 00:01:01,359
+the AI system. So the system could
+
+31
+00:00:59,760 --> 00:01:03,840
+automatically come up with new ideas for
+
+32
+00:01:01,359 --> 00:01:06,240
+us. More resources means like a smart
+
+33
+00:01:03,840 --> 00:01:08,479
+resources. Perhaps we could ask Google
+
+34
+00:01:06,240 --> 00:01:12,200
+now with all the resources you have why
+
+35
+00:01:08,479 --> 00:01:12,200
+you haven't built TGPD.
+
+36
+00:01:14,880 --> 00:01:20,479
+Renee, thank you so much for doing this.
+
+37
+00:01:18,479 --> 00:01:22,880
+You came from China and now you're
+
+38
+00:01:20,479 --> 00:01:25,119
+running and you founded your own quant
+
+39
+00:01:22,880 --> 00:01:28,560
+hedge fund here in New York. That's a
+
+40
+00:01:25,119 --> 00:01:31,439
+pretty crazy story. How'd that happen?
+
+41
+00:01:28,560 --> 00:01:33,200
+>> Well, that's a good question. So, um, as
+
+42
+00:01:31,439 --> 00:01:35,040
+you can see, I was born in China and
+
+43
+00:01:33,200 --> 00:01:36,880
+when I was like four, five years old, I
+
+44
+00:01:35,040 --> 00:01:38,240
+went to visit my uncle who is the member
+
+45
+00:01:36,880 --> 00:01:40,640
+of the Chinese first generation
+
+46
+00:01:38,240 --> 00:01:42,000
+supercomputer research team member. So
+
+47
+00:01:40,640 --> 00:01:43,840
+when he showed me the giant
+
+48
+00:01:42,000 --> 00:01:47,119
+supercomputer almost the size of two
+
+49
+00:01:43,840 --> 00:01:49,200
+huge rooms that has set up my early
+
+50
+00:01:47,119 --> 00:01:52,399
+interest in hardco science like math and
+
+51
+00:01:49,200 --> 00:01:54,000
+computing science. Later I came to study
+
+52
+00:01:52,399 --> 00:01:57,920
+uh states and I study at Columbia
+
+53
+00:01:54,000 --> 00:02:01,600
+University. Same to you. Um and uh after
+
+54
+00:01:57,920 --> 00:02:04,320
+graduation I uh on my third year of my
+
+55
+00:02:01,600 --> 00:02:06,079
+PhD study I got a call from a recruiter
+
+56
+00:02:04,320 --> 00:02:08,160
+asking if I'm interested in talking to
+
+57
+00:02:06,079 --> 00:02:10,319
+one of the top hedge fund. So I asked
+
+58
+00:02:08,160 --> 00:02:13,599
+her which fund it is and she said it's
+
+59
+00:02:10,319 --> 00:02:15,040
+Citadel. So that was back in 2009.
+
+60
+00:02:13,599 --> 00:02:18,400
+So that's how I started my career on
+
+61
+00:02:15,040 --> 00:02:22,080
+Wall Street. After that I I joined
+
+62
+00:02:18,400 --> 00:02:26,080
+different firms um on Wall Street become
+
+63
+00:02:22,080 --> 00:02:28,800
+PM become a portfolio manager and then
+
+64
+00:02:26,080 --> 00:02:31,280
+in 2015 we launched the new wire.
+
+65
+00:02:28,800 --> 00:02:33,760
+>> It's ridiculous. I'm curious. U so what
+
+66
+00:02:31,280 --> 00:02:34,959
+year did you join Citadel again?
+
+67
+00:02:33,760 --> 00:02:37,040
+>> 2009.
+
+68
+00:02:34,959 --> 00:02:39,519
+>> 2009. So that was right after the
+
+69
+00:02:37,040 --> 00:02:41,200
+financial crisis. Now, famously, a lot
+
+70
+00:02:39,519 --> 00:02:43,440
+of hedge funds are down. I think Citadel
+
+71
+00:02:41,200 --> 00:02:45,120
+was down. And there's that story of Ken
+
+72
+00:02:43,440 --> 00:02:48,000
+Griffin. I don't know if it's I don't
+
+73
+00:02:45,120 --> 00:02:50,239
+know if he said this, but I recall him
+
+74
+00:02:48,000 --> 00:02:51,840
+saying that they were two like a couple
+
+75
+00:02:50,239 --> 00:02:53,519
+days away, a couple months away from
+
+76
+00:02:51,840 --> 00:02:56,160
+from going under and then things were
+
+77
+00:02:53,519 --> 00:02:59,920
+really bad. Um, what was it like joining
+
+78
+00:02:56,160 --> 00:03:01,920
+after a time like that? And what are
+
+79
+00:02:59,920 --> 00:03:03,760
+some of the things that they stress that
+
+80
+00:03:01,920 --> 00:03:06,159
+I guess what are the things that you
+
+81
+00:03:03,760 --> 00:03:10,879
+learned from them about risk management
+
+82
+00:03:06,159 --> 00:03:13,120
+that you've later applied to to Neo Ivy?
+
+83
+00:03:10,879 --> 00:03:15,920
+>> So that's a that's a good question. Yes,
+
+84
+00:03:13,120 --> 00:03:20,959
+that's definitely some very stress time
+
+85
+00:03:15,920 --> 00:03:23,519
+in the uh growth path of Citadel. Um so
+
+86
+00:03:20,959 --> 00:03:25,360
+the painful lesson that Congress learns
+
+87
+00:03:23,519 --> 00:03:28,480
+is they need to have a diversified
+
+88
+00:03:25,360 --> 00:03:32,319
+strategy. Um so that's what I learned as
+
+89
+00:03:28,480 --> 00:03:34,319
+well. So uh from Gordon K which is kind
+
+90
+00:03:32,319 --> 00:03:37,840
+of the bible of active portfolio
+
+91
+00:03:34,319 --> 00:03:39,840
+management you know that every manager
+
+92
+00:03:37,840 --> 00:03:42,879
+their performance can be evaluated into
+
+93
+00:03:39,840 --> 00:03:45,599
+three parts. Number one is what is your
+
+94
+00:03:42,879 --> 00:03:47,840
+edge number two is what is the breath of
+
+95
+00:03:45,599 --> 00:03:50,799
+your edge and number three is like what
+
+96
+00:03:47,840 --> 00:03:53,120
+is the constraint your edge. So the
+
+97
+00:03:50,799 --> 00:03:55,360
+breath of the edge basically talks about
+
+98
+00:03:53,120 --> 00:03:57,200
+diversification right if you have only
+
+99
+00:03:55,360 --> 00:03:59,760
+one strategy you're trading only one
+
+100
+00:03:57,200 --> 00:04:01,519
+region that's obviously make it less
+
+101
+00:03:59,760 --> 00:04:03,360
+resistant compared to if you have
+
+102
+00:04:01,519 --> 00:04:05,360
+multiple strategies different
+
+103
+00:04:03,360 --> 00:04:07,200
+frequencies different horizons and then
+
+104
+00:04:05,360 --> 00:04:09,840
+you're trading different regions so
+
+105
+00:04:07,200 --> 00:04:12,640
+that's the point of kind of diversifying
+
+106
+00:04:09,840 --> 00:04:14,159
+strategy and enhance the breadth of your
+
+107
+00:04:12,640 --> 00:04:15,760
+edge
+
+108
+00:04:14,159 --> 00:04:17,359
+>> now I'm curious about that so you've
+
+109
+00:04:15,760 --> 00:04:21,199
+talked about breadth of your edge and
+
+110
+00:04:17,359 --> 00:04:23,040
+and edge in general Um, so with regards
+
+111
+00:04:21,199 --> 00:04:25,199
+to breadth of your edge, obviously a Neo
+
+112
+00:04:23,040 --> 00:04:27,120
+Ivy, you're a much smaller team than,
+
+113
+00:04:25,199 --> 00:04:29,680
+you know, these large multi-managers or
+
+114
+00:04:27,120 --> 00:04:32,400
+these large systematic hedge funds. How
+
+115
+00:04:29,680 --> 00:04:35,360
+do you
+
+116
+00:04:32,400 --> 00:04:37,280
+use the resources you have to execute
+
+117
+00:04:35,360 --> 00:04:39,520
+multiple strategies and be fully
+
+118
+00:04:37,280 --> 00:04:41,520
+diversified when I guess you have a lot
+
+119
+00:04:39,520 --> 00:04:43,280
+less manpower to find all these
+
+120
+00:04:41,520 --> 00:04:46,080
+different, let's call them, you know,
+
+121
+00:04:43,280 --> 00:04:48,000
+independent sources of alpha?
+
+122
+00:04:46,080 --> 00:04:51,840
+>> That's a very good question. happy to
+
+123
+00:04:48,000 --> 00:04:53,840
+elaborate a bit more. So nowadays
+
+124
+00:04:51,840 --> 00:04:56,800
+artificial intelligence sort of become
+
+125
+00:04:53,840 --> 00:05:01,120
+the buzz word right everybody claim they
+
+126
+00:04:56,800 --> 00:05:02,240
+use AI we use AI and and however like
+
+127
+00:05:01,120 --> 00:05:06,080
+different people can mean different
+
+128
+00:05:02,240 --> 00:05:07,520
+things about AI right um so if you think
+
+129
+00:05:06,080 --> 00:05:08,960
+about the history of machine learning
+
+130
+00:05:07,520 --> 00:05:12,000
+machine learning is actually a very
+
+131
+00:05:08,960 --> 00:05:14,240
+broad subject just like math right it
+
+132
+00:05:12,000 --> 00:05:17,360
+can dates back to 1950s it's a very
+
+133
+00:05:14,240 --> 00:05:20,639
+elementary machine learning can be like
+
+134
+00:05:17,360 --> 00:05:25,199
+back in 1950s support vector random um
+
+135
+00:05:20,639 --> 00:05:27,520
+or like even like logistical regression
+
+136
+00:05:25,199 --> 00:05:29,440
+and later as the technology evolves
+
+137
+00:05:27,520 --> 00:05:31,919
+there's more sophisticated approach like
+
+138
+00:05:29,440 --> 00:05:34,560
+random forest artificial neural network
+
+139
+00:05:31,919 --> 00:05:37,120
+but all that approach this they fill the
+
+140
+00:05:34,560 --> 00:05:38,720
+same learning methodology which is
+
+141
+00:05:37,120 --> 00:05:41,039
+you're training the computer with a lot
+
+142
+00:05:38,720 --> 00:05:42,639
+of historic data and it hopes the model
+
+143
+00:05:41,039 --> 00:05:45,199
+will find some patterns in the historic
+
+144
+00:05:42,639 --> 00:05:47,039
+data and you hope the the same pattern
+
+145
+00:05:45,199 --> 00:05:50,160
+will still hold in the future. So that
+
+146
+00:05:47,039 --> 00:05:51,840
+kind of data mining patternation history
+
+147
+00:05:50,160 --> 00:05:53,360
+repeated self assumption is how
+
+148
+00:05:51,840 --> 00:05:55,840
+traditional quan traditional machine
+
+149
+00:05:53,360 --> 00:05:58,479
+learning works and because of that you
+
+150
+00:05:55,840 --> 00:06:01,039
+need a lot of manpower to help you find
+
+151
+00:05:58,479 --> 00:06:04,080
+diversified RFS right so that's why if
+
+152
+00:06:01,039 --> 00:06:06,080
+you look at some of the larger firms uh
+
+153
+00:06:04,080 --> 00:06:07,919
+we call second generation quirms you
+
+154
+00:06:06,080 --> 00:06:10,080
+will see they have like hundred thousand
+
+155
+00:06:07,919 --> 00:06:12,800
+researchers globally right in other
+
+156
+00:06:10,080 --> 00:06:16,639
+words they their edge rely on exhausting
+
+157
+00:06:12,800 --> 00:06:20,240
+human power to try to come up with new
+
+158
+00:06:16,639 --> 00:06:23,840
+So when we came out um I kind of asked
+
+159
+00:06:20,240 --> 00:06:25,440
+myself what is my edge going to be? Am I
+
+160
+00:06:23,840 --> 00:06:27,840
+going to replicate the second generation
+
+161
+00:06:25,440 --> 00:06:29,520
+quan business model where some somebody
+
+162
+00:06:27,840 --> 00:06:32,160
+else has already been doing for the past
+
+163
+00:06:29,520 --> 00:06:35,280
+20 years or I'm going to build something
+
+164
+00:06:32,160 --> 00:06:37,600
+completely new and so we decide to go to
+
+165
+00:06:35,280 --> 00:06:40,240
+the the second route which is we're
+
+166
+00:06:37,600 --> 00:06:42,319
+building a AI business model. Now the
+
+167
+00:06:40,240 --> 00:06:44,560
+difference of what we do versus the
+
+168
+00:06:42,319 --> 00:06:46,720
+second generation quality model is we're
+
+169
+00:06:44,560 --> 00:06:50,160
+not exist we're not relying on human
+
+170
+00:06:46,720 --> 00:06:53,840
+power because the difference between
+
+171
+00:06:50,160 --> 00:06:56,319
+modern AI um versus what we talk about
+
+172
+00:06:53,840 --> 00:06:59,039
+like historic uh traditional machine
+
+173
+00:06:56,319 --> 00:07:02,479
+learning is the model is supposed to
+
+174
+00:06:59,039 --> 00:07:04,319
+learn and adjust itself in real time.
+
+175
+00:07:02,479 --> 00:07:06,080
+It's like a human. That's why we call
+
+176
+00:07:04,319 --> 00:07:07,840
+that fish intelligence, right? Because
+
+177
+00:07:06,080 --> 00:07:10,080
+think about when you teach a newborn
+
+178
+00:07:07,840 --> 00:07:11,840
+baby how to eat, how to walk, you don't
+
+179
+00:07:10,080 --> 00:07:15,199
+throw the baby with millions of historic
+
+180
+00:07:11,840 --> 00:07:17,599
+data, right? Instead, you show the baby
+
+181
+00:07:15,199 --> 00:07:19,520
+some examples and going forward the baby
+
+182
+00:07:17,599 --> 00:07:22,560
+will learn through this analytical
+
+183
+00:07:19,520 --> 00:07:24,800
+thinking approach and that's how the AI
+
+184
+00:07:22,560 --> 00:07:27,680
+or learns and it's not a static model
+
+185
+00:07:24,800 --> 00:07:30,240
+anymore. It's a real time learning we
+
+186
+00:07:27,680 --> 00:07:33,440
+call self- evvolving model. So that's
+
+187
+00:07:30,240 --> 00:07:35,599
+why AI modern AI is superior compared to
+
+188
+00:07:33,440 --> 00:07:38,400
+traditional machine learning. So that's
+
+189
+00:07:35,599 --> 00:07:40,319
+the foundation of our business model. So
+
+190
+00:07:38,400 --> 00:07:42,000
+we're not trying to exhaust human power.
+
+191
+00:07:40,319 --> 00:07:44,639
+Instead, our researchers are spending
+
+192
+00:07:42,000 --> 00:07:46,880
+the time to develop the latest version
+
+193
+00:07:44,639 --> 00:07:48,319
+of the AI system so the system could
+
+194
+00:07:46,880 --> 00:07:51,120
+automatically come up with new offers,
+
+195
+00:07:48,319 --> 00:07:54,000
+new ideas for us. And now have you
+
+196
+00:07:51,120 --> 00:07:56,160
+noticed I guess more improve because you
+
+197
+00:07:54,000 --> 00:07:59,280
+know you've been at this for 10 years
+
+198
+00:07:56,160 --> 00:08:02,800
+and when you talk about you know you
+
+199
+00:07:59,280 --> 00:08:06,240
+know AI that improves itself um what
+
+200
+00:08:02,800 --> 00:08:08,160
+comes to my mind first is generative AI
+
+201
+00:08:06,240 --> 00:08:10,800
+with all these different transformers
+
+202
+00:08:08,160 --> 00:08:13,520
+because you know I guess when you're
+
+203
+00:08:10,800 --> 00:08:15,199
+taking in text data or at least I mean
+
+204
+00:08:13,520 --> 00:08:16,960
+just from from my mind I can I can
+
+205
+00:08:15,199 --> 00:08:18,720
+imagine let's call it a Grock or a
+
+206
+00:08:16,960 --> 00:08:20,479
+similar type of agent doing that but
+
+207
+00:08:18,720 --> 00:08:22,639
+you've been at this for for for over you
+
+208
+00:08:20,479 --> 00:08:26,639
+know for 10 years now or for for over
+
+209
+00:08:22,639 --> 00:08:28,560
+over that amount and so I'm curious what
+
+210
+00:08:26,639 --> 00:08:30,720
+you know now I understand if you can't
+
+211
+00:08:28,560 --> 00:08:34,000
+fully answer this but what type of
+
+212
+00:08:30,720 --> 00:08:36,000
+features do you I guess make the the
+
+213
+00:08:34,000 --> 00:08:37,599
+models the AI models that that you're
+
+214
+00:08:36,000 --> 00:08:40,320
+training what type of features do they
+
+215
+00:08:37,599 --> 00:08:43,440
+take in so they can continuously adapt
+
+216
+00:08:40,320 --> 00:08:45,360
+to to new market regimes
+
+217
+00:08:43,440 --> 00:08:47,839
+>> that's a very good question so the key
+
+218
+00:08:45,360 --> 00:08:50,640
+the key point here is you should let the
+
+219
+00:08:47,839 --> 00:08:53,120
+model identify the features themselves
+
+220
+00:08:50,640 --> 00:08:55,279
+instead of you as a human researcher
+
+221
+00:08:53,120 --> 00:08:57,680
+tell them which features you're going to
+
+222
+00:08:55,279 --> 00:08:59,200
+use. Like for example, traditional
+
+223
+00:08:57,680 --> 00:09:01,600
+machine learning also use features,
+
+224
+00:08:59,200 --> 00:09:05,200
+right? And the features they use are
+
+225
+00:09:01,600 --> 00:09:07,920
+mostly linear in nature and mostly only
+
+226
+00:09:05,200 --> 00:09:10,480
+associative in nature. Like for example,
+
+227
+00:09:07,920 --> 00:09:12,080
+if you if we want to use kind of a model
+
+228
+00:09:10,480 --> 00:09:14,399
+to forecast whether New York is going to
+
+229
+00:09:12,080 --> 00:09:16,320
+rain or not and we observe never rings,
+
+230
+00:09:14,399 --> 00:09:18,480
+my neighbor's grass gets wet. grass
+
+231
+00:09:16,320 --> 00:09:20,000
+getting wet and rain has a 100%
+
+232
+00:09:18,480 --> 00:09:21,519
+correlation. So your traditional model
+
+233
+00:09:20,000 --> 00:09:23,120
+will tell you, hey, this is a perfect
+
+234
+00:09:21,519 --> 00:09:25,519
+feature. Let's just use grass getting
+
+235
+00:09:23,120 --> 00:09:27,920
+wet to predict the ring, but we know
+
+236
+00:09:25,519 --> 00:09:30,880
+it's not causive, right? So in all our
+
+237
+00:09:27,920 --> 00:09:34,480
+AI algo, it actually won't use that. So
+
+238
+00:09:30,880 --> 00:09:37,680
+we're only looking at nonlinear ones and
+
+239
+00:09:34,480 --> 00:09:40,720
+we're only look at uh quitive one versus
+
+240
+00:09:37,680 --> 00:09:43,600
+associative ones.
+
+241
+00:09:40,720 --> 00:09:47,279
+>> Interesting. That's a that's a that's a
+
+242
+00:09:43,600 --> 00:09:50,000
+good analogy. So in summary, I guess
+
+243
+00:09:47,279 --> 00:09:53,040
+this is more this boils more down to the
+
+244
+00:09:50,000 --> 00:09:54,800
+business of Neo Ivy. What do you know
+
+245
+00:09:53,040 --> 00:09:57,760
+that the major hedge funds do because
+
+246
+00:09:54,800 --> 00:09:59,519
+what you've told me is um you know these
+
+247
+00:09:57,760 --> 00:10:02,160
+large you know the previous firms you
+
+248
+00:09:59,519 --> 00:10:04,000
+worked at they run let's call it a human
+
+249
+00:10:02,160 --> 00:10:06,240
+strategy. I mean obviously they run a
+
+250
+00:10:04,000 --> 00:10:08,399
+bunch of other strategies but really the
+
+251
+00:10:06,240 --> 00:10:09,839
+main operational strategy is you get the
+
+252
+00:10:08,399 --> 00:10:12,000
+highest you know the highest talent
+
+253
+00:10:09,839 --> 00:10:14,480
+people smartest people you give them all
+
+254
+00:10:12,000 --> 00:10:17,120
+this infrastructure um you give them you
+
+255
+00:10:14,480 --> 00:10:19,680
+know all the the this nice office and
+
+256
+00:10:17,120 --> 00:10:25,200
+the and and you tell them find alpha and
+
+257
+00:10:19,680 --> 00:10:26,399
+if you don't then you don't um and so
+
+258
+00:10:25,200 --> 00:10:28,880
+given that they have all these different
+
+259
+00:10:26,399 --> 00:10:30,800
+resources why can't they do the stuff
+
+260
+00:10:28,880 --> 00:10:34,000
+you do and what do you do that's that's
+
+261
+00:10:30,800 --> 00:10:34,000
+different what do you know that's
+
+262
+00:10:34,079 --> 00:10:37,920
+Uh that's a very good question. So
+
+263
+00:10:36,240 --> 00:10:41,040
+basically there are three barriers to
+
+264
+00:10:37,920 --> 00:10:42,640
+entry in this AI computation. The first
+
+265
+00:10:41,040 --> 00:10:44,720
+one is you need to have an in-depth
+
+266
+00:10:42,640 --> 00:10:46,079
+understanding of the difference versus
+
+267
+00:10:44,720 --> 00:10:50,000
+traditional machine learning versus
+
+268
+00:10:46,079 --> 00:10:52,480
+modern AI and that will actually get rid
+
+269
+00:10:50,000 --> 00:10:55,600
+of 80% of the competitors because most
+
+270
+00:10:52,480 --> 00:10:58,079
+people in their mind their AI is just
+
+271
+00:10:55,600 --> 00:11:00,079
+traditional machine learning. So the
+
+272
+00:10:58,079 --> 00:11:02,880
+in-depth understanding of how modern AI
+
+273
+00:11:00,079 --> 00:11:04,240
+works is the first bar tree. Now the
+
+274
+00:11:02,880 --> 00:11:06,880
+second bar tree is actually
+
+275
+00:11:04,240 --> 00:11:09,600
+infrastructure and what you've described
+
+276
+00:11:06,880 --> 00:11:11,600
+like a legacy firm with like 20 years of
+
+277
+00:11:09,600 --> 00:11:14,240
+infrastructure is actually not an
+
+278
+00:11:11,600 --> 00:11:16,079
+advantage. It's actually a disadvantage.
+
+279
+00:11:14,240 --> 00:11:17,680
+It's like a New York subway, right? When
+
+280
+00:11:16,079 --> 00:11:19,519
+you have a New York subway system which
+
+281
+00:11:17,680 --> 00:11:21,839
+was the most advanced 100 years ago
+
+282
+00:11:19,519 --> 00:11:23,440
+around the world. Nowadays, if you want
+
+283
+00:11:21,839 --> 00:11:26,000
+to build something new or want to
+
+284
+00:11:23,440 --> 00:11:27,440
+upgrade it, it actually costs even more
+
+285
+00:11:26,000 --> 00:11:29,839
+versus if you build something completely
+
+286
+00:11:27,440 --> 00:11:32,160
+brand new. So, think about the
+
+287
+00:11:29,839 --> 00:11:34,000
+infrastructure side.
+
+288
+00:11:32,160 --> 00:11:36,399
+The
+
+289
+00:11:34,000 --> 00:11:38,079
+10 years ago when we go to a computer
+
+290
+00:11:36,399 --> 00:11:40,399
+store, we say, "Hey, we want to buy a
+
+291
+00:11:38,079 --> 00:11:43,120
+laptop." Then the sales would tell us,
+
+292
+00:11:40,399 --> 00:11:44,560
+"Hey, I want to what about this duro
+
+293
+00:11:43,120 --> 00:11:48,079
+code? What about this quadcore
+
+294
+00:11:44,560 --> 00:11:51,360
+computer?" Right? And and that was the
+
+295
+00:11:48,079 --> 00:11:55,360
+latest technology back then. Nowadays
+
+296
+00:11:51,360 --> 00:11:57,680
+you not only have CPU, you also have
+
+297
+00:11:55,360 --> 00:11:59,279
+GPU, right? Like five years ago GPU was
+
+298
+00:11:57,680 --> 00:12:00,959
+just only used for graphic displays,
+
+299
+00:11:59,279 --> 00:12:03,360
+right? But now like look at how much
+
+300
+00:12:00,959 --> 00:12:04,640
+Nvidia is worth because of the were
+
+301
+00:12:03,360 --> 00:12:06,480
+successfully applying this into the
+
+302
+00:12:04,640 --> 00:12:09,680
+computational world and not to mention
+
+303
+00:12:06,480 --> 00:12:12,160
+all those latest hardware designed by
+
+304
+00:12:09,680 --> 00:12:14,240
+Google by different kind of universities
+
+305
+00:12:12,160 --> 00:12:16,880
+which were specifically used for AI
+
+306
+00:12:14,240 --> 00:12:18,959
+calculation all those things doesn't
+
+307
+00:12:16,880 --> 00:12:21,360
+exist 20 years ago.
+
+308
+00:12:18,959 --> 00:12:24,160
+So all infrastructure those Lexi firm
+
+309
+00:12:21,360 --> 00:12:26,480
+build the their entire infrastructure is
+
+310
+00:12:24,160 --> 00:12:28,320
+called sequential based infrastructure
+
+311
+00:12:26,480 --> 00:12:29,760
+which means they rely on purely CPU
+
+312
+00:12:28,320 --> 00:12:31,360
+machines and each machine has to wait
+
+313
+00:12:29,760 --> 00:12:33,279
+for the previous machine to finish doing
+
+314
+00:12:31,360 --> 00:12:34,800
+its own job in order to continue. So
+
+315
+00:12:33,279 --> 00:12:38,320
+like everything has to be sequential
+
+316
+00:12:34,800 --> 00:12:40,399
+way. Now the infrastructure we build is
+
+317
+00:12:38,320 --> 00:12:42,560
+called a parallel distributed computing
+
+318
+00:12:40,399 --> 00:12:45,040
+system which means everything is
+
+319
+00:12:42,560 --> 00:12:47,920
+parallel distributed and everything is
+
+320
+00:12:45,040 --> 00:12:51,440
+fully automatically um like parallel
+
+321
+00:12:47,920 --> 00:12:55,279
+distributed. So think about
+
+322
+00:12:51,440 --> 00:12:56,880
+the example of Renaissance building um
+
+323
+00:12:55,279 --> 00:13:00,160
+like their supercomputer their physical
+
+324
+00:12:56,880 --> 00:13:02,480
+supercomputer back in the 1990s and and
+
+325
+00:13:00,160 --> 00:13:04,800
+that was a very fast supercomputer back
+
+326
+00:13:02,480 --> 00:13:08,079
+then I think it almost compete with the
+
+327
+00:13:04,800 --> 00:13:09,839
+US Navy's supercomputer but nowadays
+
+328
+00:13:08,079 --> 00:13:12,720
+even they gave up that approach because
+
+329
+00:13:09,839 --> 00:13:16,000
+they know that's not a suspendable route
+
+330
+00:13:12,720 --> 00:13:18,720
+everybody's shift to the cloud right so
+
+331
+00:13:16,000 --> 00:13:20,720
+the fast ramen in the hardware space and
+
+332
+00:13:18,720 --> 00:13:22,880
+The ability to kind of integrate your
+
+333
+00:13:20,720 --> 00:13:24,480
+latest technology into your AI
+
+334
+00:13:22,880 --> 00:13:27,360
+simulation, how to build your
+
+335
+00:13:24,480 --> 00:13:29,920
+infrastructure is kind of another
+
+336
+00:13:27,360 --> 00:13:33,200
+barrier to entry.
+
+337
+00:13:29,920 --> 00:13:35,040
+Now the third one is the in-depth
+
+338
+00:13:33,200 --> 00:13:37,120
+understanding of portfolio constructions
+
+339
+00:13:35,040 --> 00:13:39,440
+like how do you evaluate risk, right?
+
+340
+00:13:37,120 --> 00:13:42,800
+What kind of returns you want to deliver
+
+341
+00:13:39,440 --> 00:13:44,240
+to investors. Now when we talk about
+
+342
+00:13:42,800 --> 00:13:46,399
+return, there are actually different
+
+343
+00:13:44,240 --> 00:13:49,680
+type of returns. For example, there's
+
+344
+00:13:46,399 --> 00:13:52,639
+total return and there's beta return,
+
+345
+00:13:49,680 --> 00:13:54,320
+which means you can just buy ISP, right?
+
+346
+00:13:52,639 --> 00:13:56,160
+Or you can just buy factors. You go
+
+347
+00:13:54,320 --> 00:13:58,560
+Vanguard and say I want to buy Vanguard
+
+348
+00:13:56,160 --> 00:14:00,800
+momentum. I want to buy Vanguard um
+
+349
+00:13:58,560 --> 00:14:03,199
+value. That's factor return or that's
+
+350
+00:14:00,800 --> 00:14:05,440
+beta return. And there's also like pure
+
+351
+00:14:03,199 --> 00:14:08,079
+alpha return, which means everything is
+
+352
+00:14:05,440 --> 00:14:10,800
+purely syncic. It's non-correlated with
+
+353
+00:14:08,079 --> 00:14:12,880
+everything else. And obviously compared
+
+354
+00:14:10,800 --> 00:14:15,440
+to three, the AR return is the most
+
+355
+00:14:12,880 --> 00:14:18,000
+scarcity and most valuable one.
+
+356
+00:14:15,440 --> 00:14:19,600
+However, most of people because they're
+
+357
+00:14:18,000 --> 00:14:21,279
+doing the same methodology, they're
+
+358
+00:14:19,600 --> 00:14:23,760
+using the same methodology traditional
+
+359
+00:14:21,279 --> 00:14:26,160
+shelling for the past 20 30 years. It
+
+360
+00:14:23,760 --> 00:14:29,279
+makes their ARVA
+
+361
+00:14:26,160 --> 00:14:31,839
+not unique, which makes them in the
+
+362
+00:14:29,279 --> 00:14:33,920
+business of crowded trades. So, they're
+
+363
+00:14:31,839 --> 00:14:35,920
+not in the idiosyncratic return
+
+364
+00:14:33,920 --> 00:14:38,480
+business. Instead, they're in the factor
+
+365
+00:14:35,920 --> 00:14:41,760
+in the crowded trade business.
+
+366
+00:14:38,480 --> 00:14:43,680
+So those three barriers entry are the
+
+367
+00:14:41,760 --> 00:14:45,839
+reasons why we haven't seen a lot of
+
+368
+00:14:43,680 --> 00:14:48,000
+successful stories in the space we are
+
+369
+00:14:45,839 --> 00:14:50,240
+in.
+
+370
+00:14:48,000 --> 00:14:52,480
+>> Fascinating. And what the third thing
+
+371
+00:14:50,240 --> 00:14:54,480
+you mentioned I find very interesting
+
+372
+00:14:52,480 --> 00:14:57,680
+cuz obviously
+
+373
+00:14:54,480 --> 00:14:59,600
+um you know whenever people talk I mean
+
+374
+00:14:57,680 --> 00:15:01,839
+when when there's the classic news
+
+375
+00:14:59,600 --> 00:15:04,000
+reporter asking uh let's say a hedge
+
+376
+00:15:01,839 --> 00:15:05,839
+fund manager or you know talking about
+
+377
+00:15:04,000 --> 00:15:08,800
+Citadel or Millennium and they say you
+
+378
+00:15:05,839 --> 00:15:11,920
+know the NASDAQ did 30% this year and
+
+379
+00:15:08,800 --> 00:15:13,519
+Citadel only did let's say 20%. or you
+
+380
+00:15:11,920 --> 00:15:16,079
+know like just this this little
+
+381
+00:15:13,519 --> 00:15:18,480
+discussion or debate. Well, you know the
+
+382
+00:15:16,079 --> 00:15:21,680
+the normal answer of let's say a guy in
+
+383
+00:15:18,480 --> 00:15:23,120
+finance is that okay yes but we're
+
+384
+00:15:21,680 --> 00:15:24,480
+independent of that. But you've
+
+385
+00:15:23,120 --> 00:15:26,160
+mentioned something very interesting
+
+386
+00:15:24,480 --> 00:15:28,079
+which is that you know maybe they are
+
+387
+00:15:26,160 --> 00:15:30,959
+independent of the movements in the
+
+388
+00:15:28,079 --> 00:15:33,760
+market but if all the big funds are
+
+389
+00:15:30,959 --> 00:15:36,160
+earning the same strategies you you're
+
+390
+00:15:33,760 --> 00:15:37,920
+not it's not really it's not exactly
+
+391
+00:15:36,160 --> 00:15:40,560
+free of risk because we've seen with the
+
+392
+00:15:37,920 --> 00:15:42,160
+quant quick in 07 that you know things
+
+393
+00:15:40,560 --> 00:15:45,360
+can get crowded and and things can go
+
+394
+00:15:42,160 --> 00:15:47,600
+wrong. Um one of the other things that I
+
+395
+00:15:45,360 --> 00:15:50,720
+am curious about that you did mention
+
+396
+00:15:47,600 --> 00:15:52,880
+albeit briefly is expertise and talent
+
+397
+00:15:50,720 --> 00:15:54,480
+because you mentioned three things. Um,
+
+398
+00:15:52,880 --> 00:15:58,720
+and the first thing you mentioned I
+
+399
+00:15:54,480 --> 00:16:00,399
+believe was that uh you at Neo Ivy or I
+
+400
+00:15:58,720 --> 00:16:02,160
+guess you know just any firm that
+
+401
+00:16:00,399 --> 00:16:03,600
+specializes in one thing and I you know
+
+402
+00:16:02,160 --> 00:16:05,680
+you're you're specializing in in
+
+403
+00:16:03,600 --> 00:16:07,839
+artificial intelligence for the market.
+
+404
+00:16:05,680 --> 00:16:10,639
+Um
+
+405
+00:16:07,839 --> 00:16:13,839
+so you said that
+
+406
+00:16:10,639 --> 00:16:16,000
+you have a talent advantage. Now for me
+
+407
+00:16:13,839 --> 00:16:17,839
+that that just sounds like I I find that
+
+408
+00:16:16,000 --> 00:16:20,240
+difficult to understand because these
+
+409
+00:16:17,839 --> 00:16:22,320
+guys have all the money surely that
+
+410
+00:16:20,240 --> 00:16:24,399
+means that with all the capital
+
+411
+00:16:22,320 --> 00:16:25,920
+concentrated I think their AUM are you
+
+412
+00:16:24,399 --> 00:16:28,720
+know in the tens of billions of dollars
+
+413
+00:16:25,920 --> 00:16:30,720
+and approaching a hundred
+
+414
+00:16:28,720 --> 00:16:32,880
+how can they not have a talent advantage
+
+415
+00:16:30,720 --> 00:16:36,000
+if they can just throw let's call it $50
+
+416
+00:16:32,880 --> 00:16:38,399
+million here at 10 million there at at
+
+417
+00:16:36,000 --> 00:16:39,920
+an AI researcher I' I'd love to hear it
+
+418
+00:16:38,399 --> 00:16:42,639
+from you.
+
+419
+00:16:39,920 --> 00:16:44,639
+>> Sure. I mean that's actually a very good
+
+420
+00:16:42,639 --> 00:16:47,120
+question perhaps we could ask a Google
+
+421
+00:16:44,639 --> 00:16:49,600
+now with all the resources we have why
+
+422
+00:16:47,120 --> 00:16:51,360
+you haven't built tpd
+
+423
+00:16:49,600 --> 00:16:54,160
+right
+
+424
+00:16:51,360 --> 00:16:57,920
+so sometimes yeah more resources doesn't
+
+425
+00:16:54,160 --> 00:17:02,639
+means like a smart resources
+
+426
+00:16:57,920 --> 00:17:04,240
+>> I see I see okay okay understood now I
+
+427
+00:17:02,639 --> 00:17:06,400
+want to gear our conversation more
+
+428
+00:17:04,240 --> 00:17:08,079
+towards you starting the business
+
+429
+00:17:06,400 --> 00:17:10,160
+because obviously you know you've been
+
+430
+00:17:08,079 --> 00:17:11,600
+at Citadel you've been at Millennium and
+
+431
+00:17:10,160 --> 00:17:13,039
+you've ran and you know you worked as a
+
+432
+00:17:11,600 --> 00:17:15,280
+quant researcher. You've seen the entire
+
+433
+00:17:13,039 --> 00:17:17,919
+pipeline like you know and then you you
+
+434
+00:17:15,280 --> 00:17:21,039
+ran your own book at Millennium and then
+
+435
+00:17:17,919 --> 00:17:22,640
+also at another prop trading firm.
+
+436
+00:17:21,039 --> 00:17:24,240
+What are some of the differences between
+
+437
+00:17:22,640 --> 00:17:26,240
+what you were doing there and actually
+
+438
+00:17:24,240 --> 00:17:29,600
+sending out and starting your own fund?
+
+439
+00:17:26,240 --> 00:17:33,840
+What what were the differences?
+
+440
+00:17:29,600 --> 00:17:36,160
+>> Sure. So I think the main difference are
+
+441
+00:17:33,840 --> 00:17:37,919
+what type of returns
+
+442
+00:17:36,160 --> 00:17:40,799
+uh we're trying to generate to to
+
+443
+00:17:37,919 --> 00:17:43,280
+investors like in those big firms
+
+444
+00:17:40,799 --> 00:17:45,679
+because of their size it makes them
+
+445
+00:17:43,280 --> 00:17:48,480
+impossible to try to focus on like pure
+
+446
+00:17:45,679 --> 00:17:50,240
+AR returns because AR has the most
+
+447
+00:17:48,480 --> 00:17:53,120
+scarcity in the entire market right you
+
+448
+00:17:50,240 --> 00:17:54,880
+you cannot just find like 50 billion or
+
+449
+00:17:53,120 --> 00:17:56,480
+500 billion of ARS in the market
+
+450
+00:17:54,880 --> 00:17:59,919
+majority of their returns actually comes
+
+451
+00:17:56,480 --> 00:18:03,280
+from a beta so those firms are forced
+
+452
+00:17:59,919 --> 00:18:05,200
+to kind of explore the the beta return
+
+453
+00:18:03,280 --> 00:18:10,400
+perspective and thus put them into the
+
+454
+00:18:05,200 --> 00:18:13,039
+crowd trade like business. Now for us
+
+455
+00:18:10,400 --> 00:18:16,640
+um because of our unique approach and
+
+456
+00:18:13,039 --> 00:18:18,720
+because of our um like limitation in
+
+457
+00:18:16,640 --> 00:18:21,039
+size right now it's actually an
+
+458
+00:18:18,720 --> 00:18:23,600
+advantage for us because every know
+
+459
+00:18:21,039 --> 00:18:25,679
+everyone knows that size is the element
+
+460
+00:18:23,600 --> 00:18:27,679
+of returns right if a strategy can run
+
+461
+00:18:25,679 --> 00:18:29,520
+successfully at 500 million it doesn't
+
+462
+00:18:27,679 --> 00:18:32,080
+mean it can run successfully at 500
+
+463
+00:18:29,520 --> 00:18:33,679
+billion right so size is the element of
+
+464
+00:18:32,080 --> 00:18:36,720
+returns now because we're still
+
+465
+00:18:33,679 --> 00:18:38,480
+relatively small that enables us to
+
+466
+00:18:36,720 --> 00:18:41,679
+harvest some of the most scarcity
+
+467
+00:18:38,480 --> 00:18:44,080
+returns in the in the market and and
+
+468
+00:18:41,679 --> 00:18:48,039
+thus really maintain over uh
+
+469
+00:18:44,080 --> 00:18:48,039
+independency and non-correlation.
+
+470
+00:18:48,400 --> 00:18:52,640
+>> Interesting. And so when you started,
+
+471
+00:18:50,720 --> 00:18:55,120
+how were you able to focus on that and
+
+472
+00:18:52,640 --> 00:18:56,559
+also building the business? Because I
+
+473
+00:18:55,120 --> 00:18:58,000
+imagine that when you're starting a
+
+474
+00:18:56,559 --> 00:18:59,600
+fund, you know, you're trying to raise
+
+475
+00:18:58,000 --> 00:19:01,360
+money and then you also have to build
+
+476
+00:18:59,600 --> 00:19:03,440
+all this infrastructure, then you also
+
+477
+00:19:01,360 --> 00:19:05,520
+have to hire all these people. Uh what
+
+478
+00:19:03,440 --> 00:19:09,200
+was that experience like?
+
+479
+00:19:05,520 --> 00:19:11,440
+It was definitely very busy like it's
+
+480
+00:19:09,200 --> 00:19:13,200
+never difficult to it's never easy to be
+
+481
+00:19:11,440 --> 00:19:16,960
+entrepreneur. I think we all understand
+
+482
+00:19:13,200 --> 00:19:18,880
+that. Um and running a business as a
+
+483
+00:19:16,960 --> 00:19:20,320
+hedge fund manager is different from
+
+484
+00:19:18,880 --> 00:19:22,720
+running a portfolio manager when you
+
+485
+00:19:20,320 --> 00:19:25,200
+work within a platform. So that is
+
+486
+00:19:22,720 --> 00:19:28,960
+something that uh I definitely learned
+
+487
+00:19:25,200 --> 00:19:32,240
+throughout the experience. Um and if I
+
+488
+00:19:28,960 --> 00:19:34,640
+have some kind of lesson to share with I
+
+489
+00:19:32,240 --> 00:19:36,480
+mean fellow entrepreneurs and so they
+
+490
+00:19:34,640 --> 00:19:39,280
+can kind of learn from my experience and
+
+491
+00:19:36,480 --> 00:19:41,679
+hopefully they will uh they don't need
+
+492
+00:19:39,280 --> 00:19:46,400
+to go so go through the same detour I
+
+493
+00:19:41,679 --> 00:19:48,480
+went through um is you have to kind of
+
+494
+00:19:46,400 --> 00:19:50,799
+learn to
+
+495
+00:19:48,480 --> 00:19:54,480
+um focus on the things that the most
+
+496
+00:19:50,799 --> 00:19:57,679
+important and just um allocate other
+
+497
+00:19:54,480 --> 00:19:59,360
+jobs to to different people like quite
+
+498
+00:19:57,679 --> 00:20:02,960
+often entrepreneur want to do everything
+
+499
+00:19:59,360 --> 00:20:06,160
+by themselves. Um and that will
+
+500
+00:20:02,960 --> 00:20:08,559
+obviously be a become a distraction for
+
+501
+00:20:06,160 --> 00:20:12,960
+the main focus where they should be. But
+
+502
+00:20:08,559 --> 00:20:15,600
+if you have ability to um or resources
+
+503
+00:20:12,960 --> 00:20:17,840
+to allocate the jobs into different
+
+504
+00:20:15,600 --> 00:20:19,120
+people and so that you could focus on
+
+505
+00:20:17,840 --> 00:20:22,480
+the things that are most important for
+
+506
+00:20:19,120 --> 00:20:24,400
+your business then that will be much
+
+507
+00:20:22,480 --> 00:20:28,720
+more efficient if you do everything by
+
+508
+00:20:24,400 --> 00:20:31,600
+yourself. What for you has been the
+
+509
+00:20:28,720 --> 00:20:33,200
+biggest constraint as a startup fund you
+
+510
+00:20:31,600 --> 00:20:35,280
+know back in you know a couple couple
+
+511
+00:20:33,200 --> 00:20:37,440
+years back what's been the biggest
+
+512
+00:20:35,280 --> 00:20:40,000
+challenge
+
+513
+00:20:37,440 --> 00:20:42,159
+I think for us specifically the
+
+514
+00:20:40,000 --> 00:20:46,159
+challenge is the sophisticate of the
+
+515
+00:20:42,159 --> 00:20:49,039
+model because quant traditionally has
+
+516
+00:20:46,159 --> 00:20:52,080
+this reputation of you know being a
+
+517
+00:20:49,039 --> 00:20:54,000
+black box so most of qu managers because
+
+518
+00:20:52,080 --> 00:20:55,679
+they're running simple crowded trades
+
+519
+00:20:54,000 --> 00:20:57,520
+like which is me rever very momentum
+
+520
+00:20:55,679 --> 00:20:59,200
+trades they don't like to explain what
+
+521
+00:20:57,520 --> 00:21:00,720
+they're doing of course if they say I'm
+
+522
+00:20:59,200 --> 00:21:02,240
+running momentum I'm running main
+
+523
+00:21:00,720 --> 00:21:04,640
+reverent trades nobody would hire them
+
+524
+00:21:02,240 --> 00:21:07,039
+right so so typically will say I run
+
+525
+00:21:04,640 --> 00:21:10,080
+black rocks I I I wouldn't able to tell
+
+526
+00:21:07,039 --> 00:21:11,840
+you how my model works and that kind of
+
+527
+00:21:10,080 --> 00:21:14,880
+shoot them back in the foot because the
+
+528
+00:21:11,840 --> 00:21:16,799
+investors need clarifications right and
+
+529
+00:21:14,880 --> 00:21:18,720
+like even for us like normal people we
+
+530
+00:21:16,799 --> 00:21:20,080
+want to if we want to buy something we
+
+531
+00:21:18,720 --> 00:21:21,679
+want to understand more of how this
+
+532
+00:21:20,080 --> 00:21:23,440
+thing works right if you buy a car you
+
+533
+00:21:21,679 --> 00:21:25,679
+want to try you want to see how it works
+
+534
+00:21:23,440 --> 00:21:28,799
+versus someone say hey just just go
+
+535
+00:21:25,679 --> 00:21:30,400
+ahead and buy and and don't ask. So that
+
+536
+00:21:28,799 --> 00:21:33,039
+has been kind of a stereotype when
+
+537
+00:21:30,400 --> 00:21:35,600
+people talk about quant managers and AI
+
+538
+00:21:33,039 --> 00:21:37,919
+is even more sophisticated than quant
+
+539
+00:21:35,600 --> 00:21:39,760
+right. So we this is a very
+
+540
+00:21:37,919 --> 00:21:42,640
+sophisticated strategy. So investors
+
+541
+00:21:39,760 --> 00:21:44,880
+aren't so familiar with right now of
+
+542
+00:21:42,640 --> 00:21:46,960
+course everybody says how powerful chat
+
+543
+00:21:44,880 --> 00:21:49,120
+is. So I I don't need to like explain
+
+544
+00:21:46,960 --> 00:21:51,280
+how powerful AI is. But 10 years ago
+
+545
+00:21:49,120 --> 00:21:54,080
+that wasn't the case. So I need to
+
+546
+00:21:51,280 --> 00:21:56,240
+explain why AI is superior.
+
+547
+00:21:54,080 --> 00:21:58,080
+and why we think this makes sense make
+
+548
+00:21:56,240 --> 00:22:00,559
+it better to apply it in the financial
+
+549
+00:21:58,080 --> 00:22:04,000
+market and that takes a long educational
+
+550
+00:22:00,559 --> 00:22:06,799
+process. So I think that was the biggest
+
+551
+00:22:04,000 --> 00:22:09,039
+kind of um constraints like specifically
+
+552
+00:22:06,799 --> 00:22:11,120
+for our model
+
+553
+00:22:09,039 --> 00:22:13,919
+>> and so how do you deal with that
+
+554
+00:22:11,120 --> 00:22:15,679
+sophistication uh when you know
+
+555
+00:22:13,919 --> 00:22:17,679
+artificial intelligence maybe not every
+
+556
+00:22:15,679 --> 00:22:20,240
+trade is fully interpretable maybe it's
+
+557
+00:22:17,679 --> 00:22:22,000
+difficult to understand or you know
+
+558
+00:22:20,240 --> 00:22:24,880
+maybe the regime is different like what
+
+559
+00:22:22,000 --> 00:22:28,320
+if you've trained your model on all this
+
+560
+00:22:24,880 --> 00:22:30,559
+data from let's call it before 2020 and
+
+561
+00:22:28,320 --> 00:22:32,320
+you know COVID hits and all of a sudden
+
+562
+00:22:30,559 --> 00:22:33,919
+all these retail guys are piling into
+
+563
+00:22:32,320 --> 00:22:36,640
+all these different stocks and just the
+
+564
+00:22:33,919 --> 00:22:38,480
+market's just shooting upwards
+
+565
+00:22:36,640 --> 00:22:40,559
+and maybe your models aren't used to
+
+566
+00:22:38,480 --> 00:22:43,200
+dealing with a period like that. What do
+
+567
+00:22:40,559 --> 00:22:46,159
+you do and how do you make decisions in
+
+568
+00:22:43,200 --> 00:22:48,799
+those I guess moments of uncertainty?
+
+569
+00:22:46,159 --> 00:22:50,799
+>> That's actually a great question. Um and
+
+570
+00:22:48,799 --> 00:22:52,559
+that's highlighting the difference
+
+571
+00:22:50,799 --> 00:22:54,720
+between how AI approach versus
+
+572
+00:22:52,559 --> 00:22:56,799
+traditional quant approach because like
+
+573
+00:22:54,720 --> 00:22:59,760
+you said I'm glad you mentioned co K co
+
+574
+00:22:56,799 --> 00:23:02,159
+that's really a perfect example to show
+
+575
+00:22:59,760 --> 00:23:04,400
+if a manager is using model AI or use a
+
+576
+00:23:02,159 --> 00:23:06,240
+traditional quant approach because if
+
+577
+00:23:04,400 --> 00:23:08,559
+you're using traditional quant approach
+
+578
+00:23:06,240 --> 00:23:10,799
+then like we described earlier your
+
+579
+00:23:08,559 --> 00:23:12,720
+learning methology is from historic data
+
+580
+00:23:10,799 --> 00:23:14,960
+right and you hope the history repeat
+
+581
+00:23:12,720 --> 00:23:16,559
+itself so unfortunately co is something
+
+582
+00:23:14,960 --> 00:23:18,640
+unprecedented so you don't have
+
+583
+00:23:16,559 --> 00:23:20,159
+something like that in the history and
+
+584
+00:23:18,640 --> 00:23:22,400
+so of course that posed a fundamental
+
+585
+00:23:20,159 --> 00:23:25,360
+challenge for for anyone who's trading
+
+586
+00:23:22,400 --> 00:23:27,919
+traditional qual approach. Now that's
+
+587
+00:23:25,360 --> 00:23:30,720
+why in March 2020 when the market was
+
+588
+00:23:27,919 --> 00:23:32,320
+crashing 30% in one month that was a
+
+589
+00:23:30,720 --> 00:23:35,919
+nightmare for a lot of the traditional
+
+590
+00:23:32,320 --> 00:23:37,360
+qual managers. Now for us the AI model
+
+591
+00:23:35,919 --> 00:23:38,799
+they're supposed to learn in real time
+
+592
+00:23:37,360 --> 00:23:39,919
+right they're not supposed to learn from
+
+593
+00:23:38,799 --> 00:23:41,520
+historical data they're supposed to
+
+594
+00:23:39,919 --> 00:23:44,559
+learn in real time just like our human
+
+595
+00:23:41,520 --> 00:23:47,360
+does. So our AI model will be able to
+
+596
+00:23:44,559 --> 00:23:49,440
+quickly adjust itself and update itself
+
+597
+00:23:47,360 --> 00:23:51,280
+accordingly. So that's why we not only
+
+598
+00:23:49,440 --> 00:23:53,840
+delivered good returns in March when the
+
+599
+00:23:51,280 --> 00:23:55,440
+market was huge off, we also delivered
+
+600
+00:23:53,840 --> 00:23:59,360
+good returns in April when the market
+
+601
+00:23:55,440 --> 00:24:02,480
+rebound. So that shows how smart AI or
+
+602
+00:23:59,360 --> 00:24:04,559
+is a self-involving or instead of a
+
+603
+00:24:02,480 --> 00:24:06,320
+static model.
+
+604
+00:24:04,559 --> 00:24:09,320
+>> Fascinating.
+
+605
+00:24:06,320 --> 00:24:09,320
+Um
+
+606
+00:24:10,080 --> 00:24:14,400
+I str you know I guess one of the things
+
+607
+00:24:12,720 --> 00:24:15,919
+that you've mentioned there over and
+
+608
+00:24:14,400 --> 00:24:17,520
+over again or something you mentioned
+
+609
+00:24:15,919 --> 00:24:19,760
+it's the traditional quant approach
+
+610
+00:24:17,520 --> 00:24:22,640
+versus the modern AI approach that you
+
+611
+00:24:19,760 --> 00:24:25,440
+guys have at NeoIV.
+
+612
+00:24:22,640 --> 00:24:27,120
+What are some of the modern tools that
+
+613
+00:24:25,440 --> 00:24:29,200
+you've been using? And if you can't
+
+614
+00:24:27,120 --> 00:24:30,640
+answer this, that's completely fair. But
+
+615
+00:24:29,200 --> 00:24:33,520
+what are some of the modern tools that
+
+616
+00:24:30,640 --> 00:24:35,600
+you've been using that you think um have
+
+617
+00:24:33,520 --> 00:24:38,000
+given you, you know, tons of value for
+
+618
+00:24:35,600 --> 00:24:39,919
+for the trades you've been putting on?
+
+619
+00:24:38,000 --> 00:24:42,400
+>> Well, there are tons of AI models out
+
+620
+00:24:39,919 --> 00:24:46,240
+there, right? Like we have like 10 years
+
+621
+00:24:42,400 --> 00:24:49,360
+ago, we have RN model, we have RSTN.
+
+622
+00:24:46,240 --> 00:24:51,520
+Nowadays, we have uh like the uh
+
+623
+00:24:49,360 --> 00:24:53,200
+transformer model. So I mean even the AI
+
+624
+00:24:51,520 --> 00:24:55,520
+itself has been going through like
+
+625
+00:24:53,200 --> 00:24:57,679
+versions of evol evolutions to make it
+
+626
+00:24:55,520 --> 00:24:59,440
+smarter more efficient right so use all
+
+627
+00:24:57,679 --> 00:25:01,279
+of that it all depends what kind of the
+
+628
+00:24:59,440 --> 00:25:03,679
+problem you're trying to solve and so
+
+629
+00:25:01,279 --> 00:25:06,240
+the AI model will automatically find the
+
+630
+00:25:03,679 --> 00:25:09,200
+proper uh like solutions for it instead
+
+631
+00:25:06,240 --> 00:25:10,799
+of say me sending researchers say hey
+
+632
+00:25:09,200 --> 00:25:14,159
+this problem we need to use transformer
+
+633
+00:25:10,799 --> 00:25:18,880
+model that's not how it works
+
+634
+00:25:14,159 --> 00:25:19,919
+>> interesting um I want to go back to you
+
+635
+00:25:18,880 --> 00:25:23,279
+starting
+
+636
+00:25:19,919 --> 00:25:24,880
+you know, the fund. Um, when you were,
+
+637
+00:25:23,279 --> 00:25:26,000
+you know, first getting started and I I
+
+638
+00:25:24,880 --> 00:25:28,240
+guess I want to hear more from the
+
+639
+00:25:26,000 --> 00:25:30,080
+infrastructure side. Did you build all
+
+640
+00:25:28,240 --> 00:25:32,000
+the infrastructure from scratch? Did you
+
+641
+00:25:30,080 --> 00:25:34,159
+consider, you know, I guess buying
+
+642
+00:25:32,000 --> 00:25:36,559
+infrastructure? Because when you I guess
+
+643
+00:25:34,159 --> 00:25:38,320
+when you transition from a prop from a
+
+644
+00:25:36,559 --> 00:25:41,200
+hedge fund like Citadel when you have
+
+645
+00:25:38,320 --> 00:25:43,200
+all these different tools, it can be
+
+646
+00:25:41,200 --> 00:25:44,880
+difficult to build up, you know, the
+
+647
+00:25:43,200 --> 00:25:46,000
+same level of infrastructure, you know,
+
+648
+00:25:44,880 --> 00:25:48,320
+as you mentioned, a better
+
+649
+00:25:46,000 --> 00:25:50,159
+infrastructure. Uh yeah, how was that
+
+650
+00:25:48,320 --> 00:25:52,720
+like?
+
+651
+00:25:50,159 --> 00:25:55,279
+>> Yeah. So that's exactly why we built our
+
+652
+00:25:52,720 --> 00:25:57,200
+own infrastructure from scratch because
+
+653
+00:25:55,279 --> 00:25:59,760
+they the old sequential based
+
+654
+00:25:57,200 --> 00:26:02,240
+infrastructure wasn't able to support
+
+655
+00:25:59,760 --> 00:26:04,559
+the sophisticated calculation needs of
+
+656
+00:26:02,240 --> 00:26:06,320
+modern AI. So that's why we actually
+
+657
+00:26:04,559 --> 00:26:07,840
+built this modern supercomputer like
+
+658
+00:26:06,320 --> 00:26:09,679
+infrastructure from scratch when we
+
+659
+00:26:07,840 --> 00:26:12,080
+launched and throughout the years we
+
+660
+00:26:09,679 --> 00:26:13,840
+gradually add more kind of
+
+661
+00:26:12,080 --> 00:26:16,159
+sophistication to it. Like for example
+
+662
+00:26:13,840 --> 00:26:18,720
+when we first built infrastructure was
+
+663
+00:26:16,159 --> 00:26:22,080
+just pure CPU based but then through the
+
+664
+00:26:18,720 --> 00:26:23,919
+years we added GPU we added TPU so now
+
+665
+00:26:22,080 --> 00:26:27,120
+it's a very sophisticated modern
+
+666
+00:26:23,919 --> 00:26:30,120
+supercomputer like infrastructure
+
+667
+00:26:27,120 --> 00:26:30,120
+>> awesome
+
+668
+00:26:30,400 --> 00:26:35,200
+your story is crazy you know you moved
+
+669
+00:26:32,799 --> 00:26:38,559
+from China to to America to the
+
+670
+00:26:35,200 --> 00:26:40,159
+statistics masters at at Colombia um and
+
+671
+00:26:38,559 --> 00:26:44,720
+then you're you're doing your PhD and
+
+672
+00:26:40,159 --> 00:26:46,880
+you got you got recruited by by Citadel.
+
+673
+00:26:44,720 --> 00:26:48,640
+We're going through a period of time in
+
+674
+00:26:46,880 --> 00:26:51,679
+the world today where there's so much
+
+675
+00:26:48,640 --> 00:26:53,200
+change and a lot of young people and you
+
+676
+00:26:51,679 --> 00:26:55,919
+know people I know that are very
+
+677
+00:26:53,200 --> 00:26:58,640
+intelligent from my undergrad that are
+
+678
+00:26:55,919 --> 00:26:59,840
+really struggling to to find jobs you
+
+679
+00:26:58,640 --> 00:27:01,760
+know they feel like even though they've
+
+680
+00:26:59,840 --> 00:27:03,360
+studied very hard even though they have
+
+681
+00:27:01,760 --> 00:27:04,880
+a skill set where they've you know
+
+682
+00:27:03,360 --> 00:27:06,159
+they've really worked hard to develop
+
+683
+00:27:04,880 --> 00:27:08,720
+maybe they're very good at technical
+
+684
+00:27:06,159 --> 00:27:11,760
+problem solving it feels like there just
+
+685
+00:27:08,720 --> 00:27:14,400
+aren't enough good jobs
+
+686
+00:27:11,760 --> 00:27:16,320
+for everyone and I guess it's only for
+
+687
+00:27:14,400 --> 00:27:18,400
+like the, you know, the exceptional
+
+688
+00:27:16,320 --> 00:27:20,400
+exceptional performers that that thrive.
+
+689
+00:27:18,400 --> 00:27:22,480
+I think we're living in a world today
+
+690
+00:27:20,400 --> 00:27:24,640
+that's that very much revolves around
+
+691
+00:27:22,480 --> 00:27:26,400
+power laws and winner take all where,
+
+692
+00:27:24,640 --> 00:27:28,080
+you know, the largest companies get
+
+693
+00:27:26,400 --> 00:27:29,760
+almost all the value and the top
+
+694
+00:27:28,080 --> 00:27:32,159
+individuals get almost all the
+
+695
+00:27:29,760 --> 00:27:34,320
+opportunity. What advice would you give
+
+696
+00:27:32,159 --> 00:27:36,960
+to someone who's maybe not there, maybe
+
+697
+00:27:34,320 --> 00:27:39,279
+they're smart, right? What advice would
+
+698
+00:27:36,960 --> 00:27:42,320
+you give to let's say the 70th
+
+699
+00:27:39,279 --> 00:27:45,919
+percentile math undergrad in the US or
+
+700
+00:27:42,320 --> 00:27:47,360
+UK or China or India or the Philippines?
+
+701
+00:27:45,919 --> 00:27:49,600
+What advice would you give to them? How
+
+702
+00:27:47,360 --> 00:27:52,720
+would you navigate trying to find
+
+703
+00:27:49,600 --> 00:27:54,080
+opportunity today?
+
+704
+00:27:52,720 --> 00:27:56,080
+>> Well, first of all, that's not
+
+705
+00:27:54,080 --> 00:27:59,840
+politically correct because according to
+
+706
+00:27:56,080 --> 00:28:02,720
+our president, we are the best uh best
+
+707
+00:27:59,840 --> 00:28:07,039
+uh history of best economy. So smart
+
+708
+00:28:02,720 --> 00:28:09,600
+tools can build. Anyway,
+
+709
+00:28:07,039 --> 00:28:12,480
+uh but I mean the the challenge has
+
+710
+00:28:09,600 --> 00:28:15,840
+always been there like even in like in
+
+711
+00:28:12,480 --> 00:28:17,440
+the in the when they when the period
+
+712
+00:28:15,840 --> 00:28:19,039
+when comics are good when the periods
+
+713
+00:28:17,440 --> 00:28:21,679
+when comics are bad I mean the challenge
+
+714
+00:28:19,039 --> 00:28:25,279
+has always been there right so what we
+
+715
+00:28:21,679 --> 00:28:27,120
+can control is first of all know what
+
+716
+00:28:25,279 --> 00:28:29,200
+you want to do right know what you want
+
+717
+00:28:27,120 --> 00:28:31,120
+to achieve do you want to be a quan do
+
+718
+00:28:29,200 --> 00:28:33,679
+you want to be a engineer do you want to
+
+719
+00:28:31,120 --> 00:28:34,799
+be a nurse a doctor first of all know
+
+720
+00:28:33,679 --> 00:28:37,679
+what you want to
+
+721
+00:28:34,799 --> 00:28:40,799
+And second, once you set up your goal,
+
+722
+00:28:37,679 --> 00:28:43,520
+you go for it, right? You you put all
+
+723
+00:28:40,799 --> 00:28:46,640
+your effort to realize your dream and
+
+724
+00:28:43,520 --> 00:28:50,159
+someday it will happen because all those
+
+725
+00:28:46,640 --> 00:28:52,559
+effort will accumulate
+
+726
+00:28:50,159 --> 00:28:55,520
+and will have and all your dreams will
+
+727
+00:28:52,559 --> 00:28:57,760
+come too one day.
+
+728
+00:28:55,520 --> 00:29:00,240
+>> Wonderful. I guess what I would say to
+
+729
+00:28:57,760 --> 00:29:02,559
+that is
+
+730
+00:29:00,240 --> 00:29:04,960
+what if my dream is to be like what if
+
+731
+00:29:02,559 --> 00:29:07,360
+my dream was to become a blacksmith just
+
+732
+00:29:04,960 --> 00:29:10,320
+before I guess factories were coming out
+
+733
+00:29:07,360 --> 00:29:13,520
+like what if my what I aspire to become
+
+734
+00:29:10,320 --> 00:29:14,880
+is not timed correctly for what the
+
+735
+00:29:13,520 --> 00:29:16,960
+market needs. So let's say I want to
+
+736
+00:29:14,880 --> 00:29:19,440
+become a consultant and we've all seen
+
+737
+00:29:16,960 --> 00:29:20,720
+the stories of consultants you know um
+
+738
+00:29:19,440 --> 00:29:24,399
+essentially getting ravaged. I think
+
+739
+00:29:20,720 --> 00:29:26,480
+junior jobs are down like 80%. I think I
+
+740
+00:29:24,399 --> 00:29:28,159
+heard that statistic from a friend of a
+
+741
+00:29:26,480 --> 00:29:30,880
+friend of mine who works at a consulting
+
+742
+00:29:28,159 --> 00:29:33,279
+firm in London. Um, and so what if what
+
+743
+00:29:30,880 --> 00:29:35,200
+if that's my goal? A goal like that that
+
+744
+00:29:33,279 --> 00:29:36,559
+just there's the number of opportunities
+
+745
+00:29:35,200 --> 00:29:38,960
+are just shrinking and the market for
+
+746
+00:29:36,559 --> 00:29:42,960
+that is dying. How would you navigate
+
+747
+00:29:38,960 --> 00:29:46,559
+that? Should we all aspire to become top
+
+748
+00:29:42,960 --> 00:29:50,399
+researchers at open AI or you know what
+
+749
+00:29:46,559 --> 00:29:53,360
+what do you think the world needs um
+
+750
+00:29:50,399 --> 00:29:55,520
+peop young people to do today? Well,
+
+751
+00:29:53,360 --> 00:29:57,679
+things are definitely changing today,
+
+752
+00:29:55,520 --> 00:30:00,240
+right? Like the the type of jobs, the
+
+753
+00:29:57,679 --> 00:30:02,880
+type of techniques, talents we need,
+
+754
+00:30:00,240 --> 00:30:05,039
+skill set we need today are definitely
+
+755
+00:30:02,880 --> 00:30:09,360
+different from the skill sets that we
+
+756
+00:30:05,039 --> 00:30:11,840
+need I mean 20, 30 years ago, right? So
+
+757
+00:30:09,360 --> 00:30:14,240
+like even for us as human, we need to
+
+758
+00:30:11,840 --> 00:30:16,640
+kind of learn to adapt to it, adjust to
+
+759
+00:30:14,240 --> 00:30:19,279
+it, right? Versus if you keep the same
+
+760
+00:30:16,640 --> 00:30:20,960
+drink for the past 200 years, right? If
+
+761
+00:30:19,279 --> 00:30:22,720
+you want to be a blacksmith 20 years ago
+
+762
+00:30:20,960 --> 00:30:25,279
+and today you still want to do that the
+
+763
+00:30:22,720 --> 00:30:27,760
+market is definitely changing. Um so
+
+764
+00:30:25,279 --> 00:30:29,840
+nowadays yes because of the challenging
+
+765
+00:30:27,760 --> 00:30:33,039
+in application of AI in all different
+
+766
+00:30:29,840 --> 00:30:35,279
+kind of fields there will be some jobs
+
+767
+00:30:33,039 --> 00:30:37,600
+that are at risk because the cost of
+
+768
+00:30:35,279 --> 00:30:40,000
+applying AI is much lower than hiring
+
+769
+00:30:37,600 --> 00:30:44,559
+like a human. So you need to adjust
+
+770
+00:30:40,000 --> 00:30:46,880
+yourself and ask yourself is my dream
+
+771
+00:30:44,559 --> 00:30:49,840
+in my best interest
+
+772
+00:30:46,880 --> 00:30:52,480
+right? So
+
+773
+00:30:49,840 --> 00:30:54,399
+once you kind of do the analysis that
+
+774
+00:30:52,480 --> 00:30:57,120
+way and you find a good answer for
+
+775
+00:30:54,399 --> 00:30:59,360
+yourself then you go for it
+
+776
+00:30:57,120 --> 00:31:00,960
+>> 100%. It's uh you know there's a lot of
+
+777
+00:30:59,360 --> 00:31:02,880
+risks now and a lot of things you can't
+
+778
+00:31:00,960 --> 00:31:07,360
+see. So, you know, I agree. You do have
+
+779
+00:31:02,880 --> 00:31:09,520
+to to reflect on that deeply
+
+780
+00:31:07,360 --> 00:31:13,520
+as part of what you do, you know, all
+
+781
+00:31:09,520 --> 00:31:15,279
+the time is at, you know, managing money
+
+782
+00:31:13,520 --> 00:31:16,559
+is you're taking calculated bets
+
+783
+00:31:15,279 --> 00:31:19,600
+essentially, right? You're you're always
+
+784
+00:31:16,559 --> 00:31:23,159
+having to make decisions. Um, without
+
+785
+00:31:19,600 --> 00:31:23,159
+all the information
+
+786
+00:31:24,480 --> 00:31:29,360
+have has has all this trading and
+
+787
+00:31:28,000 --> 00:31:32,960
+researching and thinking about the
+
+788
+00:31:29,360 --> 00:31:35,600
+markets, which is a very chaotic system,
+
+789
+00:31:32,960 --> 00:31:38,399
+has it taught you? Are there any lessons
+
+790
+00:31:35,600 --> 00:31:41,360
+that you found to be analogous to life
+
+791
+00:31:38,399 --> 00:31:42,880
+that you think the everyday person that
+
+792
+00:31:41,360 --> 00:31:45,200
+you think the average person can apply
+
+793
+00:31:42,880 --> 00:31:47,039
+those principles? do you that you think
+
+794
+00:31:45,200 --> 00:31:53,440
+the average person could apply to their
+
+795
+00:31:47,039 --> 00:31:56,399
+own life as principles? Uh yes I think
+
+796
+00:31:53,440 --> 00:31:58,880
+um for trading and and for anything else
+
+797
+00:31:56,399 --> 00:32:01,279
+I think it's very important that you set
+
+798
+00:31:58,880 --> 00:32:05,760
+up the rules or in other words you are
+
+799
+00:32:01,279 --> 00:32:08,159
+disciplined right if you want to do like
+
+800
+00:32:05,760 --> 00:32:11,279
+pure AI approach you want to deliver
+
+801
+00:32:08,159 --> 00:32:13,600
+pure for returns you stick to it right
+
+802
+00:32:11,279 --> 00:32:15,679
+because there will be times other things
+
+803
+00:32:13,600 --> 00:32:18,000
+are tempting to you like for example
+
+804
+00:32:15,679 --> 00:32:21,120
+when markets are one way up everybody
+
+805
+00:32:18,000 --> 00:32:23,840
+goes to the beta B beta bat right and of
+
+806
+00:32:21,120 --> 00:32:25,600
+course buying SP and sits here like for
+
+807
+00:32:23,840 --> 00:32:29,120
+example this year right buying NASA
+
+808
+00:32:25,600 --> 00:32:31,279
+NASDAQ as if you're gen 30% returns
+
+809
+00:32:29,120 --> 00:32:33,440
+versus like for all the effort you put
+
+810
+00:32:31,279 --> 00:32:35,039
+in you might not be able to be nod
+
+811
+00:32:33,440 --> 00:32:38,320
+sometimes you might question yourself am
+
+812
+00:32:35,039 --> 00:32:40,960
+I doing the right thing right but if you
+
+813
+00:32:38,320 --> 00:32:44,159
+are disciplined and you know what you're
+
+814
+00:32:40,960 --> 00:32:48,399
+trying to do and you stick to it and
+
+815
+00:32:44,159 --> 00:32:52,080
+that's a value that you provide
+
+816
+00:32:48,399 --> 00:32:53,519
+So that's kind of the lesson I learned.
+
+817
+00:32:52,080 --> 00:32:55,840
+>> Interesting.
+
+818
+00:32:53,519 --> 00:32:57,600
+>> Yeah, I I agree. And I think that
+
+819
+00:32:55,840 --> 00:33:01,039
+nowadays because there's so much noise
+
+820
+00:32:57,600 --> 00:33:04,720
+on social media, on YouTube, um like
+
+821
+00:33:01,039 --> 00:33:06,399
+let's say I was focused on becoming uh
+
+822
+00:33:04,720 --> 00:33:08,480
+let's say a quant, right? And then I see
+
+823
+00:33:06,399 --> 00:33:10,720
+all this AI research stuff. And then I
+
+824
+00:33:08,480 --> 00:33:14,000
+see these guys making money um you know
+
+825
+00:33:10,720 --> 00:33:16,720
+doing you know like make doing these
+
+826
+00:33:14,000 --> 00:33:18,240
+like businesses online you know using
+
+827
+00:33:16,720 --> 00:33:20,240
+automating processes for small
+
+828
+00:33:18,240 --> 00:33:22,159
+businesses. I think nowadays we're in a
+
+829
+00:33:20,240 --> 00:33:24,240
+period where there's so much noise that
+
+830
+00:33:22,159 --> 00:33:26,320
+it can get extremely extremely difficult
+
+831
+00:33:24,240 --> 00:33:29,600
+to stay focused and disciplined on one
+
+832
+00:33:26,320 --> 00:33:32,399
+thing. And I think I think Renee that
+
+833
+00:33:29,600 --> 00:33:34,480
+you are someone who clearly is very very
+
+834
+00:33:32,399 --> 00:33:36,399
+disciplined as staying focused on one
+
+835
+00:33:34,480 --> 00:33:37,840
+thing and doing it exceptionally well
+
+836
+00:33:36,399 --> 00:33:39,840
+without much noise. I mean I look at
+
+837
+00:33:37,840 --> 00:33:42,640
+your career you were you know you did
+
+838
+00:33:39,840 --> 00:33:44,640
+stats masters at Colombia and then and
+
+839
+00:33:42,640 --> 00:33:46,320
+then you know into a PhD and you very
+
+840
+00:33:44,640 --> 00:33:48,960
+much focus and applied that skill set at
+
+841
+00:33:46,320 --> 00:33:50,799
+Citadel and then at Millennium and then
+
+842
+00:33:48,960 --> 00:33:52,399
+started your own firm. So it's, you
+
+843
+00:33:50,799 --> 00:33:55,200
+know, I think you've approached things
+
+844
+00:33:52,399 --> 00:33:56,880
+with with with a lot of discipline and
+
+845
+00:33:55,200 --> 00:33:58,320
+you've never really veered, I mean, from
+
+846
+00:33:56,880 --> 00:34:00,000
+what I can tell, you haven't veered off
+
+847
+00:33:58,320 --> 00:34:02,559
+and said, "Hey, I want to, you know, I
+
+848
+00:34:00,000 --> 00:34:04,799
+want to start automating processes for
+
+849
+00:34:02,559 --> 00:34:06,799
+uh for for for a small business because
+
+850
+00:34:04,799 --> 00:34:08,720
+there's a lot of money there." And and I
+
+851
+00:34:06,799 --> 00:34:11,359
+think that nowadays it's just so easy to
+
+852
+00:34:08,720 --> 00:34:15,520
+get distracted um with with all these
+
+853
+00:34:11,359 --> 00:34:17,760
+different things. Have you had to, you
+
+854
+00:34:15,520 --> 00:34:19,760
+know, I'm sure you've had to say no to a
+
+855
+00:34:17,760 --> 00:34:22,079
+bunch of different opportunities. How do
+
+856
+00:34:19,760 --> 00:34:24,000
+you make sure that you're how do you
+
+857
+00:34:22,079 --> 00:34:25,919
+stay obsessed about the game you're
+
+858
+00:34:24,000 --> 00:34:28,480
+playing? Because obviously running a
+
+859
+00:34:25,919 --> 00:34:30,480
+fund is not always easy. I'm sure you're
+
+860
+00:34:28,480 --> 00:34:33,040
+down on some days you are something's
+
+861
+00:34:30,480 --> 00:34:34,879
+broken and there are tireless nights.
+
+862
+00:34:33,040 --> 00:34:37,119
+How have you maintained that obsession
+
+863
+00:34:34,879 --> 00:34:39,679
+and passion for for managing money and
+
+864
+00:34:37,119 --> 00:34:43,599
+and and trading?
+
+865
+00:34:39,679 --> 00:34:46,480
+>> So that all goes back to when you think
+
+866
+00:34:43,599 --> 00:34:48,399
+about what your goal should be, right?
+
+867
+00:34:46,480 --> 00:34:50,000
+So when you decide what you want to do,
+
+868
+00:34:48,399 --> 00:34:51,839
+you need to do a lot of research. You
+
+869
+00:34:50,000 --> 00:34:53,599
+need to think very carefully about what
+
+870
+00:34:51,839 --> 00:34:56,240
+I want to spend my time. And once you
+
+871
+00:34:53,599 --> 00:34:59,040
+decide your goal, you go for it. So
+
+872
+00:34:56,240 --> 00:35:01,359
+that's what I did. I have my passion AI.
+
+873
+00:34:59,040 --> 00:35:03,119
+I have strong beliefs that if I
+
+874
+00:35:01,359 --> 00:35:05,920
+successfully apply AI in financial
+
+875
+00:35:03,119 --> 00:35:09,440
+market, we will bring like a different
+
+876
+00:35:05,920 --> 00:35:10,560
+errand of how to do quant trading like
+
+877
+00:35:09,440 --> 00:35:12,240
+different from the second generation
+
+878
+00:35:10,560 --> 00:35:15,119
+quant. This is the third dimension quant
+
+879
+00:35:12,240 --> 00:35:17,920
+and everybody will will see that. So we
+
+880
+00:35:15,119 --> 00:35:19,839
+have um the strong belief of that
+
+881
+00:35:17,920 --> 00:35:22,320
+approach and so we've been putting our
+
+882
+00:35:19,839 --> 00:35:24,560
+effort into applying that into our
+
+883
+00:35:22,320 --> 00:35:26,320
+trading process and we've been doing
+
+884
+00:35:24,560 --> 00:35:29,200
+that for the past 10 years generating
+
+885
+00:35:26,320 --> 00:35:30,480
+really um uncorrelated returns compared
+
+886
+00:35:29,200 --> 00:35:32,800
+to all those traditional second
+
+887
+00:35:30,480 --> 00:35:35,119
+generation quantum funds. So that tells
+
+888
+00:35:32,800 --> 00:35:38,320
+something. So that's why I think
+
+889
+00:35:35,119 --> 00:35:41,440
+dedication is very important
+
+890
+00:35:38,320 --> 00:35:44,079
+um when you're pursuing your dream
+
+891
+00:35:41,440 --> 00:35:46,240
+>> 100%. And uh just I think that's a great
+
+892
+00:35:44,079 --> 00:35:47,680
+place to leave our conversation. Thank
+
+893
+00:35:46,240 --> 00:35:48,880
+you so much for taking the time to do
+
+894
+00:35:47,680 --> 00:35:51,119
+this interview, Rene. I really
+
+895
+00:35:48,880 --> 00:35:52,400
+appreciate it and I really love I mean I
+
+896
+00:35:51,119 --> 00:35:55,760
+love the lessons you shared about the
+
+897
+00:35:52,400 --> 00:35:59,400
+markets and about life. Thank you.
+
+898
+00:35:55,760 --> 00:35:59,400
+>> Thank you. My pleasure.
+

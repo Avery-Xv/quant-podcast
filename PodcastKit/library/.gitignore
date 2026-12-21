@@ -1,0 +1,5 @@
+# 字幕原件不入库（本仓沿三件套惯例：LECTURE-NOTES.zh.md / README.md / transcript.en.md）
+# 保留在本地以便重跑，不占仓库体积
+video.*.srt
+video.*.vtt
+video.mp4

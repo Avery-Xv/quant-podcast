@@ -1,0 +1,1122 @@
+{
+  "utc": "2026-12-21T02:57:48.993949+00:00",
+  "days": 60,
+  "minimum": 65,
+  "query": "quantitative investing podcast November December 2026",
+  "channels": {
+    "Flirting with Models": "UCIzEfh2ZvQ9odp8mui2pn6w",
+    "Odds on Open": "UC-IS3QJjWEsT9GyLkMP8lTg",
+    "The Alpha Exchange": "UC1rHV5tO1upxB2QaZ9D_lkg",
+    "Chat With Traders": "UCdnzT5Tl6pAkATOiDsPhqcg"
+  },
+  "errors": [],
+  "counts": {
+    "已收录": 11,
+    "候选": 8,
+    "时间窗外": 22,
+    "低于阈值": 23,
+    "短片或预告": 11
+  },
+  "items": [
+    {
+      "id": "3lwHdrqYU1E",
+      "title": "Ex-HRT Quant: Every Decision You Make Is a Bet",
+      "channel": "Odds on Open",
+      "published": "2026-12-17T15:06:56+00:00",
+      "score": 98,
+      "hits": {
+        "量价与微观结构": [
+          "hft",
+          "low-latency",
+          "market makers"
+        ],
+        "组合与风险": [
+          "factor exposure",
+          "factor exposures",
+          "risk management"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "0tkTutfc_gQ",
+      "title": "Ex-Goldman Oil Derivatives Trader: Every Trading Strategy Is Momentum or Mean Reversion",
+      "channel": "Odds on Open",
+      "published": "2026-10-29T14:24:20+00:00",
+      "score": 93,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market maker",
+          "market making",
+          "mean reversion",
+          "microstructure",
+          "momentum"
+        ],
+        "财务与选股": [
+          "balance sheet"
+        ],
+        "组合与风险": [
+          "drawdown",
+          "drawdowns",
+          "risk management"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "ebYPcpQfxmU",
+      "title": "Ex-Citadel MD: Equity Long-Short Is Dead in 3 Years",
+      "channel": "Odds on Open",
+      "published": "2026-11-26T15:00:02+00:00",
+      "score": 92,
+      "hits": {
+        "量价与微观结构": [
+          "momentum"
+        ],
+        "财务与选股": [
+          "earnings",
+          "fundamental",
+          "valuation"
+        ],
+        "组合与风险": [
+          "crowding",
+          "factor exposure",
+          "factor risk",
+          "portfolio construction",
+          "portfolio optimization",
+          "risk management"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "JcYT99SCwp0",
+      "title": "Ex-$6 Billion Fund Manager: You Can Be Right and Still Get Wiped Out",
+      "channel": "Odds on Open",
+      "published": "2026-11-12T15:00:44+00:00",
+      "score": 89,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency",
+          "market makers",
+          "momentum",
+          "statistical arbitrage"
+        ],
+        "组合与风险": [
+          "crowding",
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "EuoTg-wra24",
+      "title": "Ex-SIG Trader: “Volatility is amazing for market makers.”",
+      "channel": "Odds on Open",
+      "published": "2026-11-19T15:00:18+00:00",
+      "score": 78,
+      "hits": {
+        "量价与微观结构": [
+          "market maker",
+          "market makers",
+          "market making",
+          "microstructure",
+          "order flow"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "mfut6-Ak_o4",
+      "title": "Richard Falk-Wallace – Risk Models for the Front Office with Arcana (S8E1)",
+      "channel": "Flirting with Models",
+      "published": "2026-11-16T17:58:34+00:00",
+      "score": 75,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "组合与风险": [
+          "crowding",
+          "factor bet",
+          "factor bets",
+          "factor risk",
+          "portfolio construction",
+          "risk models"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "W8eV1aPf5Zk",
+      "title": "282: Jim Chanos, President & Founder, Chanos & Company L.P.",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-17T10:00:01+00:00",
+      "score": 74,
+      "hits": {
+        "财务与选股": [
+          "accounting",
+          "fundamental",
+          "profitability"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "hV3JWQAz8jw",
+      "title": "281: Samantha McLemore, Founder and CIO, Patient Capital",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-11T16:20:34+00:00",
+      "score": 66,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "组合与风险": [
+          "portfolio construction",
+          "tracking error"
+        ]
+      },
+      "state": "候选"
+    },
+    {
+      "id": "neLapYFcNoY",
+      "title": "Retail Trader vs. Hedge Fund Manager: Where Is the Real Alpha?",
+      "channel": "Odds on Open",
+      "published": "2026-09-24T14:00:27+00:00",
+      "score": 91,
+      "hits": {
+        "量价与微观结构": [
+          "microstructure"
+        ],
+        "模型训练": [
+          "backtests"
+        ],
+        "另类数据": [
+          "alternative data",
+          "llms",
+          "sentiment"
+        ],
+        "组合与风险": [
+          "crowding",
+          "drawdown",
+          "drawdowns",
+          "market-neutral",
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "n4JLDt9dqNw",
+      "title": "Ori Ben-Akiva - Preparing for the Next Quant Winter (S8E2)",
+      "channel": "Flirting with Models",
+      "published": "2026-12-14T13:11:10+00:00",
+      "score": 89,
+      "hits": {
+        "财务与选股": [
+          "quant equity",
+          "systematic equity"
+        ],
+        "组合与风险": [
+          "active extension",
+          "factor bets",
+          "factor exposure",
+          "market-neutral",
+          "quant winter",
+          "tracking error"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "byV7GtcQGww",
+      "title": "Stacie Mintz – Turning Qualitative Fundamentals into Quantitative Factors (S7E33)",
+      "channel": "Flirting with Models",
+      "published": "2026-08-03T04:00:26+00:00",
+      "score": 87,
+      "hits": {
+        "量价与微观结构": [
+          "momentum"
+        ],
+        "财务与选股": [
+          "fundamental",
+          "fundamentals",
+          "quant equity"
+        ],
+        "另类数据": [
+          "llms"
+        ],
+        "组合与风险": [
+          "risk model"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "S1r6Jpdeomk",
+      "title": "John Gu – Crypto Market Making & The Cold Start Problem (S7E30)",
+      "channel": "Flirting with Models",
+      "published": "2026-05-11T04:00:33+00:00",
+      "score": 86,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market maker",
+          "market makers",
+          "market making"
+        ],
+        "组合与风险": [
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "w__p7uL5Mtk",
+      "title": "Richard Craib - Crowd-Sourced Alpha with Numerai (S7E28)",
+      "channel": "Flirting with Models",
+      "published": "2026-02-23T12:35:08+00:00",
+      "score": 86,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "模型训练": [
+          "machine learning"
+        ],
+        "财务与选股": [
+          "valuation"
+        ],
+        "组合与风险": [
+          "drawdown",
+          "factor exposures",
+          "market-neutral",
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "sdBhXlC3Vxs",
+      "title": "Semiconductors Quant Trader: AI Is Good Enough to Beat the S&P 500",
+      "channel": "Odds on Open",
+      "published": "2026-09-17T14:00:36+00:00",
+      "score": 80,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market makers",
+          "market making",
+          "order flow"
+        ],
+        "组合与风险": [
+          "drawdown"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "Zi5_WrGMpVk",
+      "title": "Moritz Heiden & Moritz Seibert – Trend-Following Spreads (S7E25)",
+      "channel": "Flirting with Models",
+      "published": "2026-01-12T05:00:51+00:00",
+      "score": 80,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "模型训练": [
+          "overfitting"
+        ],
+        "财务与选股": [
+          "fundamentally"
+        ],
+        "另类数据": [
+          "alternative data"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "3u6qR5snViQ",
+      "title": "Jay Rajamony – Beyond Factors: Reimagining Quant Equity for the Modern Era (S7E23)",
+      "channel": "Flirting with Models",
+      "published": "2025-10-13T04:00:05+00:00",
+      "score": 77,
+      "hits": {
+        "财务与选股": [
+          "quant equity"
+        ],
+        "另类数据": [
+          "alternative data"
+        ],
+        "组合与风险": [
+          "crowding",
+          "factor exposures",
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "IAo9YK2zS-g",
+      "title": "Hedge Fund Manager Joseph Walsh: Always Play Weaker Players",
+      "channel": "Odds on Open",
+      "published": "2026-10-15T14:17:05+00:00",
+      "score": 76,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ],
+        "组合与风险": [
+          "drawdown",
+          "portfolio construction",
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "jtTl_QKxyq4",
+      "title": "Annanay Kapila – Perpetual Futures Everywhere and All the Time (S7E24)",
+      "channel": "Flirting with Models",
+      "published": "2025-12-29T05:00:53+00:00",
+      "score": 76,
+      "hits": {
+        "量价与微观结构": [
+          "high frequency",
+          "liquidity",
+          "microstructure"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "_5bYsyJUx68",
+      "title": "Lucas Schuermann - Swapping Out Perpetual Futures (S7E34)",
+      "channel": "Flirting with Models",
+      "published": "2026-09-14T04:00:14+00:00",
+      "score": 74,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market depth",
+          "market makers",
+          "order book"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "E-kC8n9Q1_E",
+      "title": "Ex-Lehman Trader: AI Won't Give You Edge",
+      "channel": "Odds on Open",
+      "published": "2026-10-01T14:00:35+00:00",
+      "score": 72,
+      "hits": {
+        "量价与微观结构": [
+          "microstructure"
+        ],
+        "模型训练": [
+          "backtesting"
+        ],
+        "另类数据": [
+          "llms"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "GiP_kNOJeXU",
+      "title": "Ben Wellington – Complex Feature Engineering at Two Sigma (S7E32)",
+      "channel": "Flirting with Models",
+      "published": "2026-07-06T04:00:34+00:00",
+      "score": 72,
+      "hits": {
+        "模型训练": [
+          "feature engineering",
+          "overfitting"
+        ],
+        "另类数据": [
+          "llms",
+          "nlp"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "ANbO-i3-GxY",
+      "title": "The Man Who Introduced Candlestick Charting to the West · Steve Nison",
+      "channel": "Chat With Traders",
+      "published": "2026-09-16T15:00:18+00:00",
+      "score": 68,
+      "hits": {
+        "量价与微观结构": [
+          "market makers",
+          "price action"
+        ],
+        "财务与选股": [
+          "fundamentally"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "NaedQNXRTjw",
+      "title": "Why Technical Analysis is Just Retail Noise · Paul Scott",
+      "channel": "Chat With Traders",
+      "published": "2026-07-24T01:00:02+00:00",
+      "score": 68,
+      "hits": {
+        "量价与微观结构": [
+          "momentum",
+          "order flow"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "RgiRLCsZKUw",
+      "title": "Hedge Fund Manager David Orr: Investing is 99% Talent",
+      "channel": "Odds on Open",
+      "published": "2026-10-22T14:00:37+00:00",
+      "score": 66,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency",
+          "momentum"
+        ],
+        "组合与风险": [
+          "portfolio construction"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "0e71aLRKsbg",
+      "title": "Ruslan Fakhrutdinov – Extended Exchange and Vault Tokenization (S7E27)",
+      "channel": "Flirting with Models",
+      "published": "2026-02-17T05:00:03+00:00",
+      "score": 66,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market making"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "3vlFMLuH-oM",
+      "title": "Why Your Trading Strategy Might Be Wrong for You · Alex Temiz and Bao Nguyen",
+      "channel": "Chat With Traders",
+      "published": "2026-10-28T15:00:30+00:00",
+      "score": 64,
+      "hits": {
+        "量价与微观结构": [
+          "momentum"
+        ],
+        "财务与选股": [
+          "stock selection"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "UWDFkMaJXNw",
+      "title": "How Top Prop Traders Find and Scale Their Edge · Jeff Holden",
+      "channel": "Chat With Traders",
+      "published": "2026-09-02T15:00:22+00:00",
+      "score": 64,
+      "hits": {
+        "量价与微观结构": [
+          "price action"
+        ],
+        "财务与选股": [
+          "profitability"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "JirKNhEYg2s",
+      "title": "Ex-FINRA Regulator Reveals How to Spot Toxic Dilution Before a Stock Dumps · Justin Hibbard",
+      "channel": "Chat With Traders",
+      "published": "2026-12-09T16:00:19+00:00",
+      "score": 63,
+      "hits": {
+        "模型训练": [
+          "machine learning"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "LT8DKDQTzuU",
+      "title": "The 3 Timeless Rules Shared by 100 Years of Market Wizards · Jack Schwager & George Coyle",
+      "channel": "Chat With Traders",
+      "published": "2026-06-10T15:00:13+00:00",
+      "score": 62,
+      "hits": {
+        "财务与选股": [
+          "fundamental",
+          "fundamentals"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "NfRclVW-4p4",
+      "title": "Enron Scandal: Standards-Based vs. Rules-Based Accounting #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-17T17:06:06+00:00",
+      "score": 58,
+      "hits": {
+        "财务与选股": [
+          "accounting"
+        ]
+      },
+      "state": "短片或预告"
+    },
+    {
+      "id": "3mVzznXgkCo",
+      "title": "I Was the Algorithm Before Algorithms Then I Had to Start Over · Scott Pulcini",
+      "channel": "Chat With Traders",
+      "published": "2026-11-11T16:00:15+00:00",
+      "score": 58,
+      "hits": {
+        "量价与微观结构": [
+          "order flow"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "ikAjscBhPd8",
+      "title": "Short Selling Psychology: Why Great Shorts Think Differently #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-17T17:02:10+00:00",
+      "score": 57,
+      "hits": {
+        "另类数据": [
+          "sentiment"
+        ]
+      },
+      "state": "短片或预告"
+    },
+    {
+      "id": "57EgAdqUG6o",
+      "title": "What $450M Portfolio Manager Learned From Paul Tudor Jones · Andrew Perry",
+      "channel": "Chat With Traders",
+      "published": "2026-10-14T15:00:09+00:00",
+      "score": 56,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "ioYJthseLgk",
+      "title": "Philip & Allan Maymin – Compounding Through Risk, Not Return (S7E35)",
+      "channel": "Flirting with Models",
+      "published": "2026-10-12T04:00:20+00:00",
+      "score": 56,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency"
+        ],
+        "组合与风险": [
+          "drawdowns"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "bIi6YzPt9bE",
+      "title": "How a 50-Year Veteran Thinks About Risk Management · Peter Brandt",
+      "channel": "Chat With Traders",
+      "published": "2026-08-05T15:00:20+00:00",
+      "score": 56,
+      "hits": {
+        "量价与微观结构": [
+          "price action"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "CF8WNfKX0sw",
+      "title": "Hedge Fund Manager Alix Pasquet: How to Build Sustainable Edge",
+      "channel": "Odds on Open",
+      "published": "2026-09-10T14:00:39+00:00",
+      "score": 55,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "另类数据": [
+          "alt data"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "YskGZx_b7tY",
+      "title": "From Skid Row Showers to Short Selling Master · David Capablanca",
+      "channel": "Chat With Traders",
+      "published": "2026-07-08T15:00:27+00:00",
+      "score": 54,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "A1EvrpyWtB4",
+      "title": "Macro Hedge Fund Manager Alf Peccatiello: Don't Start a Hedge Fund",
+      "channel": "Odds on Open",
+      "published": "2026-12-10T15:00:11+00:00",
+      "score": 52,
+      "hits": {
+        "组合与风险": [
+          "drawdown"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "8QNBS-sadLE",
+      "title": "Peter Hecht – Portable Alpha: Solving the Funding Problem of Alternatives (S7E31)",
+      "channel": "Flirting with Models",
+      "published": "2026-06-29T04:00:02+00:00",
+      "score": 52,
+      "hits": {
+        "组合与风险": [
+          "risk management",
+          "tracking error"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "NZbQdnNcrKI",
+      "title": "The Psychology of Losing: Why Winners Add & Losers Hope · Tom Hougaard & David Capablanca",
+      "channel": "Chat With Traders",
+      "published": "2026-11-25T16:00:34+00:00",
+      "score": 51,
+      "hits": {
+        "财务与选股": [
+          "fundamentally"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "b9eWDKXB5e4",
+      "title": "Ex-Millenium Quant: It's Never Been Easier to Start a Hedge Fund",
+      "channel": "Odds on Open",
+      "published": "2026-12-03T15:00:20+00:00",
+      "score": 49,
+      "hits": {
+        "组合与风险": [
+          "crowding"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "POjrhBV6fyA",
+      "title": "This Market Wizard Only Had 5 Losing Months in 14 Years... Here's How · Jason Berry",
+      "channel": "Chat With Traders",
+      "published": "2026-06-24T15:00:11+00:00",
+      "score": 49,
+      "hits": {
+        "模型训练": [
+          "machine learning"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "IJSg-SrMj18",
+      "title": "Faheem Osman – Commodity QIS: An Under-Appreciated Source of Systematic Returns? (S7E29)",
+      "channel": "Flirting with Models",
+      "published": "2026-04-06T04:00:30+00:00",
+      "score": 49,
+      "hits": {
+        "模型训练": [
+          "overfitting"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "B3EG2k6G29M",
+      "title": "Angana Jacob - Data as the True Competitive Moat (S7E26)",
+      "channel": "Flirting with Models",
+      "published": "2026-02-09T05:00:23+00:00",
+      "score": 49,
+      "hits": {
+        "模型训练": [
+          "backtests"
+        ]
+      },
+      "state": "已收录"
+    },
+    {
+      "id": "C-A9VKh1Uyk",
+      "title": "Welcome to Gas Vegas: Commodities Trading From First Principles With Ex-Goldman Commodities Trader",
+      "channel": "Odds on Open",
+      "published": "2026-11-05T15:00:19+00:00",
+      "score": 48,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ]
+      },
+      "state": "低于阈值"
+    },
+    {
+      "id": "6lyl7flPOOU",
+      "title": "Why Defense, Not Offense, Makes You a Profitable Trader · Tim Furey",
+      "channel": "Chat With Traders",
+      "published": "2026-09-30T15:00:37+00:00",
+      "score": 46,
+      "hits": {
+        "组合与风险": [
+          "risk management"
+        ]
+      },
+      "state": "时间窗外"
+    },
+    {
+      "id": "BBZ1_4_9bso",
+      "title": "I've Been Investing for 40 Years. Here's Why I'm Buying Now.",
+      "channel": "Ken McElroy Podcast",
+      "published": "2026-12-20T12:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "5pOwpbfyCxM",
+      "title": "'Everything Collapses’, Yields Explode: Peter Schiff's 2027 Outlook",
+      "channel": "David Lin ",
+      "published": "2026-12-19T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "sAKwrrfUFAA",
+      "title": "AI in Investment: Why Domain Expertise Matters #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-18T16:51:56+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "wjqzYCLhG5o",
+      "title": "Scaling Too Fast? Build the Business Before It Breaks #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-18T16:51:42+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "2do-czwOaAg",
+      "title": "The Fraud Cycle: Why Bigger Booms Bring More Wrongdoing #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-17T16:56:46+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "xyh1rvW6Jwc",
+      "title": "What's next for quant investing? New data, new insights, new opportunities – Gilbert Haddad",
+      "channel": "Fidelity Canada",
+      "published": "2026-12-17T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "QMOhdTqTUvk",
+      "title": "Jim Chanos Joins Alpha Exchange | Exclusive First Look",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-16T21:03:06+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "nlrMFaDWZ7I",
+      "title": "Concentrated Portfolio Risk: How 35–45 Stocks Balance Returns #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-16T15:17:26+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "pg_5HiJtXTs",
+      "title": "QXO Stock: Buffett’s Basket Strategy and the Downside Risk #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-16T15:09:41+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "awnABtmIOJk",
+      "title": "Digital Asset Signals: The DVIO Index | 27 Nov 2026",
+      "channel": "Andrew Forson TEP MBA",
+      "published": "2026-12-12T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "JVeizHHtLFk",
+      "title": "Why a Few Stocks Drive Nearly All Market Returns #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-11T18:19:05+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "ACFtjLzrp4A",
+      "title": "Why a Few Stocks Drive Most Market Returns",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-11T18:18:33+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "eJ3ujlVlI4w",
+      "title": "The Macro Outlook: What Comes Next? - ITC Conference 2026",
+      "channel": "Benjamin Cowen and 4 more",
+      "published": "2026-12-10T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "FRtcgm7XH0o",
+      "title": "Finding investment opportunities in data – Dimitri Curtil and Emma Zohner",
+      "channel": "Fidelity Canada",
+      "published": "2026-12-09T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "PvSTIy3ppos",
+      "title": "Why Your Mutual Fund Returns May Not Match The Nifty: Quant MF CIO's Investment Strategy For 2026",
+      "channel": "NDTV Profit",
+      "published": "2026-12-08T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "dzSxTZmgQJ0",
+      "title": "Has the Stock Market Stabilized for a Santa Rally in December 2026?",
+      "channel": "Viking Finance",
+      "published": "2026-12-07T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "hMA66FqdocM",
+      "title": "November Month End",
+      "channel": "The Macro Dirt Podcast",
+      "published": "2026-12-07T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "UemXjDXOMuk",
+      "title": "S&P 500 Touches the 200-Day. Is the Rally for Real? | CHART THIS",
+      "channel": "Market Misbehavior with Dave Keller, CMT",
+      "published": "2026-12-07T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "vnsVi_3y6yk",
+      "title": "Santa Rally Ahead? A Top Quant’s 3 Stocks to Buy Now",
+      "channel": "TheStreet",
+      "published": "2026-12-07T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "qP6OXLOx0Go",
+      "title": "Buffet...A Value Investor in Vega, Too!",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-03T17:33:31+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "H8RllMPJ-C0",
+      "title": "NVIDIA’s $2 Trillion Slide: Is the AI Boom Slowing Down? #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-02T19:00:28+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "eQn1KcQDTfM",
+      "title": "Is NVIDIA’s AI Empire Sitting on a Financial Time Bomb? #shorts",
+      "channel": "The Alpha Exchange",
+      "published": "2026-12-02T18:51:56+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "短片或预告"
+    },
+    {
+      "id": "bcucYL5-4bA",
+      "title": "Meta Stock (META) AI Commerce Meets the CapEx Test | Nov 27, 2026",
+      "channel": "Investing Talk Podcast - Daily Stock Analysis",
+      "published": "2026-11-30T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "S7ivkDvgTaY",
+      "title": "What's Working in the 2026 Stock Market: Autumn Update",
+      "channel": "PensionCraft",
+      "published": "2026-11-21T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "QROoS9b-RWc",
+      "title": "Don't Ignore These 4 Investment Opportunities in This Market Correction | Rahul Jain",
+      "channel": "Rahul Jain",
+      "published": "2026-11-21T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "低于阈值"
+    },
+    {
+      "id": "c3-j5E9F4OA",
+      "title": "Ex-Goldman MD: \"Credit Markets Move in Step Functions\"",
+      "channel": "Odds on Open",
+      "published": "2026-10-08T14:00:10+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "时间窗外"
+    },
+    {
+      "id": "i5dUXg_t1nw",
+      "title": "From Chicago Pit Trader to Robinhood Exec · Steve Quirk",
+      "channel": "Chat With Traders",
+      "published": "2026-08-19T15:00:19+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "时间窗外"
+    },
+    {
+      "id": "fIFLGyjzIDA",
+      "title": "The Hard Truths of a 50 Year Trading Career · Peter Robbins",
+      "channel": "Chat With Traders",
+      "published": "2026-05-27T15:00:34+00:00",
+      "score": 0,
+      "hits": {},
+      "state": "时间窗外"
+    },
+    {
+      "id": "EB4ZbSq5zLg",
+      "title": "Fiscal & Monetary Madness To Blow Up Bonds, Stocks & Housing In 2026? | Michael Pento",
+      "channel": "Explosion Of Laughter",
+      "published": "2026-02-21T00:00:00+00:00",
+      "approximate": true,
+      "score": 0,
+      "hits": {},
+      "state": "时间窗外"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "type": "research-only",
+  "episode_id": "mfut6-Ak_o4",
+  "created": "2026-12-21",
+  "research_checked": true,
+  "full_translation_complete": false,
+  "backtested": false,
+  "files": {
+    "INDEX.md": {
+      "bytes": 23257,
+      "sha256": "dcfc564a8090a4250a0362dc3c0ab0585e1697442d5555d782e93dc984d1bbcc"
+    },
+    "RESEARCH.md": {
+      "bytes": 5360,
+      "sha256": "3b1a6be668975511bf1833533f5c85e34c9f5a1a0e79c6b401d1bfeaeeaca527"
+    },
+    "SUMMARY.zh.md": {
+      "bytes": 469,
+      "sha256": "b54170c657e198702a3c7f90e04471752cffb22fa6cebf5bab146e00860a787d"
+    },
+    "candidate.json": {
+      "bytes": 466,
+      "sha256": "7fba2cb11e6e2b8bda42a3391fcd3b47aa1bdedd6caf17db37d4bd5a2449fa1a"
+    },
+    "clean.txt": {
+      "bytes": 75100,
+      "sha256": "ceff0e20db236b3c4cb9db1537df1ed5935f661880dab6880fa94f6c9ef2732b"
+    },
+    "episode.json": {
+      "bytes": 1512,
+      "sha256": "e00192d2634fadb82e9af7d7264d94003318d19a3b5de9ec43180ac2d5bd8621"
+    },
+    "prompt.txt": {
+      "bytes": 11881,
+      "sha256": "220119d1798c7e8ea16c728fe4bb64f7a54bf1595d90f8f33b6c21d0f5e9da4b"
+    },
+    "slides/frame-map.json": {
+      "bytes": 1605,
+      "sha256": "23c62b6db23464885663e3500673d8d85f0fdfea6c2765cf6d8e375e8586924f"
+    },
+    "slides/scene.log": {
+      "bytes": 29117,
+      "sha256": "95e3147dd1535cb205d1d39cbf2c7697af6cffa20252a0032f4a1723abc9ed04"
+    },
+    "slides/slide_001.jpg": {
+      "bytes": 78652,
+      "sha256": "ce826fa095f222d6364a99ba76b07e7a9422e654b160e86c6ee950a4cb173ea6"
+    },
+    "slides/slide_002.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_003.jpg": {
+      "bytes": 78627,
+      "sha256": "52a84086927d86442f76793b32d5c5a5c82c2a6183503ea140f48cc9522cc091"
+    },
+    "slides/slide_004.jpg": {
+      "bytes": 78654,
+      "sha256": "29ae446a9a5aaf876ebe0d7f9261d31ebf5353e0d2d0ddba8e2d4bf55082ab4a"
+    },
+    "slides/slide_005.jpg": {
+      "bytes": 78645,
+      "sha256": "b2ce700bd520b64d83e2bfa8a9c5592ff68328e2152e38338e01f4d461e9ae24"
+    },
+    "slides/slide_006.jpg": {
+      "bytes": 78647,
+      "sha256": "3ce21bd8b0381ca687a06f905fb5e4d43a55ed4d934232cd59e6b1050d126e09"
+    },
+    "slides/slide_007.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_008.jpg": {
+      "bytes": 78660,
+      "sha256": "9067410957ee404b51fba5685ac49c613892544aa155e7272fd9ce8d66629b59"
+    },
+    "slides/slide_009.jpg": {
+      "bytes": 78660,
+      "sha256": "efb33532ff8336a52cbce914cd8b1e5c0fe59c6c8508aa2beb78b91f506f64e1"
+    },
+    "slides/slide_010.jpg": {
+      "bytes": 78659,
+      "sha256": "5709329df5a786868e6197862dd0e4ed306d7c0892bec38e89f38f72592b98fb"
+    },
+    "slides/slide_011.jpg": {
+      "bytes": 78679,
+      "sha256": "358a26e7d0548f6b622c1c6bd85dba60ea06178361e0dbc66006c0aecb3a1d55"
+    },
+    "slides/slide_012.jpg": {
+      "bytes": 78643,
+      "sha256": "2c4b7656aae6c278231a357dcac85bcec140d696ef00ee6a2cdc0c8b1ff0cd25"
+    },
+    "slides/slide_013.jpg": {
+      "bytes": 78651,
+      "sha256": "11a8de2080cccee08a179a4c970425dcc7669c4fbe054a428c0d98bcbeaeb878"
+    },
+    "slides/slide_014.jpg": {
+      "bytes": 78656,
+      "sha256": "bf86f4d517a7a5c022077ffcd85847c8e387be3399c3f190be3d40944a925bd4"
+    },
+    "slides/slide_015.jpg": {
+      "bytes": 78685,
+      "sha256": "9808658fdbee1695cb3db9ca439c04a6185578e6d5984beab999225f004c493b"
+    },
+    "slides/slide_016.jpg": {
+      "bytes": 78627,
+      "sha256": "52a84086927d86442f76793b32d5c5a5c82c2a6183503ea140f48cc9522cc091"
+    },
+    "slides/slide_017.jpg": {
+      "bytes": 78654,
+      "sha256": "29ae446a9a5aaf876ebe0d7f9261d31ebf5353e0d2d0ddba8e2d4bf55082ab4a"
+    },
+    "slides/slide_018.jpg": {
+      "bytes": 78645,
+      "sha256": "b2ce700bd520b64d83e2bfa8a9c5592ff68328e2152e38338e01f4d461e9ae24"
+    },
+    "slides/slide_019.jpg": {
+      "bytes": 78647,
+      "sha256": "3ce21bd8b0381ca687a06f905fb5e4d43a55ed4d934232cd59e6b1050d126e09"
+    },
+    "slides/slide_020.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_021.jpg": {
+      "bytes": 78627,
+      "sha256": "52a84086927d86442f76793b32d5c5a5c82c2a6183503ea140f48cc9522cc091"
+    },
+    "slides/slide_022.jpg": {
+      "bytes": 78644,
+      "sha256": "eea0c47b602b99e633ce0a8bfdf67796ce8ec39d292387fc3fb59a76a2566b26"
+    },
+    "slides/slide_023.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_024.jpg": {
+      "bytes": 78663,
+      "sha256": "ab867a65ad68f35794ee78a7dcadf290e867b280a49d77d7dbcc9e953512b3da"
+    },
+    "slides/slide_025.jpg": {
+      "bytes": 78620,
+      "sha256": "6997d43df17c1428e50245ac13028b24e79209f115f456ba8fd8eefe366beaf9"
+    },
+    "slides/slide_026.jpg": {
+      "bytes": 78670,
+      "sha256": "345e822c4edbac4831ce5711ec4b7bb87dda971ff410e0073a4d5a03129edc8d"
+    },
+    "slides/slide_027.jpg": {
+      "bytes": 78656,
+      "sha256": "bf86f4d517a7a5c022077ffcd85847c8e387be3399c3f190be3d40944a925bd4"
+    },
+    "slides/slide_028.jpg": {
+      "bytes": 78627,
+      "sha256": "76502cd14a67132de133f31e391e6725813b95eccec03ff2aed522ef963693dd"
+    },
+    "slides/slide_029.jpg": {
+      "bytes": 78670,
+      "sha256": "f6e45bdaf470c7e599a77af750ce483ab26f7b5fb946562a7f7c5c7c7f3f3bb5"
+    },
+    "slides/slide_030.jpg": {
+      "bytes": 78654,
+      "sha256": "89c16fdfec76c5a2c6a8271eea472d13acda49515896c595a8c76fd1f632e256"
+    },
+    "slides/slide_031.jpg": {
+      "bytes": 78645,
+      "sha256": "b2ce700bd520b64d83e2bfa8a9c5592ff68328e2152e38338e01f4d461e9ae24"
+    },
+    "slides/slide_032.jpg": {
+      "bytes": 78647,
+      "sha256": "3ce21bd8b0381ca687a06f905fb5e4d43a55ed4d934232cd59e6b1050d126e09"
+    },
+    "slides/slide_033.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_034.jpg": {
+      "bytes": 78627,
+      "sha256": "52a84086927d86442f76793b32d5c5a5c82c2a6183503ea140f48cc9522cc091"
+    },
+    "slides/slide_035.jpg": {
+      "bytes": 78651,
+      "sha256": "bc1bfb5824e28b3df81eb78ca232542e61109f80c96406af745721a13ca939e6"
+    },
+    "slides/slide_036.jpg": {
+      "bytes": 78660,
+      "sha256": "9067410957ee404b51fba5685ac49c613892544aa155e7272fd9ce8d66629b59"
+    },
+    "slides/slide_037.jpg": {
+      "bytes": 78647,
+      "sha256": "3ce21bd8b0381ca687a06f905fb5e4d43a55ed4d934232cd59e6b1050d126e09"
+    },
+    "slides/slide_038.jpg": {
+      "bytes": 78636,
+      "sha256": "41de913cd81b337c0e3ccc66cd83d34c866f99574bb0a96333d5347f0c10a19f"
+    },
+    "slides/slide_039.jpg": {
+      "bytes": 78651,
+      "sha256": "11a8de2080cccee08a179a4c970425dcc7669c4fbe054a428c0d98bcbeaeb878"
+    },
+    "slides/slide_040.jpg": {
+      "bytes": 78656,
+      "sha256": "bf86f4d517a7a5c022077ffcd85847c8e387be3399c3f190be3d40944a925bd4"
+    },
+    "slides/slide_041.jpg": {
+      "bytes": 78686,
+      "sha256": "793f44a43f90896d87833103dc38e68c72f00c8f89c62de8e0cf632b57764ec5"
+    },
+    "slides/slide_042.jpg": {
+      "bytes": 78670,
+      "sha256": "f6e45bdaf470c7e599a77af750ce483ab26f7b5fb946562a7f7c5c7c7f3f3bb5"
+    },
+    "slides/slide_043.jpg": {
+      "bytes": 78654,
+      "sha256": "29ae446a9a5aaf876ebe0d7f9261d31ebf5353e0d2d0ddba8e2d4bf55082ab4a"
+    },
+    "slides/slide_044.jpg": {
+      "bytes": 78640,
+      "sha256": "e3d2b9622bbdaeeeabcb8a260764cad0821508e5d448e2a59cff60141ab5d7a3"
+    },
+    "slides/slide_045.jpg": {
+      "bytes": 78651,
+      "sha256": "d8a87f93c159721b569993dd46fb1de0200a0b06f91b18a45a78e45b9a391758"
+    },
+    "slides/slide_046.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_047.jpg": {
+      "bytes": 78627,
+      "sha256": "52a84086927d86442f76793b32d5c5a5c82c2a6183503ea140f48cc9522cc091"
+    },
+    "slides/slide_048.jpg": {
+      "bytes": 78644,
+      "sha256": "eea0c47b602b99e633ce0a8bfdf67796ce8ec39d292387fc3fb59a76a2566b26"
+    },
+    "slides/slide_049.jpg": {
+      "bytes": 78660,
+      "sha256": "9067410957ee404b51fba5685ac49c613892544aa155e7272fd9ce8d66629b59"
+    },
+    "slides/slide_050.jpg": {
+      "bytes": 78647,
+      "sha256": "3ce21bd8b0381ca687a06f905fb5e4d43a55ed4d934232cd59e6b1050d126e09"
+    },
+    "slides/slide_051.jpg": {
+      "bytes": 78641,
+      "sha256": "da3bb7dd050b23ed610b6594b1422c8a71047162c46e6fc03290057855bce8c5"
+    },
+    "slides/slide_052.jpg": {
+      "bytes": 78626,
+      "sha256": "f99643c0739d479f7007fb62991c68957fd249bcacc874e6f17de0dd13510015"
+    },
+    "slides/slide_053.jpg": {
+      "bytes": 78652,
+      "sha256": "ce826fa095f222d6364a99ba76b07e7a9422e654b160e86c6ee950a4cb173ea6"
+    },
+    "slides/slide_054.jpg": {
+      "bytes": 78627,
+      "sha256": "76502cd14a67132de133f31e391e6725813b95eccec03ff2aed522ef963693dd"
+    },
+    "slides/slide_055.jpg": {
+      "bytes": 78670,
+      "sha256": "f6e45bdaf470c7e599a77af750ce483ab26f7b5fb946562a7f7c5c7c7f3f3bb5"
+    },
+    "slides/slide_056.jpg": {
+      "bytes": 78643,
+      "sha256": "2c4b7656aae6c278231a357dcac85bcec140d696ef00ee6a2cdc0c8b1ff0cd25"
+    },
+    "slides/slide_057.jpg": {
+      "bytes": 78640,
+      "sha256": "e3d2b9622bbdaeeeabcb8a260764cad0821508e5d448e2a59cff60141ab5d7a3"
+    },
+    "slides/slide_058.jpg": {
+      "bytes": 78661,
+      "sha256": "5421ef45add96e99373c687766ad05a8975d1764bba8879732ee6a9cad0ebb32"
+    },
+    "slides/slide_059.jpg": {
+      "bytes": 78659,
+      "sha256": "5709329df5a786868e6197862dd0e4ed306d7c0892bec38e89f38f72592b98fb"
+    },
+    "slides/slide_060.jpg": {
+      "bytes": 78678,
+      "sha256": "c9b2886672ed847022239828131963fd2c6e2c775a3396311855d3db686e928d"
+    },
+    "transcript.en.md": {
+      "bytes": 73756,
+      "sha256": "11bdb970b01317ebf95300b618618353083dc36ea38c65385b14528e05532e0a"
+    },
+    "video.en.srt": {
+      "bytes": 359286,
+      "sha256": "641883295468bd9b6a74969091574deaecad612716e1904d1fc0dab4f1dfff47"
+    },
+    "video.mp4": {
+      "bytes": 109871592,
+      "sha256": "8dd1a788ea6056d026d60427c98d3654f10ad20820e301ce0b5e82bd268db94b"
+    }
+  }
+}

@@ -1,0 +1,256 @@
+你的任务：为「Richard Falk-Wallace – Risk Models for the Front Office with Arcana (S8E1)」生成一份**完整的中文讲稿**，让用户能像看完整录像一样读完所有内容。
+
+## 背景
+- 标题：Richard Falk-Wallace – Risk Models for the Front Office with Arcana (S8E1)
+- 说话人：Corey Hoffstein（主持） × Richard Falk-Wallace（嘉宾）
+- 时长：1:07:28
+- 视频：https://www.youtube.com/watch?v=mfut6-Ak_o4
+- 读者希望用中文完整理解量化访谈，保留术语和数据
+
+## 输入材料
+1. 字幕：`/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/video.en.srt` — **源语言可能是英文也可能是中文**（中文播客的频道手翻字幕 / YouTube 中文 ASR 都会落到这里）。先用 head/tail 读 200 行判断实际语言。
+2. 关键帧索引：`/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/INDEX.md`（60 张关键帧 + 时间戳跳转）
+3. 关键帧图：`/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/slides/slide_001.jpg` ~ `slide_60.jpg`
+
+## 第一步：判断源语言（自己判断，不问用户）
+
+读 SRT 前 200 行，统计中文字符占比：
+- **中文字符占比 > 50%** → 源是中文（cleanup 模式：不翻译，只清理 + 切段 + 嵌关键帧）
+- **中文字符占比 < 10%** → 源是英文（translate 模式：忠实翻译为中文）
+- 介于之间 → 报告 flag 并按 cleanup 处理
+
+## 第二步：判断说话人结构（自己判断，不问用户）
+
+读 SRT 前 200 行 + 后 100 行 + 标题元信息：
+- **单讲师独白**（讲座/keynote）：通篇一人讲述
+- **多人对话**（访谈/fireside/podcast）：明显多 turn 切换
+
+## 第二步 B：说话人身份锁定（多人对话场景必读）
+
+> ⚠️ 历史教训：Koray Kavukcuoglu 那集 LECTURE-NOTES.zh.md 出现系统性的 host ↔ guest 标错（Logan 的话被标成 Koray 名下、Koray 的话被标成 Logan 名下）。根因是 subagent 只看 `>>` 换 turn 信号，**没有锁定 A=主持人 / B=嘉宾 的稳定映射**。本节强制方法论。
+
+### B.1 YouTube SRT 的 turn 信号是什么
+
+YouTube 自动字幕用 `>>` 标记**新发言人开始**，但**只标"换人"不标"是谁"**。一段对话长这样：
+
+```
+Today I'm here with Eric Jang who was         ← 一段连续无 >> = 同一人继续说
+most recently vice president of AI at 1x
+>> Yeah, thanks for having me.                 ← >> = 换人了
+I'm excited to dig in.
+>> So let's start at the beginning.            ← >> = 又换回去了
+```
+
+即：`>>` 出现 = 说话人切换；连续无 `>>` = 同一人继续。
+
+### B.2 锁定身份的 4 步法（必须执行）
+
+**Step 1 — 从开场 30 行锁主持人身份**
+
+英文播客开场常见模式：
+- "Today I'm here with X who was ..." → 说这句的是**主持人**，X 是嘉宾
+- "Welcome to The XYZ Podcast. I'm joined today by ..." → 说这句的是主持人
+- "[Guest], thanks for being here." → 说这句的是主持人
+
+中文播客开场常见模式：
+- "欢迎来到 XX 节目，今天的嘉宾是 ..." → 主持人
+- "X 老师/总，欢迎来到节目" → 主持人
+
+**主持人通常说出节目名 / 介绍嘉宾履历 / 抛第一个问题。** 把 SRT 第一段连续无 `>>` 的内容贴出来，明确写："开场这段是 **主持人[姓名]** 说的。"
+
+**Step 2 — 从第一个 `>>` 切换锁嘉宾身份**
+
+开场介绍后第一个 `>>` 切换后的内容，通常是嘉宾说"thanks for having me / 谢谢邀请 / Yeah / 是的"或者直接进入第一个回答。这一段就是**嘉宾**。明确写出："第一段 `>>` 切换后这块是 **嘉宾[姓名]** 说的。"
+
+**Step 3 — 全程维持 A=主持人 / B=嘉宾 的稳定映射**
+
+每遇到一个 `>>` 标记 = 切换到对方。**不要凭内容感觉"这话像谁说"来翻转标签**，因为长对话里：
+- 主持人会替嘉宾复述话题，听起来像嘉宾在说
+- 嘉宾会引用主持人问的问题，听起来像主持人在说
+- 主持人有时给出自己的判断（不只是问问题）
+- 嘉宾有时反问主持人
+
+**唯一权威信号**：`>>` 标记 + 开场锁定的初始 A/B 身份。
+
+**Step 4 — 警惕开场剪辑（cold open）混剪**
+
+很多播客开场 30-90 秒是**多个 highlight 剪辑预告**，会出现：
+- 嘉宾说一句 punchline
+- `>>` 主持人发问
+- `>>` 嘉宾接另一段 punchline
+- 然后才进正片"Welcome to..."
+
+如果 SRT 前 5-10 行的内容风格已经像精彩片段（一句一个 punchline、不像顺畅对话），先把这段标记为"开场剪辑（multi-speaker montage）"，每个 `>>` turn 单独按内容判断说话人。**正片开始后再走 Step 1-3。** 正片入口通常是节目名/欢迎语/嘉宾介绍。
+
+### B.3 写之前必须输出"说话人锁定声明"
+
+在 Write 骨架之前，**强制在你的 thinking 输出里**写出（不进最终文件）：
+
+```
+说话人锁定声明：
+- 主持人：[姓名]（依据：SRT line X-Y "..." 这段说出了节目名/介绍嘉宾）
+- 嘉宾：[姓名]（依据：SRT line A-B 第一个 >> 切换后开始说话）
+- 开场剪辑段：SRT line 0-N（如有）— 每个 >> turn 按内容单独标
+- 正片入口：SRT line M（"Welcome to..." / "Today I'm here with..."）
+```
+
+### B.4 写完后的发言人交叉验证（必做）
+
+写完正文后，**随机抽取 5 处 `**[说话人]：**` 标记**，回到 SRT 找对应英文/中文原文，确认：
+
+1. 该段在 SRT 里前一个 `>>` 距离这段开始多远？
+2. 从锁定身份+`>>` 数着数过来，应该是主持人还是嘉宾？
+3. 你写的标签和上一步推断一致吗？
+
+如果有任何一处不一致 → **立刻全文回扫修正**，不要交付带错的版本。在交付报告里报告：抽查了哪 5 处、是否一致。
+
+### B.5 不确定时的处理
+
+如果某段 `>>` 之后无法从锁定身份推断（例如 SRT 在某处明显丢了 `>>` 或多了 `>>`），**标记为 `**[未确定]：**` 而不是猜**。在交付报告里列出位置。**猜错比标"未确定"更糟糕**。
+
+## 第三步：选格式（底层规则相同）
+
+**单讲师独白：**
+
+```markdown
+### Slide 01 · [00:00:12](https://www.youtube.com/watch?v=mfut6-Ak_o4&t=12s)
+![](slides/slide_001.jpg)
+
+[该 slide 时间窗内的中文内容，自然段落]
+```
+
+**多人对话：**
+
+```markdown
+[章节首或话题转折嵌 1 张关键帧作视觉锚点：]
+![](slides/slide_NNN.jpg) · [HH:MM:SS](https://www.youtube.com/watch?v=mfut6-Ak_o4&t=Ss)
+
+**主持人姓名：** [中文内容]
+
+**嘉宾姓名：** [中文内容]
+```
+
+> 单讲师每张关键帧独立成段；多人对话关键帧仅在话题转折嵌入（5-15 张）。
+
+## 输出文件结构
+
+文件路径：`/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/LECTURE-NOTES.zh.md`
+
+```markdown
+# Richard Falk-Wallace – Risk Models for the Front Office with Arcana (S8E1)（中文讲稿）
+
+> Corey Hoffstein（主持） × Richard Falk-Wallace（嘉宾） | 视频：[YouTube](https://www.youtube.com/watch?v=mfut6-Ak_o4) · 时长 1:07:28
+
+## 目录
+[5-8 个自然章节 + 时间戳]
+
+---
+
+## Chapter 1：[中文章节标题]（00:00 - XX:XX）
+
+[正文]
+
+---
+
+## Chapter 2：...
+```
+
+## 核心原则（按模式分）
+
+### Translate 模式（英文 SRT → 中文）
+
+1. **忠实翻译，不做总结**
+   - 1:1 翻译每一段话，不压缩
+   - 全部保留：题外话、例子、玩笑、互动
+   - 不许概括观点，复述每一个具体判断、数字、公司名
+
+2. **完整性**：依据去重后的 clean.txt 逐段翻译，保留问答和关键数据。用每分钟 170 汉字检查可能的漏译，语速较慢时据实报告，不扩写。
+
+### Cleanup 模式（中文 SRT → 中文讲稿）
+
+1. **不翻译**，只清理 + 段落化 + 嵌关键帧
+   - 移除：um/uh/呃/嗯/啊 等填充词、明显重复 / false start、自动字幕的标点错乱
+   - 保留：题外话、例子、玩笑、说话人语气、所有事实陈述、公司名 / 人名原文
+
+2. **目标字数（动态相对值）**：讲稿中文字符数 ≥ **SRT 中文字符数 × 0.9**
+   - 即：原文有 80K 中文字符，讲稿至少 72K
+   - 这是为了防 subagent 自动"凝练"，**不是**让你扩写凑数
+   - 频道运营手翻字幕本身就规范，主要工作是切段 + 嵌关键帧
+
+### 共同原则（两种模式都遵守）
+
+#### 仅清理语音噪音
+
+允许清理：um / uh / 呃 / 嗯 / you know / like / 填充词；同句反复的 false start；纯语气延宕。
+
+必须保留：题外话、即兴感悟、玩笑（标"（笑声）"）、停顿（重要时标"（停顿）"）、具体例子/数字/公司名/人名/时间点、说话人语气。
+
+#### 格式干净，不做双轨
+
+| 类别 | 处理 |
+|------|------|
+| 公司名 / 产品名 | 直接英文：NVIDIA、ChatGPT、Claude |
+| 人名 | 首次可标中文：Jensen（黄仁勋） |
+| 专有缩写 | 首次标中文，后续直接用 |
+| 行话 | 保留英文，首次附中文括号 |
+| 普通技术词 | **直接用中文**：数据中心 ✅ |
+| 普通名词 | **直接用中文**：按小时租 ✅ |
+
+**禁止：**每个术语 `英文（中文）` 双轨；常见词第二次还加英文括号。
+
+#### 加粗极简
+
+- 整份 < 200 处
+- 只在 punchline / 关键数字 / 核心论断
+- 不要用加粗当小标题；不要用加粗替代说话人标记
+
+#### 段落自然
+
+- 原本连贯说的话不硬拆 bullet list
+- 段落用空行分开，不用 `---`（仅章节间用 `---`）
+
+## 章节划分原则
+
+- 5-8 个自然章节
+- 按叙事节奏切（开场 → logistics → 核心框架 → Q&A → 总结），不按关键帧硬切
+- 章节标题用陈述性话题名，不用提问式
+
+## 工作流程（必读：长视频防 stall）
+
+1. Read `/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/video.en.srt` 全文，理解整体叙事 + 判断源语言 + 识别说话人切换点
+2. Read `/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/INDEX.md` 拿关键帧时间戳映射
+3. 规划章节划分（5-8 章），列大纲
+4. **先 Write 骨架**：只写标题 + 目录 + 各 Chapter 的小标题 + 时间窗，不写正文（< 5K 字符）
+5. **再多次 Edit append 正文**：每个 Chapter 一次 Edit，单次写入控制在 **≤ 15K 字符**
+   - **不要**一次 Write 60-100K 字符 — 大概率 stream 卡死（实测 3h+ 视频 600s watchdog 超时高发）
+   - 每次 Edit 后简短确认目标行数到位再写下一章
+6. 写完读 `/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/LECTURE-NOTES.zh.md` 前 80 行 + 末尾 20 行做自检
+
+## 验收前统计
+
+- 总字符数 + 中文字符数（拿 `wc` + `grep -oP '[\x{4e00}-\x{9fff}]'` / Python 算）
+- **Translate 模式**：中文字符数对照时长目标
+- **Cleanup 模式**：中文字符数 / SRT 中文字符数（应 ≥ 0.9）
+- 加粗数量 < 200
+- 章节数 5-8
+- 关键帧嵌入数：单讲师 = 60；多人对话 5-15
+
+## 交付报告格式
+
+- 文件路径 + 总字符数 / 中文字符数 / SRT 中文字符数（cleanup 模式必报）
+- 源语言判断：translate（英→中）/ cleanup（中→中）
+- 说话人结构：单讲师 / 多人对话
+- 章节划分清单
+- 任何 flag：说话人识别不确定的段落、字幕缺失、字数未达标的原因等
+
+## 禁止做的事
+
+- 不许编造说话人没说的内容
+- 不许添加"总结要点""核心收获"等模板化段落（除非原话就是）
+- 不许修改观点立场
+- 不许跳过任何关键帧 / turn
+- 不许在 cleanup 模式下把中文"再翻译一遍"或"润色为更书面表达"
+
+开始工作。核心原则：**忠实 > 流畅，完整 > 精简，干净 > 花哨**。
+
+画面检测为静态封面，本集只嵌 1 张封面，替代讲稿模板中的 5–15 张规定。

@@ -1,0 +1,13 @@
+# Local runtimes and credentials
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies.txt

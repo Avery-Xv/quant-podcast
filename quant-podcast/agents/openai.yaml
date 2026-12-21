@@ -1,0 +1,6 @@
+interface:
+  display_name: "量化播客研究库"
+  short_description: "发现量化访谈、去重打分、生成中文讲稿、量化研究笔记和本地目录"
+  default_prompt: "用 $quant-podcast 更新最近 30 天的量化播客，处理评分最高的 1 期未收录节目，翻译、写量化研究笔记并归档。"
+policy:
+  allow_implicit_invocation: true

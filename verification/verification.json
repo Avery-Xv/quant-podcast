@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-0tkTutfc_gQ/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 4 个有效时间点 1508 汉字\n"
+    },
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-ebYPcpQfxmU/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 3 个有效时间点 1532 汉字\n"
+    },
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/quant-podcasts/yt-mfut6-Ak_o4/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 3 个有效时间点 1379 汉字\n"
+    },
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/PodcastKit/library/2025-09-02-fwm-chris-carrano-practical-factor-models/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 4 个有效时间点 1554 汉字\n"
+    },
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/PodcastKit/library/2026-07-02-ooo-omer-cedar-signal-aggregation/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 4 个有效时间点 1612 汉字\n"
+    },
+    {
+      "file": "/Users/friday/Documents/ChatGPT/播客/PodcastKit/library/2026-07-06-fwm-ben-wellington-feature-engineering/RESEARCH.md",
+      "exit": 0,
+      "result": "RESEARCH PASS 4 个有效时间点 1750 汉字\n"
+    }
+  ],
+  "original_files_checked": 468,
+  "original_files_changed": [],
+  "negative_test": "引用时间或节目不匹配：02:02\n",
+  "research_only_new_episodes": 3,
+  "historical_research_notes": 3,
+  "backup": "/Users/friday/.codex/skill-backups/podcast-to-zh-20261221-105638",
+  "no_AE": true,
+  "no_third_party_translation_API": true
+}
