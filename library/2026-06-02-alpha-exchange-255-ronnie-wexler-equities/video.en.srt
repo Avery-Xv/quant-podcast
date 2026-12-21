@@ -1,0 +1,6832 @@
+1
+00:00:00,000 --> 00:00:02,120
+The client is at the center of
+
+2
+00:00:01,080 --> 00:00:03,840
+everything.
+
+3
+00:00:02,120 --> 00:00:05,440
+And so when we think about businesses,
+
+4
+00:00:03,840 --> 00:00:07,000
+we don't think about sales, trading,
+
+5
+00:00:05,440 --> 00:00:08,360
+structuring
+
+6
+00:00:07,000 --> 00:00:10,240
+as it relates to the client. We think
+
+7
+00:00:08,360 --> 00:00:11,440
+about a team of people working closely
+
+8
+00:00:10,240 --> 00:00:13,240
+together
+
+9
+00:00:11,440 --> 00:00:16,800
+to service the client at the highest
+
+10
+00:00:13,240 --> 00:00:18,200
+level. And so our expectation of the way
+
+11
+00:00:16,800 --> 00:00:19,560
+people behave is that they put the
+
+12
+00:00:18,200 --> 00:00:21,080
+client first
+
+13
+00:00:19,560 --> 00:00:22,920
+and that they're all bought into the
+
+14
+00:00:21,080 --> 00:00:24,720
+client, bought into the firm to firm
+
+15
+00:00:22,920 --> 00:00:27,200
+relationship, and understand the big
+
+16
+00:00:24,720 --> 00:00:27,200
+picture.
+
+17
+00:00:30,400 --> 00:00:34,680
+>> My guest today on the Alpha Exchange is
+
+18
+00:00:32,640 --> 00:00:37,120
+Ronnie Wexler. He is the global head of
+
+19
+00:00:34,680 --> 00:00:38,920
+equities distribution at Barclays and
+
+20
+00:00:37,120 --> 00:00:40,600
+someone I've had the pleasure of knowing
+
+21
+00:00:38,920 --> 00:00:41,760
+for more than two decades now. Ronnie,
+
+22
+00:00:40,600 --> 00:00:42,720
+it's great to welcome you to the
+
+23
+00:00:41,760 --> 00:00:44,680
+podcast.
+
+24
+00:00:42,720 --> 00:00:47,280
+>> It's amazing to be here. You've been an
+
+25
+00:00:44,680 --> 00:00:49,720
+amazing mentor to me and
+
+26
+00:00:47,280 --> 00:00:51,960
+I'm very proud of your journey and and
+
+27
+00:00:49,720 --> 00:00:54,480
+being your friend and so it's only
+
+28
+00:00:51,960 --> 00:00:56,720
+fitting that the first ever non-Barclays
+
+29
+00:00:54,480 --> 00:00:57,640
+external podcast that I do is the Alpha
+
+30
+00:00:56,720 --> 00:00:59,360
+Exchange with you.
+
+31
+00:00:57,640 --> 00:01:03,240
+>> Well, I tell people I knew I knew you
+
+32
+00:00:59,360 --> 00:01:06,000
+when and uh we met we met back in 2006
+
+33
+00:01:03,240 --> 00:01:08,840
+through our dear friend John Calico, so
+
+34
+00:01:06,000 --> 00:01:11,080
+I credit him for the introduction. So
+
+35
+00:01:08,840 --> 00:01:13,280
+it's uh it's great to be hosting this
+
+36
+00:01:11,080 --> 00:01:15,960
+and uh two decades, gosh, how much has
+
+37
+00:01:13,280 --> 00:01:17,120
+changed in markets and and that's really
+
+38
+00:01:15,960 --> 00:01:20,040
+going to be the basis of our
+
+39
+00:01:17,120 --> 00:01:22,160
+conversation today, which is change.
+
+40
+00:01:20,040 --> 00:01:23,440
+Whether you like it or not, change is
+
+41
+00:01:22,160 --> 00:01:24,720
+coming your way.
+
+42
+00:01:23,440 --> 00:01:26,600
+>> Faster than you can imagine.
+
+43
+00:01:24,720 --> 00:01:29,320
+>> Yeah, through the lens of change, we're
+
+44
+00:01:26,600 --> 00:01:32,720
+going to get your insights on clients,
+
+45
+00:01:29,320 --> 00:01:35,560
+on technology and innovation, on
+
+46
+00:01:32,720 --> 00:01:37,120
+human capital development, recruiting,
+
+47
+00:01:35,560 --> 00:01:40,160
+and then how you think about alignment
+
+48
+00:01:37,120 --> 00:01:42,640
+across sales, trading, research,
+
+49
+00:01:40,160 --> 00:01:45,720
+quant. Um so we'll have plenty to talk
+
+50
+00:01:42,640 --> 00:01:48,360
+about. And as we think about change,
+
+51
+00:01:45,720 --> 00:01:52,040
+there's nothing coming at us quicker
+
+52
+00:01:48,360 --> 00:01:54,760
+than AI. And so you're just back from a
+
+53
+00:01:52,040 --> 00:01:56,520
+management offsite. I want to say it was
+
+54
+00:01:54,760 --> 00:01:59,160
+in Europe, maybe London?
+
+55
+00:01:56,520 --> 00:02:00,920
+>> Yeah, it was outside of London
+
+56
+00:01:59,160 --> 00:02:01,960
+in the UK countryside, which was a great
+
+57
+00:02:00,920 --> 00:02:04,320
+setting
+
+58
+00:02:01,960 --> 00:02:05,960
+to really dig in to AI because like the
+
+59
+00:02:04,320 --> 00:02:08,280
+juxtaposition of the new technology and
+
+60
+00:02:05,960 --> 00:02:10,280
+the old world just made it feel even
+
+61
+00:02:08,280 --> 00:02:11,320
+more surreal, but
+
+62
+00:02:10,280 --> 00:02:14,160
+look,
+
+63
+00:02:11,320 --> 00:02:15,840
+we got to use Claude code and and vibe
+
+64
+00:02:14,160 --> 00:02:16,880
+code as a management team for the first
+
+65
+00:02:15,840 --> 00:02:18,560
+time.
+
+66
+00:02:16,880 --> 00:02:20,680
+And I have to tell you, I can't stop
+
+67
+00:02:18,560 --> 00:02:22,880
+thinking about it. This is mind-bending
+
+68
+00:02:20,680 --> 00:02:23,880
+stuff. It was a true singularity moment
+
+69
+00:02:22,880 --> 00:02:25,080
+for me
+
+70
+00:02:23,880 --> 00:02:26,440
+and I just can't believe what this
+
+71
+00:02:25,080 --> 00:02:29,080
+technology can do.
+
+72
+00:02:26,440 --> 00:02:30,959
+I asked this technology to I'm not going
+
+73
+00:02:29,080 --> 00:02:33,320
+to be perfectly specific on some of the
+
+74
+00:02:30,959 --> 00:02:34,920
+things we used it for, but I asked this
+
+75
+00:02:33,320 --> 00:02:37,040
+technology to do a big project for me.
+
+76
+00:02:34,920 --> 00:02:38,520
+Big tech project that was
+
+77
+00:02:37,040 --> 00:02:40,280
+something meaningful or could be
+
+78
+00:02:38,520 --> 00:02:42,120
+meaningful for our business.
+
+79
+00:02:40,280 --> 00:02:44,320
+And [snorts] all I did was type in the
+
+80
+00:02:42,120 --> 00:02:46,800
+prompt, like plain English, please build
+
+81
+00:02:44,320 --> 00:02:48,600
+this for me, use these parameters.
+
+82
+00:02:46,800 --> 00:02:49,720
+It only had access to publicly available
+
+83
+00:02:48,600 --> 00:02:51,320
+data.
+
+84
+00:02:49,720 --> 00:02:53,880
+I hit go,
+
+85
+00:02:51,320 --> 00:02:57,280
+went to the other room, grabbed lunch,
+
+86
+00:02:53,880 --> 00:03:00,480
+sat down, ate for 12 minutes, came back,
+
+87
+00:02:57,280 --> 00:03:04,440
+and I had this mind-blowing
+
+88
+00:03:00,480 --> 00:03:07,080
+system built that would have taken
+
+89
+00:03:04,440 --> 00:03:08,800
+lots of people lots of time to to sort
+
+90
+00:03:07,080 --> 00:03:11,320
+of do this
+
+91
+00:03:08,800 --> 00:03:12,600
+traditionally. And so,
+
+92
+00:03:11,320 --> 00:03:14,640
+and then we kind of went around the room
+
+93
+00:03:12,600 --> 00:03:16,680
+and everybody had their own project, and
+
+94
+00:03:14,640 --> 00:03:19,880
+everyone had the same reaction. Just
+
+95
+00:03:16,680 --> 00:03:22,160
+unbelievable. What a productivity hack
+
+96
+00:03:19,880 --> 00:03:24,160
+and just what an incredible builder.
+
+97
+00:03:22,160 --> 00:03:26,200
+It's It's basically it will, as it
+
+98
+00:03:24,160 --> 00:03:29,200
+becomes mainstream, make us all
+
+99
+00:03:26,200 --> 00:03:30,720
+developers. Make us all very tech
+
+100
+00:03:29,200 --> 00:03:33,120
+forward,
+
+101
+00:03:30,720 --> 00:03:35,160
+able to create new things on the fly
+
+102
+00:03:33,120 --> 00:03:37,280
+that benefit our clients, benefit our
+
+103
+00:03:35,160 --> 00:03:38,440
+business, benefit us in our personal
+
+104
+00:03:37,280 --> 00:03:40,040
+lives.
+
+105
+00:03:38,440 --> 00:03:41,000
+It became very clear to me last week
+
+106
+00:03:40,040 --> 00:03:42,600
+that
+
+107
+00:03:41,000 --> 00:03:45,400
+the world is forever changed. It's
+
+108
+00:03:42,600 --> 00:03:47,519
+moving incredibly fast and everybody
+
+109
+00:03:45,400 --> 00:03:50,239
+needs to be focused on what it means for
+
+110
+00:03:47,519 --> 00:03:51,080
+them, their business, and everything in
+
+111
+00:03:50,239 --> 00:03:53,080
+their life.
+
+112
+00:03:51,080 --> 00:03:54,560
+>> So, as we have this conversation,
+
+113
+00:03:53,080 --> 00:03:57,320
+certainly this
+
+114
+00:03:54,560 --> 00:03:59,720
+path-breaking technology is going to be
+
+115
+00:03:57,320 --> 00:04:02,240
+in the background and very relevant to a
+
+116
+00:03:59,720 --> 00:04:04,360
+lot of what we discuss. Let's Let's go
+
+117
+00:04:02,240 --> 00:04:06,480
+backwards. Let's go back to the early
+
+118
+00:04:04,360 --> 00:04:09,080
+days in your career because
+
+119
+00:04:06,480 --> 00:04:12,160
+um having some sense of the the starting
+
+120
+00:04:09,080 --> 00:04:14,840
+point and being able to evaluate just
+
+121
+00:04:12,160 --> 00:04:17,359
+how much has changed throughout your own
+
+122
+00:04:14,840 --> 00:04:18,640
+career will be helpful. So, take us back
+
+123
+00:04:17,359 --> 00:04:20,519
+to
+
+124
+00:04:18,640 --> 00:04:22,240
+the early days for you, how you got your
+
+125
+00:04:20,519 --> 00:04:24,560
+start in the industry,
+
+126
+00:04:22,240 --> 00:04:25,760
+and then how it led into this leadership
+
+127
+00:04:24,560 --> 00:04:28,240
+role at Barclays.
+
+128
+00:04:25,760 --> 00:04:29,960
+>> Sure. So, I was lucky enough to be in
+
+129
+00:04:28,240 --> 00:04:31,760
+the summer internship program in sales
+
+130
+00:04:29,960 --> 00:04:34,640
+and trading at Goldman Sachs
+
+131
+00:04:31,760 --> 00:04:36,400
+the summer of 2000, so 26 years ago.
+
+132
+00:04:34,640 --> 00:04:38,320
+Feels like yesterday, but it was
+
+133
+00:04:36,400 --> 00:04:39,720
+actually 26 years ago.
+
+134
+00:04:38,320 --> 00:04:41,840
+And then I came on full-time at Goldman
+
+135
+00:04:39,720 --> 00:04:43,520
+Sachs and and
+
+136
+00:04:41,840 --> 00:04:45,720
+spent the majority of my time in the
+
+137
+00:04:43,520 --> 00:04:47,360
+industry there.
+
+138
+00:04:45,720 --> 00:04:49,919
+One thing I can tell you as it relates
+
+139
+00:04:47,360 --> 00:04:52,480
+to change and just as it relates to how
+
+140
+00:04:49,919 --> 00:04:54,160
+the industry has evolved is that there
+
+141
+00:04:52,480 --> 00:04:56,080
+have always been what felt like these
+
+142
+00:04:54,160 --> 00:04:57,560
+existential threats.
+
+143
+00:04:56,080 --> 00:04:59,560
+When I started in the business, it was
+
+144
+00:04:57,560 --> 00:05:01,320
+like decimalization.
+
+145
+00:04:59,560 --> 00:05:03,360
+And this business will never be as good
+
+146
+00:05:01,320 --> 00:05:05,400
+as it was 5 years ago because of
+
+147
+00:05:03,360 --> 00:05:06,600
+decimalization or because of computers
+
+148
+00:05:05,400 --> 00:05:08,240
+or because of
+
+149
+00:05:06,600 --> 00:05:10,600
+these different shifts.
+
+150
+00:05:08,240 --> 00:05:12,080
+And what I can tell you is
+
+151
+00:05:10,600 --> 00:05:13,400
+I was always enjoying my journey and I
+
+152
+00:05:12,080 --> 00:05:14,840
+was always having fun with it, so I
+
+153
+00:05:13,400 --> 00:05:16,200
+didn't spend a lot of time worrying
+
+154
+00:05:14,840 --> 00:05:18,360
+about these different existential
+
+155
+00:05:16,200 --> 00:05:19,760
+threats that came up year after year
+
+156
+00:05:18,360 --> 00:05:21,560
+after year.
+
+157
+00:05:19,760 --> 00:05:24,680
+And I think that was a huge benefit to
+
+158
+00:05:21,560 --> 00:05:27,680
+me because the industry went through its
+
+159
+00:05:24,680 --> 00:05:29,080
+ups and downs, but over the arc of time,
+
+160
+00:05:27,680 --> 00:05:31,840
+it just got better and better and
+
+161
+00:05:29,080 --> 00:05:34,440
+better. And so, if you look at the shape
+
+162
+00:05:31,840 --> 00:05:36,800
+of these businesses today versus 25
+
+163
+00:05:34,440 --> 00:05:38,800
+years ago, they're very different as far
+
+164
+00:05:36,800 --> 00:05:40,000
+as how the revenue is made. But if you
+
+165
+00:05:38,800 --> 00:05:41,400
+look at it from a pure revenue
+
+166
+00:05:40,000 --> 00:05:43,280
+perspective, they're as big as they've
+
+167
+00:05:41,400 --> 00:05:45,440
+ever been. And so, [snorts] when I just
+
+168
+00:05:43,280 --> 00:05:47,000
+think about the arc of my career and I
+
+169
+00:05:45,440 --> 00:05:49,400
+think about the moment in time that
+
+170
+00:05:47,000 --> 00:05:51,720
+we're in right now,
+
+171
+00:05:49,400 --> 00:05:53,400
+if I had paid attention to a lot of the
+
+172
+00:05:51,720 --> 00:05:56,560
+quote existential threats that were
+
+173
+00:05:53,400 --> 00:05:58,720
+thrown at us throughout the last 25
+
+174
+00:05:56,560 --> 00:06:01,160
+years, I don't know that I would have
+
+175
+00:05:58,720 --> 00:06:03,960
+been as enthusiastic about the work and
+
+176
+00:06:01,160 --> 00:06:05,640
+what we were doing and the journey. And
+
+177
+00:06:03,960 --> 00:06:07,040
+so I'm glad I was able to block that out
+
+178
+00:06:05,640 --> 00:06:09,160
+and paid enough attention to it, but
+
+179
+00:06:07,040 --> 00:06:10,800
+glad I was able to block that out. But
+
+180
+00:06:09,160 --> 00:06:12,600
+look, like the world is constantly
+
+181
+00:06:10,800 --> 00:06:13,960
+changing and that's what makes these
+
+182
+00:06:12,600 --> 00:06:15,880
+jobs so interesting, that's what make
+
+183
+00:06:13,960 --> 00:06:17,880
+markets so interesting. And if you're
+
+184
+00:06:15,880 --> 00:06:19,080
+passionate about that, you'll find a
+
+185
+00:06:17,880 --> 00:06:20,960
+way. You'll find a way to bring your
+
+186
+00:06:19,080 --> 00:06:22,120
+business to the right place, you'll find
+
+187
+00:06:20,960 --> 00:06:25,640
+a way to help your clients in the right
+
+188
+00:06:22,120 --> 00:06:27,360
+ways. As long as you enjoy it and
+
+189
+00:06:25,640 --> 00:06:29,880
+you have fun doing it every day and you
+
+190
+00:06:27,360 --> 00:06:31,280
+take it seriously,
+
+191
+00:06:29,880 --> 00:06:33,560
+the sky's the limit in these businesses
+
+192
+00:06:31,280 --> 00:06:34,880
+and I think the best days despite
+
+193
+00:06:33,560 --> 00:06:36,320
+all the existential threats that keep
+
+194
+00:06:34,880 --> 00:06:38,560
+popping up are ahead of us.
+
+195
+00:06:36,320 --> 00:06:41,160
+>> Will, take us back to some of the early
+
+196
+00:06:38,560 --> 00:06:43,840
+days in your career. So you're you're
+
+197
+00:06:41,160 --> 00:06:46,760
+hitting an equity derivatives desk at at
+
+198
+00:06:43,840 --> 00:06:48,800
+Goldman Sachs. You mentioned the
+
+199
+00:06:46,760 --> 00:06:51,000
+training program being the summer of
+
+200
+00:06:48,800 --> 00:06:54,160
+2000, so the tech bubble is literally
+
+201
+00:06:51,000 --> 00:06:56,040
+imploding. It's a two plus year bear
+
+202
+00:06:54,160 --> 00:06:58,280
+market in equities that's coming.
+
+203
+00:06:56,040 --> 00:07:00,720
+>> It was still inflating at that moment.
+
+204
+00:06:58,280 --> 00:07:02,880
+It was showing signs of imploding, but
+
+205
+00:07:00,720 --> 00:07:06,360
+then like September, October it really
+
+206
+00:07:02,880 --> 00:07:08,720
+imploded. So like the difference between
+
+207
+00:07:06,360 --> 00:07:10,720
+my internship experience and then what I
+
+208
+00:07:08,720 --> 00:07:12,320
+showed up to a year later
+
+209
+00:07:10,720 --> 00:07:14,480
+was just a completely different vibe,
+
+210
+00:07:12,320 --> 00:07:17,680
+completely different mindset.
+
+211
+00:07:14,480 --> 00:07:19,880
+We were in a scarcity moment versus what
+
+212
+00:07:17,680 --> 00:07:22,400
+had been like a a moment of abundance
+
+213
+00:07:19,880 --> 00:07:23,520
+which just felt like the day before. And
+
+214
+00:07:22,400 --> 00:07:24,520
+so
+
+215
+00:07:23,520 --> 00:07:27,120
+look, the industry went through some
+
+216
+00:07:24,520 --> 00:07:29,080
+stuff, 9/11 happened, a lot of the the
+
+217
+00:07:27,120 --> 00:07:31,880
+different
+
+218
+00:07:29,080 --> 00:07:34,040
+Enron, WorldCom, Global Crossing frauds
+
+219
+00:07:31,880 --> 00:07:36,880
+happened and so the industry went
+
+220
+00:07:34,040 --> 00:07:38,880
+through a period of retrenchment and
+
+221
+00:07:36,880 --> 00:07:40,600
+I just remember thinking, I can't
+
+222
+00:07:38,880 --> 00:07:42,960
+believe we went from there to this so
+
+223
+00:07:40,600 --> 00:07:45,440
+quickly. It's just a reminder that the
+
+224
+00:07:42,960 --> 00:07:46,920
+the the world can change fast. But it it
+
+225
+00:07:45,440 --> 00:07:49,320
+taught me a lot. Like it it taught me a
+
+226
+00:07:46,920 --> 00:07:50,880
+lot about being open-minded. It taught
+
+227
+00:07:49,320 --> 00:07:53,440
+me a lot about being curious. It taught
+
+228
+00:07:50,880 --> 00:07:55,640
+me a lot about just the appreciation of
+
+229
+00:07:53,440 --> 00:07:58,120
+how quickly things can change. And the
+
+230
+00:07:55,640 --> 00:08:00,200
+importance of doing good work and
+
+231
+00:07:58,120 --> 00:08:01,200
+understanding the risk factors.
+
+232
+00:08:00,200 --> 00:08:03,560
+That was one of the things that really
+
+233
+00:08:01,200 --> 00:08:05,480
+stuck with me early because leaving the
+
+234
+00:08:03,560 --> 00:08:08,280
+internship in August
+
+235
+00:08:05,480 --> 00:08:10,400
+2000 and then showing up in
+
+236
+00:08:08,280 --> 00:08:11,640
+July 2001,
+
+237
+00:08:10,400 --> 00:08:12,680
+it just felt like a completely different
+
+238
+00:08:11,640 --> 00:08:15,560
+world.
+
+239
+00:08:12,680 --> 00:08:17,400
+>> I look back at that time and um
+
+240
+00:08:15,560 --> 00:08:19,240
+I felt like at least from a sell-side
+
+241
+00:08:17,400 --> 00:08:21,200
+standpoint, a lot of folks had almost
+
+242
+00:08:19,240 --> 00:08:23,800
+given up. You know, that bear market was
+
+243
+00:08:21,200 --> 00:08:26,600
+so long and I thought, "Wait, this is
+
+244
+00:08:23,800 --> 00:08:28,000
+Yeah, this is an edge that uh clients
+
+245
+00:08:26,600 --> 00:08:29,280
+are telling me that no one else is
+
+246
+00:08:28,000 --> 00:08:31,200
+calling them."
+
+247
+00:08:29,280 --> 00:08:33,960
+And I thought there was a certain kind
+
+248
+00:08:31,200 --> 00:08:36,159
+of negativity built into that 2-year,
+
+249
+00:08:33,960 --> 00:08:38,479
+you know, equities bear market. Give us
+
+250
+00:08:36,159 --> 00:08:41,599
+a little bit more of a sense as to the
+
+251
+00:08:38,479 --> 00:08:44,200
+maybe formative, whether it's people,
+
+252
+00:08:41,599 --> 00:08:45,839
+events, um you know,
+
+253
+00:08:44,200 --> 00:08:47,480
+the early part of your career where you
+
+254
+00:08:45,839 --> 00:08:49,560
+felt like there was a step function in
+
+255
+00:08:47,480 --> 00:08:51,000
+terms of your own development. I'd love
+
+256
+00:08:49,560 --> 00:08:52,920
+to learn more about that.
+
+257
+00:08:51,000 --> 00:08:54,839
+>> I've always naturally gravitated towards
+
+258
+00:08:52,920 --> 00:08:57,120
+really positive people, very open-minded
+
+259
+00:08:54,839 --> 00:08:58,120
+people. It it it's part of why I think
+
+260
+00:08:57,120 --> 00:08:59,440
+you and I have such a special
+
+261
+00:08:58,120 --> 00:09:01,920
+friendship.
+
+262
+00:08:59,440 --> 00:09:03,800
+But back then, you talk about
+
+263
+00:09:01,920 --> 00:09:05,600
+the experience through the client lens.
+
+264
+00:09:03,800 --> 00:09:07,440
+I experienced it from an apprenticeship
+
+265
+00:09:05,600 --> 00:09:09,000
+culture lens. And a lot of the people
+
+266
+00:09:07,440 --> 00:09:11,040
+that I was working for, that I was
+
+267
+00:09:09,000 --> 00:09:14,160
+trying to emulate, would say things to
+
+268
+00:09:11,040 --> 00:09:15,640
+me like, "Sorry, kid, you missed it."
+
+269
+00:09:14,160 --> 00:09:16,920
+Hang out for 2 years, go to business
+
+270
+00:09:15,640 --> 00:09:18,400
+school, figure out something else to do
+
+271
+00:09:16,920 --> 00:09:21,280
+with your life.
+
+272
+00:09:18,400 --> 00:09:23,960
+And that was a bit jarring to hear early
+
+273
+00:09:21,280 --> 00:09:25,960
+on. I'm 22, 23 years old
+
+274
+00:09:23,960 --> 00:09:27,400
+and I'm hearing things like that, and I
+
+275
+00:09:25,960 --> 00:09:29,600
+just blocked it out. I was having the
+
+276
+00:09:27,400 --> 00:09:32,120
+best time. I had built amazing
+
+277
+00:09:29,600 --> 00:09:33,640
+friendships in my analyst class.
+
+278
+00:09:32,120 --> 00:09:36,040
+Goldman Sachs was such an exciting place
+
+279
+00:09:33,640 --> 00:09:38,080
+to be. I was learning non-stop. And I
+
+280
+00:09:36,040 --> 00:09:40,040
+just kind of blocked it out and viewed
+
+281
+00:09:38,080 --> 00:09:42,360
+it as an opportunity to really dig in,
+
+282
+00:09:40,040 --> 00:09:44,560
+establish myself, build client
+
+283
+00:09:42,360 --> 00:09:46,160
+relationships, learn about markets,
+
+284
+00:09:44,560 --> 00:09:47,680
+learn about markets outside of my core
+
+285
+00:09:46,160 --> 00:09:49,280
+competency,
+
+286
+00:09:47,680 --> 00:09:50,960
+and then as the world evolved and the
+
+287
+00:09:49,280 --> 00:09:53,400
+leadership changed and a lot of people
+
+288
+00:09:50,960 --> 00:09:55,680
+kind of left the business, when the
+
+289
+00:09:53,400 --> 00:09:58,680
+resurgence happened, I was unbelievably
+
+290
+00:09:55,680 --> 00:10:00,400
+well positioned, and I had built loyalty
+
+291
+00:09:58,680 --> 00:10:02,520
+with
+
+292
+00:10:00,400 --> 00:10:05,480
+the positive energy people that were
+
+293
+00:10:02,520 --> 00:10:06,880
+ahead of me and and and went on to run
+
+294
+00:10:05,480 --> 00:10:08,840
+the equities business and run other
+
+295
+00:10:06,880 --> 00:10:10,800
+businesses at Goldman Sachs, and they
+
+296
+00:10:08,840 --> 00:10:13,200
+looked at me favorably for that period
+
+297
+00:10:10,800 --> 00:10:15,840
+of time, and they kept giving me new
+
+298
+00:10:13,200 --> 00:10:17,520
+challenges, new opportunities, asking me
+
+299
+00:10:15,840 --> 00:10:19,440
+to fix some of the most acute problems
+
+300
+00:10:17,520 --> 00:10:20,800
+in the business, and that just ended up
+
+301
+00:10:19,440 --> 00:10:23,480
+working out really well. Like that set
+
+302
+00:10:20,800 --> 00:10:24,760
+me up for a truly magical journey, and
+
+303
+00:10:23,480 --> 00:10:27,240
+it was just
+
+304
+00:10:24,760 --> 00:10:28,640
+maybe I was a bit naive, may maybe I was
+
+305
+00:10:27,240 --> 00:10:31,000
+uh maybe I had a little vision that that
+
+306
+00:10:28,640 --> 00:10:32,760
+others didn't, but the truth is, I just
+
+307
+00:10:31,000 --> 00:10:34,200
+really enjoyed what I did every day, and
+
+308
+00:10:32,760 --> 00:10:36,400
+so
+
+309
+00:10:34,200 --> 00:10:38,320
+I showed up ready to play at every
+
+310
+00:10:36,400 --> 00:10:42,120
+moment, and
+
+311
+00:10:38,320 --> 00:10:43,839
+consistency of that really helped me um
+
+312
+00:10:42,120 --> 00:10:47,120
+end up in a good spot. Let's just stay
+
+313
+00:10:43,839 --> 00:10:49,040
+with Ronnie Wexler the salesperson for a
+
+314
+00:10:47,120 --> 00:10:51,480
+little bit longer, because that that's a
+
+315
+00:10:49,040 --> 00:10:53,400
+big part of leading you to this role at
+
+316
+00:10:51,480 --> 00:10:56,240
+Barclays, and of course you're a markets
+
+317
+00:10:53,400 --> 00:10:58,880
+junkie at your heart. You love the
+
+318
+00:10:56,240 --> 00:10:59,839
+products, you love the clients, you love
+
+319
+00:10:58,880 --> 00:11:01,280
+the situations.
+
+320
+00:10:59,839 --> 00:11:04,080
+>> For for better or worse.
+
+321
+00:11:01,280 --> 00:11:06,680
+>> For better or for worse. Um so you've
+
+322
+00:11:04,080 --> 00:11:09,040
+covered accounts through just gigantic
+
+323
+00:11:06,680 --> 00:11:11,560
+drawdowns, crisis events,
+
+324
+00:11:09,040 --> 00:11:13,200
+um through low vol periods as well, and
+
+325
+00:11:11,560 --> 00:11:16,240
+I'm curious as you maybe you could
+
+326
+00:11:13,200 --> 00:11:19,280
+reflect back on just the totality of
+
+327
+00:11:16,240 --> 00:11:22,160
+your experience covering clients, and
+
+328
+00:11:19,280 --> 00:11:24,640
+try to bring to life for us how
+
+329
+00:11:22,160 --> 00:11:27,600
+your coverage style might have to have
+
+330
+00:11:24,640 --> 00:11:29,880
+had changed through again these just
+
+331
+00:11:27,600 --> 00:11:32,920
+different periods where the market's
+
+332
+00:11:29,880 --> 00:11:34,480
+either very risk aware or humming along
+
+333
+00:11:32,920 --> 00:11:35,760
+in a very benign, you know, VIX
+
+334
+00:11:34,480 --> 00:11:37,080
+environment.
+
+335
+00:11:35,760 --> 00:11:39,000
+>> Yeah. So, I think what's super
+
+336
+00:11:37,080 --> 00:11:40,360
+interesting is that when markets are
+
+337
+00:11:39,000 --> 00:11:42,280
+quiet
+
+338
+00:11:40,360 --> 00:11:44,520
+and everything's okay, people tend to
+
+339
+00:11:42,280 --> 00:11:46,600
+complain about how boring it is. But
+
+340
+00:11:44,520 --> 00:11:49,240
+But then But then when they're
+
+341
+00:11:46,600 --> 00:11:50,880
+not quiet and you're in crisis moments
+
+342
+00:11:49,240 --> 00:11:53,360
+or or um
+
+343
+00:11:50,880 --> 00:11:55,000
+moments of stress,
+
+344
+00:11:53,360 --> 00:11:57,520
+that feels pretty stressful. I I think
+
+345
+00:11:55,000 --> 00:11:59,000
+over time I've just learned to kind of
+
+346
+00:11:57,520 --> 00:12:01,120
+balance it all out and see the big
+
+347
+00:11:59,000 --> 00:12:04,000
+picture. But as it relates to covering
+
+348
+00:12:01,120 --> 00:12:06,600
+clients, what I realized certainly
+
+349
+00:12:04,000 --> 00:12:08,320
+through parts of my early journey with
+
+350
+00:12:06,600 --> 00:12:10,000
+just the protracted bear market, but
+
+351
+00:12:08,320 --> 00:12:11,360
+then really through the financial crisis
+
+352
+00:12:10,000 --> 00:12:13,000
+is
+
+353
+00:12:11,360 --> 00:12:15,000
+it all starts with the client and it all
+
+354
+00:12:13,000 --> 00:12:16,520
+starts with
+
+355
+00:12:15,000 --> 00:12:17,760
+the client and the markets and what
+
+356
+00:12:16,520 --> 00:12:19,840
+they're trying to achieve and how you
+
+357
+00:12:17,760 --> 00:12:22,240
+can help them. What megatrends you can
+
+358
+00:12:19,840 --> 00:12:23,600
+be ahead of the curve for them on. What
+
+359
+00:12:22,240 --> 00:12:26,480
+risks you can be ahead of the curve for
+
+360
+00:12:23,600 --> 00:12:27,840
+them on. How you can help them How you
+
+361
+00:12:26,480 --> 00:12:29,920
+How you can be a real partner to them
+
+362
+00:12:27,840 --> 00:12:31,600
+when they need to make the three to five
+
+363
+00:12:29,920 --> 00:12:34,040
+really important portfolio decisions a
+
+364
+00:12:31,600 --> 00:12:35,680
+year. So, I always took that to heart.
+
+365
+00:12:34,040 --> 00:12:37,960
+But what I learned in the financial
+
+366
+00:12:35,680 --> 00:12:39,320
+crisis is that
+
+367
+00:12:37,960 --> 00:12:41,320
+clients have market risk, they also have
+
+368
+00:12:39,320 --> 00:12:43,520
+business risk.
+
+369
+00:12:41,320 --> 00:12:44,920
+And so, how do you help them think about
+
+370
+00:12:43,520 --> 00:12:47,640
+their business risk? Like how do you
+
+371
+00:12:44,920 --> 00:12:49,880
+help them think about the tail scenarios
+
+372
+00:12:47,640 --> 00:12:51,680
+that can really hurt them? How do you
+
+373
+00:12:49,880 --> 00:12:53,480
+help them think about
+
+374
+00:12:51,680 --> 00:12:55,120
+the probabilities of remote risk that
+
+375
+00:12:53,480 --> 00:12:56,680
+can really hurt them? And then how do
+
+376
+00:12:55,120 --> 00:12:57,960
+you also help them think about the right
+
+377
+00:12:56,680 --> 00:12:59,760
+tail? Like how do you help them think
+
+378
+00:12:57,960 --> 00:13:01,960
+about the megatrend that they're not
+
+379
+00:12:59,760 --> 00:13:03,800
+paying enough attention to that if
+
+380
+00:13:01,960 --> 00:13:05,480
+they don't start to dig into could cause
+
+381
+00:13:03,800 --> 00:13:07,200
+them to outperform in the future. And
+
+382
+00:13:05,480 --> 00:13:08,440
+so, for me it's always been about the
+
+383
+00:13:07,200 --> 00:13:09,760
+client, it's always been about the
+
+384
+00:13:08,440 --> 00:13:12,520
+markets, it's always been about the
+
+385
+00:13:09,760 --> 00:13:15,080
+curiosity. I really love this stuff. And
+
+386
+00:13:12,520 --> 00:13:17,280
+solving the puzzle and trying to figure
+
+387
+00:13:15,080 --> 00:13:19,800
+out what the good trades are going to be
+
+388
+00:13:17,280 --> 00:13:22,080
+in any given year, any given moment, or
+
+389
+00:13:19,800 --> 00:13:25,120
+how markets are going to react to the
+
+390
+00:13:22,080 --> 00:13:26,880
+environment is is sort of the thing that
+
+391
+00:13:25,120 --> 00:13:29,840
+gets me out of bed in the morning
+
+392
+00:13:26,880 --> 00:13:31,800
+really excited, but then I was lucky. I
+
+393
+00:13:29,840 --> 00:13:33,400
+was able to apply that in building
+
+394
+00:13:31,800 --> 00:13:36,720
+really deep client relationships that
+
+395
+00:13:33,400 --> 00:13:38,680
+have stood for 20 plus years where we're
+
+396
+00:13:36,720 --> 00:13:41,920
+in the intellectual pursuit together.
+
+397
+00:13:38,680 --> 00:13:43,880
+And I sit in an amazing seat. I see a
+
+398
+00:13:41,920 --> 00:13:46,680
+lot of incredible things. I speak to a
+
+399
+00:13:43,880 --> 00:13:48,560
+lot of brilliant investors.
+
+400
+00:13:46,680 --> 00:13:51,960
+And I just consider
+
+401
+00:13:48,560 --> 00:13:54,120
+my ecosystem something that I invest in
+
+402
+00:13:51,960 --> 00:13:55,720
+heavily and all the people that I'm
+
+403
+00:13:54,120 --> 00:13:58,640
+close to that I've covered for a long
+
+404
+00:13:55,720 --> 00:14:02,040
+time, all of our clients, I take the job
+
+405
+00:13:58,640 --> 00:14:06,280
+of helping them solve the puzzle of
+
+406
+00:14:02,040 --> 00:14:07,880
+markets and helping them ensure that
+
+407
+00:14:06,280 --> 00:14:10,000
+they're as safe in running their
+
+408
+00:14:07,880 --> 00:14:11,560
+businesses they possibly can be as
+
+409
+00:14:10,000 --> 00:14:12,560
+anybody in the industry and it's it's
+
+410
+00:14:11,560 --> 00:14:14,560
+it's what I thrive on.
+
+411
+00:14:12,560 --> 00:14:17,560
+>> You mentioned um Global Crossing,
+
+412
+00:14:14,560 --> 00:14:18,480
+WorldCom, and you know, that 2002 credit
+
+413
+00:14:17,560 --> 00:14:20,200
+cycle.
+
+414
+00:14:18,480 --> 00:14:22,520
+>> Enron, don't forget about Enron.
+
+415
+00:14:20,200 --> 00:14:25,480
+>> Of course Enron as well, the 25-year
+
+416
+00:14:22,520 --> 00:14:26,480
+anniversary of Chanos uncovering that
+
+417
+00:14:25,480 --> 00:14:30,000
+fraud.
+
+418
+00:14:26,480 --> 00:14:32,240
+Um but but 2002 was this period of the
+
+419
+00:14:30,000 --> 00:14:37,760
+advent of the cap structure arbitrage
+
+420
+00:14:32,240 --> 00:14:39,360
+trade, the the buy puts sell CDS trade.
+
+421
+00:14:37,760 --> 00:14:41,680
+And here's what I just wanted you to
+
+422
+00:14:39,360 --> 00:14:44,880
+reflect on as we start to really dive
+
+423
+00:14:41,680 --> 00:14:48,000
+into your role at Barclays is that
+
+424
+00:14:44,880 --> 00:14:51,320
+you've grown up with a very cross asset
+
+425
+00:14:48,000 --> 00:14:54,000
+DNA. That looking across the capital
+
+426
+00:14:51,320 --> 00:14:56,160
+structure for risks that are not the
+
+427
+00:14:54,000 --> 00:14:58,240
+same but are very related and looking
+
+428
+00:14:56,160 --> 00:15:00,120
+for mispricings
+
+429
+00:14:58,240 --> 00:15:02,360
+has been something that you were really
+
+430
+00:15:00,120 --> 00:15:04,480
+trained under. I'd love to just have you
+
+431
+00:15:02,360 --> 00:15:06,160
+talk about that a little bit as we get
+
+432
+00:15:04,480 --> 00:15:07,880
+into
+
+433
+00:15:06,160 --> 00:15:09,480
+your role at Barclays because a lot of
+
+434
+00:15:07,880 --> 00:15:12,320
+what you're doing there is integration
+
+435
+00:15:09,480 --> 00:15:14,360
+across asset classes as well. So tell us
+
+436
+00:15:12,320 --> 00:15:15,480
+about that kind of cross asset
+
+437
+00:15:14,360 --> 00:15:17,480
+upbringing.
+
+438
+00:15:15,480 --> 00:15:19,400
+>> So it was a bit of trial by fire. It was
+
+439
+00:15:17,480 --> 00:15:21,000
+a bit of trial and error.
+
+440
+00:15:19,400 --> 00:15:23,520
+We noticed on the equity derivatives
+
+441
+00:15:21,000 --> 00:15:26,320
+desk that clients were coming in who we
+
+442
+00:15:23,520 --> 00:15:28,800
+didn't know that well and were buying
+
+443
+00:15:26,320 --> 00:15:29,880
+way out of the money puts in autos and
+
+444
+00:15:28,800 --> 00:15:31,160
+airlines.
+
+445
+00:15:29,880 --> 00:15:32,240
+Like things that just historically like
+
+446
+00:15:31,160 --> 00:15:34,040
+didn't happen. It was like we almost
+
+447
+00:15:32,240 --> 00:15:36,920
+didn't know how to price it. Like
+
+448
+00:15:34,040 --> 00:15:38,440
+why would somebody want to buy a 25% of
+
+449
+00:15:36,920 --> 00:15:40,000
+spot
+
+450
+00:15:38,440 --> 00:15:41,360
+18-month put?
+
+451
+00:15:40,000 --> 00:15:43,240
+And they're like, "Okay, if you look at
+
+452
+00:15:41,360 --> 00:15:44,760
+this from a traditional
+
+453
+00:15:43,240 --> 00:15:46,520
+equity derivatives lens, if you just
+
+454
+00:15:44,760 --> 00:15:48,440
+model this from a traditional equity
+
+455
+00:15:46,520 --> 00:15:51,440
+derivatives perspective, you're supposed
+
+456
+00:15:48,440 --> 00:15:53,440
+to sell those puts at that price because
+
+457
+00:15:51,440 --> 00:15:54,520
+it's very rich to fair value." But then
+
+458
+00:15:53,440 --> 00:15:57,320
+there was a whole other side of the
+
+459
+00:15:54,520 --> 00:15:59,200
+trade. And then they would be
+
+460
+00:15:57,320 --> 00:16:00,560
+transacting with us on the credit side
+
+461
+00:15:59,200 --> 00:16:02,920
+of the house
+
+462
+00:16:00,560 --> 00:16:04,720
+and selling CDS and creating this
+
+463
+00:16:02,920 --> 00:16:06,440
+relative value trade that had a lot of
+
+464
+00:16:04,720 --> 00:16:07,760
+value in it for them.
+
+465
+00:16:06,440 --> 00:16:09,920
+And
+
+466
+00:16:07,760 --> 00:16:11,720
+so we kind of started spinning on it,
+
+467
+00:16:09,920 --> 00:16:13,200
+realizing what was happening, and
+
+468
+00:16:11,720 --> 00:16:16,480
+decided we wanted to really be able to
+
+469
+00:16:13,200 --> 00:16:19,000
+help our our clients as the intersection
+
+470
+00:16:16,480 --> 00:16:21,040
+of capital structure
+
+471
+00:16:19,000 --> 00:16:23,360
+investing arbitrage really started to
+
+472
+00:16:21,040 --> 00:16:25,080
+take shape at that point. And so the
+
+473
+00:16:23,360 --> 00:16:27,640
+firm had the foresight to create what
+
+474
+00:16:25,080 --> 00:16:29,560
+became the cross-asset sales desk, and I
+
+475
+00:16:27,640 --> 00:16:32,880
+was an original member of that desk, and
+
+476
+00:16:29,560 --> 00:16:35,880
+we moved into uh we moved to the credit
+
+477
+00:16:32,880 --> 00:16:38,080
+floor, and we covered clients for
+
+478
+00:16:35,880 --> 00:16:40,280
+everything across credit investing and
+
+479
+00:16:38,080 --> 00:16:42,720
+equity investing, and really focused on
+
+480
+00:16:40,280 --> 00:16:43,760
+this client base that was emerging.
+
+481
+00:16:42,720 --> 00:16:46,280
+And it we were ahead of the curve in
+
+482
+00:16:43,760 --> 00:16:49,320
+doing it. And what I learned that going
+
+483
+00:16:46,280 --> 00:16:53,520
+from having spent
+
+484
+00:16:49,320 --> 00:16:55,160
+This was 2006, so 5 years in equities
+
+485
+00:16:53,520 --> 00:16:58,120
+and equity derivatives and convertibles
+
+486
+00:16:55,160 --> 00:16:59,720
+at that point, to then learning about
+
+487
+00:16:58,120 --> 00:17:01,720
+credit investing and learning about
+
+488
+00:16:59,720 --> 00:17:03,240
+credit derivatives and learning about
+
+489
+00:17:01,720 --> 00:17:04,600
+CDS,
+
+490
+00:17:03,240 --> 00:17:06,400
+and then and then helping clients on
+
+491
+00:17:04,600 --> 00:17:07,920
+both sides of the journey and and
+
+492
+00:17:06,400 --> 00:17:09,959
+helping the firm just learn and get
+
+493
+00:17:07,920 --> 00:17:11,560
+smart about it, it was an unbelievable
+
+494
+00:17:09,959 --> 00:17:13,920
+experience. And that's kind of how it
+
+495
+00:17:11,560 --> 00:17:15,360
+all happened, but that then opened my
+
+496
+00:17:13,920 --> 00:17:17,600
+eyes to
+
+497
+00:17:15,360 --> 00:17:19,280
+risk factors, business risk, but also
+
+498
+00:17:17,600 --> 00:17:20,720
+really just how the world is very
+
+499
+00:17:19,280 --> 00:17:22,040
+interconnected.
+
+500
+00:17:20,720 --> 00:17:24,400
+You think if you can just sit in your
+
+501
+00:17:22,040 --> 00:17:25,839
+silo and sit in your zone and be expert
+
+502
+00:17:24,400 --> 00:17:27,600
+at that that everything will work out,
+
+503
+00:17:25,839 --> 00:17:30,120
+but the truth is
+
+504
+00:17:27,600 --> 00:17:33,280
+and increasingly since then there are so
+
+505
+00:17:30,120 --> 00:17:35,360
+many exogenous factors that matter in
+
+506
+00:17:33,280 --> 00:17:36,720
+how you manage risk, how you allocate
+
+507
+00:17:35,360 --> 00:17:37,960
+capital,
+
+508
+00:17:36,720 --> 00:17:40,160
+and how you think about the way the
+
+509
+00:17:37,960 --> 00:17:42,000
+world's going to change and shift that I
+
+510
+00:17:40,160 --> 00:17:44,360
+got to see it on the front lines at a
+
+511
+00:17:42,000 --> 00:17:46,080
+very young age, um
+
+512
+00:17:44,360 --> 00:17:49,080
+and get steeped in it ahead of like a
+
+513
+00:17:46,080 --> 00:17:50,720
+very difficult period where
+
+514
+00:17:49,080 --> 00:17:52,200
+we had a crisis that was actually born
+
+515
+00:17:50,720 --> 00:17:55,440
+of the credit market.
+
+516
+00:17:52,200 --> 00:17:58,680
+>> Yeah, for sure. And um so you were your
+
+517
+00:17:55,440 --> 00:18:03,240
+time at Goldman was through the kind of
+
+518
+00:17:58,680 --> 00:18:06,480
+past past 2010 into 2015 or so. Um tell
+
+519
+00:18:03,240 --> 00:18:09,680
+us and and of course you did some work
+
+520
+00:18:06,480 --> 00:18:10,960
+and in crypto uh for Stone Ridge,
+
+521
+00:18:09,680 --> 00:18:13,800
+another dear friend of ours, Ross
+
+522
+00:18:10,960 --> 00:18:16,520
+Stevens, founder of that firm.
+
+523
+00:18:13,800 --> 00:18:19,400
+Tell us about how you came across
+
+524
+00:18:16,520 --> 00:18:22,280
+Barclays and you know, the the business
+
+525
+00:18:19,400 --> 00:18:25,680
+plan that you effectively
+
+526
+00:18:22,280 --> 00:18:27,240
+sought to put in place as you started
+
+527
+00:18:25,680 --> 00:18:30,560
+that conversation.
+
+528
+00:18:27,240 --> 00:18:32,280
+>> Sure. So look, I spent almost 19 years
+
+529
+00:18:30,560 --> 00:18:34,840
+at Goldman Sachs
+
+530
+00:18:32,280 --> 00:18:36,240
+doing various roles
+
+531
+00:18:34,840 --> 00:18:38,240
+and just had a really incredible
+
+532
+00:18:36,240 --> 00:18:39,640
+experience
+
+533
+00:18:38,240 --> 00:18:41,640
+learning about the business, growing
+
+534
+00:18:39,640 --> 00:18:43,320
+within the business.
+
+535
+00:18:41,640 --> 00:18:45,760
+Then I had the opportunity to to work
+
+536
+00:18:43,320 --> 00:18:47,320
+with Ross and team
+
+537
+00:18:45,760 --> 00:18:49,920
+to do something entrepreneurial, which
+
+538
+00:18:47,320 --> 00:18:51,840
+was another just incredible experience.
+
+539
+00:18:49,920 --> 00:18:53,840
+And really like it was born out of my
+
+540
+00:18:51,840 --> 00:18:55,440
+curiosity in markets. Like crypto is an
+
+541
+00:18:53,840 --> 00:18:56,800
+emerging thing.
+
+542
+00:18:55,440 --> 00:18:59,280
+The more time I spent on it, the more
+
+543
+00:18:56,800 --> 00:19:01,320
+interested I was in it. And the idea of
+
+544
+00:18:59,280 --> 00:19:02,920
+like trying to help a team build a
+
+545
+00:19:01,320 --> 00:19:05,440
+business almost from the ground up was
+
+546
+00:19:02,920 --> 00:19:07,920
+something that I was very lucky to to
+
+547
+00:19:05,440 --> 00:19:09,480
+get to try and get to do. And so when
+
+548
+00:19:07,920 --> 00:19:11,960
+when I kind of put both of those
+
+549
+00:19:09,480 --> 00:19:13,320
+experiences in a blender
+
+550
+00:19:11,960 --> 00:19:16,640
+the Barclays opportunity was
+
+551
+00:19:13,320 --> 00:19:20,000
+unbelievably interesting because
+
+552
+00:19:16,640 --> 00:19:22,320
+it was a combination of
+
+553
+00:19:20,000 --> 00:19:24,120
+business building and
+
+554
+00:19:22,320 --> 00:19:26,080
+really being like steeped in capital
+
+555
+00:19:24,120 --> 00:19:28,960
+markets and close to the client base
+
+556
+00:19:26,080 --> 00:19:32,080
+that I loved. And it was a business that
+
+557
+00:19:28,960 --> 00:19:34,600
+had incredible potential, just needed a
+
+558
+00:19:32,080 --> 00:19:36,560
+new strategy, needed new leadership, and
+
+559
+00:19:34,600 --> 00:19:39,680
+I felt uniquely positioned to do it
+
+560
+00:19:36,560 --> 00:19:42,160
+because I'd had the traditional Wall
+
+561
+00:19:39,680 --> 00:19:43,560
+Street experience, and then I'd had the
+
+562
+00:19:42,160 --> 00:19:45,080
+entrepreneurial experience, which
+
+563
+00:19:43,560 --> 00:19:47,200
+teaches you all kinds of new skills.
+
+564
+00:19:45,080 --> 00:19:48,920
+Like your antenna goes up to totally
+
+565
+00:19:47,200 --> 00:19:50,440
+different risks. You think about
+
+566
+00:19:48,920 --> 00:19:51,720
+building businesses in different ways.
+
+567
+00:19:50,440 --> 00:19:54,600
+You think about everything in different
+
+568
+00:19:51,720 --> 00:19:56,520
+ways. And so the confluence of those two
+
+569
+00:19:54,600 --> 00:19:58,960
+experiences
+
+570
+00:19:56,520 --> 00:20:00,440
+set me up in in hindsight, uh I'm
+
+571
+00:19:58,960 --> 00:20:02,120
+approaching my 3-year anniversary here
+
+572
+00:20:00,440 --> 00:20:03,840
+at Barclays,
+
+573
+00:20:02,120 --> 00:20:04,880
+really well. Like
+
+574
+00:20:03,840 --> 00:20:07,480
+I
+
+575
+00:20:04,880 --> 00:20:09,600
+I built instincts that I I probably
+
+576
+00:20:07,480 --> 00:20:10,640
+hadn't had just during my Goldman
+
+577
+00:20:09,600 --> 00:20:13,000
+journey.
+
+578
+00:20:10,640 --> 00:20:14,760
+And I think it's helped me focus on
+
+579
+00:20:13,000 --> 00:20:18,040
+really truly the things that mattered to
+
+580
+00:20:14,760 --> 00:20:19,640
+get help get this business to the place
+
+581
+00:20:18,040 --> 00:20:21,800
+that it is today, and we're proud of the
+
+582
+00:20:19,640 --> 00:20:24,440
+growth of it. But again, like life is a
+
+583
+00:20:21,800 --> 00:20:26,680
+journey, and and you sort of
+
+584
+00:20:24,440 --> 00:20:29,160
+as long as you're constantly learning, I
+
+585
+00:20:26,680 --> 00:20:30,920
+I think it continues to set you up
+
+586
+00:20:29,160 --> 00:20:32,240
+better and better for whatever comes
+
+587
+00:20:30,920 --> 00:20:33,600
+next. And
+
+588
+00:20:32,240 --> 00:20:36,000
+I feel very fortunate to have
+
+589
+00:20:33,600 --> 00:20:37,120
+experienced that in in my path to this
+
+590
+00:20:36,000 --> 00:20:39,200
+point.
+
+591
+00:20:37,120 --> 00:20:43,280
+>> Well, we said we're going to really
+
+592
+00:20:39,200 --> 00:20:45,880
+evaluate change. And uh your your role
+
+593
+00:20:43,280 --> 00:20:48,280
+is global head of equities distribution,
+
+594
+00:20:45,880 --> 00:20:51,320
+and the distribution part is really all
+
+595
+00:20:48,280 --> 00:20:54,800
+about clients. And so I'd love to start
+
+596
+00:20:51,320 --> 00:20:57,760
+there and ask you to give us some
+
+597
+00:20:54,800 --> 00:21:00,320
+background on the global client base
+
+598
+00:20:57,760 --> 00:21:01,600
+at Barcap. So just tell us
+
+599
+00:21:00,320 --> 00:21:03,720
+you know, give us a sense as to what
+
+600
+00:21:01,600 --> 00:21:05,760
+that looks like right now.
+
+601
+00:21:03,720 --> 00:21:07,840
+>> The world has changed and evolved a lot.
+
+602
+00:21:05,760 --> 00:21:09,280
+There have definitely been periods where
+
+603
+00:21:07,840 --> 00:21:11,120
+the hedge fund industry was on the back
+
+604
+00:21:09,280 --> 00:21:12,600
+foot. We're in a totally different
+
+605
+00:21:11,120 --> 00:21:15,120
+period now.
+
+606
+00:21:12,600 --> 00:21:16,920
+Hedge fund AUM is north of $5 trillion
+
+607
+00:21:15,120 --> 00:21:18,920
+and if you look at
+
+608
+00:21:16,920 --> 00:21:20,840
+two major contributors to that, it's the
+
+609
+00:21:18,920 --> 00:21:22,440
+growth of the multi-managers. It's the
+
+610
+00:21:20,840 --> 00:21:25,760
+growth of the quant funds.
+
+611
+00:21:22,440 --> 00:21:27,960
+If you look back, multi-managers in 2017
+
+612
+00:21:25,760 --> 00:21:31,520
+were just north of about 100 billion in
+
+613
+00:21:27,960 --> 00:21:33,600
+AUM. They've CAGR'd at 17% over the last
+
+614
+00:21:31,520 --> 00:21:35,280
+9 years and are pushing half a trillion
+
+615
+00:21:33,600 --> 00:21:38,160
+dollars of AUM.
+
+616
+00:21:35,280 --> 00:21:39,400
+And that's industrial alpha at scale.
+
+617
+00:21:38,160 --> 00:21:41,360
+And so
+
+618
+00:21:39,400 --> 00:21:43,800
+with their growth pushing the growth of
+
+619
+00:21:41,360 --> 00:21:45,440
+the industry, they have different needs
+
+620
+00:21:43,800 --> 00:21:47,640
+than
+
+621
+00:21:45,440 --> 00:21:49,280
+some of the previous players in the
+
+622
+00:21:47,640 --> 00:21:51,400
+industry and so it's it's forced the
+
+623
+00:21:49,280 --> 00:21:52,440
+entire industry to evolve and change.
+
+624
+00:21:51,400 --> 00:21:54,720
+And then if you think about the quant
+
+625
+00:21:52,440 --> 00:21:56,120
+funds, we spoke about AI and cloud code
+
+626
+00:21:54,720 --> 00:21:57,840
+earlier.
+
+627
+00:21:56,120 --> 00:22:00,000
+What they've been able to do, the alpha
+
+628
+00:21:57,840 --> 00:22:02,640
+they've been able to generate, close to
+
+629
+00:22:00,000 --> 00:22:05,920
+6% alpha versus their benchmark since
+
+630
+00:22:02,640 --> 00:22:08,240
+2020 is just amazing and it's attracting
+
+631
+00:22:05,920 --> 00:22:10,800
+a lot of investment. And they're using
+
+632
+00:22:08,240 --> 00:22:14,360
+data sets and machine learning
+
+633
+00:22:10,800 --> 00:22:17,080
+and compute to to to drive outcomes.
+
+634
+00:22:14,360 --> 00:22:19,720
+And so look, we sit at the we sit at the
+
+635
+00:22:17,080 --> 00:22:21,880
+intersection of
+
+636
+00:22:19,720 --> 00:22:23,640
+the most sophisticated institutional
+
+637
+00:22:21,880 --> 00:22:25,760
+investors in the world and the most
+
+638
+00:22:23,640 --> 00:22:27,800
+dynamic capital markets that I've been a
+
+639
+00:22:25,760 --> 00:22:29,970
+part of in 25 years. It's an
+
+640
+00:22:27,800 --> 00:22:31,480
+unbelievably unique seat. And the only
+
+641
+00:22:29,970 --> 00:22:33,480
+[snorts] constant is change. But if you
+
+642
+00:22:31,480 --> 00:22:34,320
+think about what the multi-managers
+
+643
+00:22:33,480 --> 00:22:36,080
+want, when you think about this
+
+644
+00:22:34,320 --> 00:22:38,040
+industrialized alpha at scale, when you
+
+645
+00:22:36,080 --> 00:22:39,680
+think about what these quant funds want,
+
+646
+00:22:38,040 --> 00:22:41,960
+when you think about the rest of our
+
+647
+00:22:39,680 --> 00:22:44,440
+institutional investor base and what
+
+648
+00:22:41,960 --> 00:22:47,920
+they want, it's different things pretty
+
+649
+00:22:44,440 --> 00:22:50,880
+consistently, but one thing holds true.
+
+650
+00:22:47,920 --> 00:22:52,840
+They want you to be a thought partner in
+
+651
+00:22:50,880 --> 00:22:54,400
+their journey and help them outperform.
+
+652
+00:22:52,840 --> 00:22:56,120
+It's different for pensions, it's
+
+653
+00:22:54,400 --> 00:22:58,000
+different for advised wealth, it's
+
+654
+00:22:56,120 --> 00:22:59,320
+different for quant funds, it's
+
+655
+00:22:58,000 --> 00:23:01,920
+different for different for traditional
+
+656
+00:22:59,320 --> 00:23:04,000
+asset managers, but all in all, that's a
+
+657
+00:23:01,920 --> 00:23:05,760
+big part of what we do. We have a big
+
+658
+00:23:04,000 --> 00:23:07,760
+content strategy. We want to be ahead of
+
+659
+00:23:05,760 --> 00:23:10,200
+the curve on everything happening, and
+
+660
+00:23:07,760 --> 00:23:12,680
+we want to really help amplify our
+
+661
+00:23:10,200 --> 00:23:15,000
+insights into each one of these
+
+662
+00:23:12,680 --> 00:23:16,800
+institutional investor cohorts at every
+
+663
+00:23:15,000 --> 00:23:18,160
+step of the journey. And then what else
+
+664
+00:23:16,800 --> 00:23:19,640
+do they need? They need to be able to
+
+665
+00:23:18,160 --> 00:23:22,800
+execute
+
+666
+00:23:19,640 --> 00:23:25,200
+seamlessly, flawlessly,
+
+667
+00:23:22,800 --> 00:23:27,160
+at scale, globally, across all products
+
+668
+00:23:25,200 --> 00:23:28,760
+within your ecosystem. So when we think
+
+669
+00:23:27,160 --> 00:23:31,480
+about our equities business, we think
+
+670
+00:23:28,760 --> 00:23:34,080
+about the interconnectedness prime,
+
+671
+00:23:31,480 --> 00:23:36,080
+cash, derivatives, electronic trading,
+
+672
+00:23:34,080 --> 00:23:37,880
+and the different regions, that all
+
+673
+00:23:36,080 --> 00:23:40,560
+needs to function seamlessly in one
+
+674
+00:23:37,880 --> 00:23:42,560
+ecosystem. Equities when done well is an
+
+675
+00:23:40,560 --> 00:23:44,840
+ecosystem business, and that's become
+
+676
+00:23:42,560 --> 00:23:46,440
+increasingly more important with the
+
+677
+00:23:44,840 --> 00:23:48,840
+changes that I mentioned in the
+
+678
+00:23:46,440 --> 00:23:50,760
+composition of the client base. So for
+
+679
+00:23:48,840 --> 00:23:53,040
+us, it's about how well does the system
+
+680
+00:23:50,760 --> 00:23:54,280
+work? How well does the machine work?
+
+681
+00:23:53,040 --> 00:23:57,360
+What about the consistency of the
+
+682
+00:23:54,280 --> 00:23:58,800
+services we provide? Do we have the
+
+683
+00:23:57,360 --> 00:24:00,800
+resources you need in Asia? Do we have
+
+684
+00:23:58,800 --> 00:24:03,320
+the resources you need in Europe? Do we
+
+685
+00:24:00,800 --> 00:24:04,560
+have the resources you need in the US?
+
+686
+00:24:03,320 --> 00:24:06,320
+Do we tie it together across all
+
+687
+00:24:04,560 --> 00:24:08,440
+products?
+
+688
+00:24:06,320 --> 00:24:10,360
+Are we solutions-oriented?
+
+689
+00:24:08,440 --> 00:24:12,040
+And the good news is, we're checking all
+
+690
+00:24:10,360 --> 00:24:13,960
+those boxes now, and it's helped our
+
+691
+00:24:12,040 --> 00:24:15,560
+business grow a lot.
+
+692
+00:24:13,960 --> 00:24:18,040
+But that's really what matters when you
+
+693
+00:24:15,560 --> 00:24:19,840
+think about the client base.
+
+694
+00:24:18,040 --> 00:24:21,160
+It's going to constantly change. I
+
+695
+00:24:19,840 --> 00:24:23,960
+mentioned the changes we've witnessed
+
+696
+00:24:21,160 --> 00:24:24,880
+over the last bit, but
+
+697
+00:24:23,960 --> 00:24:26,880
+I don't know what this world's going to
+
+698
+00:24:24,880 --> 00:24:28,960
+look like in 5 years. So for us, it's
+
+699
+00:24:26,880 --> 00:24:32,040
+really important to build an all-weather
+
+700
+00:24:28,960 --> 00:24:34,960
+business that can adjust and adapt to
+
+701
+00:24:32,040 --> 00:24:37,240
+whatever changes come our way, and that
+
+702
+00:24:34,960 --> 00:24:39,720
+really, most critically, puts us in the
+
+703
+00:24:37,240 --> 00:24:40,960
+best position to service all of these
+
+704
+00:24:39,720 --> 00:24:44,040
+clients
+
+705
+00:24:40,960 --> 00:24:45,040
+over the cycle and over many cycles,
+
+706
+00:24:44,040 --> 00:24:46,600
+and really help them with their
+
+707
+00:24:45,040 --> 00:24:48,320
+investment process and help them with
+
+708
+00:24:46,600 --> 00:24:51,040
+their outperformance.
+
+709
+00:24:48,320 --> 00:24:53,240
+>> What would you say, relative to a decade
+
+710
+00:24:51,040 --> 00:24:55,240
+ago, how would you characterize the
+
+711
+00:24:53,240 --> 00:24:57,160
+manner in which the institutional client
+
+712
+00:24:55,240 --> 00:25:00,320
+base is consuming
+
+713
+00:24:57,160 --> 00:25:02,880
+research and strategy at Barclays
+
+714
+00:25:00,320 --> 00:25:05,720
+versus a a decade ago. What insights can
+
+715
+00:25:02,880 --> 00:25:08,320
+you share in terms of where the demand
+
+716
+00:25:05,720 --> 00:25:11,040
+for new ideas is relative to where it
+
+717
+00:25:08,320 --> 00:25:12,880
+was again, let's say a decade ago?
+
+718
+00:25:11,040 --> 00:25:15,400
+>> I think it's more important than ever.
+
+719
+00:25:12,880 --> 00:25:17,120
+Weirdly, you would think that
+
+720
+00:25:15,400 --> 00:25:19,320
+data drives everything and and data is a
+
+721
+00:25:17,120 --> 00:25:21,880
+critical part of our clients' journey
+
+722
+00:25:19,320 --> 00:25:24,240
+and our journey, but
+
+723
+00:25:21,880 --> 00:25:25,920
+I think for a while, probably pretty
+
+724
+00:25:24,240 --> 00:25:27,560
+similar to what what you kind of went
+
+725
+00:25:25,920 --> 00:25:28,840
+through early in your career when the
+
+726
+00:25:27,560 --> 00:25:30,720
+clients were telling you that nobody was
+
+727
+00:25:28,840 --> 00:25:32,400
+calling them, I think there's been sort
+
+728
+00:25:30,720 --> 00:25:34,720
+of like a
+
+729
+00:25:32,400 --> 00:25:36,400
+a bit of a hollowing out of the human
+
+730
+00:25:34,720 --> 00:25:38,280
+touch in the business.
+
+731
+00:25:36,400 --> 00:25:40,680
+A lot of things have moved to typing to
+
+732
+00:25:38,280 --> 00:25:43,160
+each other versus speaking to each other
+
+733
+00:25:40,680 --> 00:25:45,040
+and different um
+
+734
+00:25:43,160 --> 00:25:46,720
+means of communication.
+
+735
+00:25:45,040 --> 00:25:48,160
+For me and for us and what's a big part
+
+736
+00:25:46,720 --> 00:25:49,960
+of our business is we've just doubled
+
+737
+00:25:48,160 --> 00:25:51,640
+down on that human touch.
+
+738
+00:25:49,960 --> 00:25:53,240
+Cuz our belief is that we live in a
+
+739
+00:25:51,640 --> 00:25:55,080
+world where
+
+740
+00:25:53,240 --> 00:25:56,760
+deciphering signal from noise is more
+
+741
+00:25:55,080 --> 00:25:59,040
+important than it's ever been.
+
+742
+00:25:56,760 --> 00:26:01,480
+And there's so much coming at all of us
+
+743
+00:25:59,040 --> 00:26:02,720
+constantly, social media, traditional
+
+744
+00:26:01,480 --> 00:26:05,400
+media,
+
+745
+00:26:02,720 --> 00:26:08,040
+tons of research, it's just very very
+
+746
+00:26:05,400 --> 00:26:09,520
+hard to stay on top of it all and it's
+
+747
+00:26:08,040 --> 00:26:12,040
+never been more important to be able to
+
+748
+00:26:09,520 --> 00:26:14,840
+decipher signal from noise.
+
+749
+00:26:12,040 --> 00:26:16,840
+And we have some incredible analysts
+
+750
+00:26:14,840 --> 00:26:18,960
+in our research group. We have a
+
+751
+00:26:16,840 --> 00:26:21,480
+tactical strategies group that's global
+
+752
+00:26:18,960 --> 00:26:23,360
+that's just helping the clients with
+
+753
+00:26:21,480 --> 00:26:25,280
+the mega trends and the minute-to-minute
+
+754
+00:26:23,360 --> 00:26:26,920
+in and out of the market. We've got
+
+755
+00:26:25,280 --> 00:26:28,640
+desk-based analysts that are very deep
+
+756
+00:26:26,920 --> 00:26:30,600
+in their sectors. We've got specialist
+
+757
+00:26:28,640 --> 00:26:32,960
+sales people that are very deep in their
+
+758
+00:26:30,600 --> 00:26:34,560
+sectors. We have practitioners that are
+
+759
+00:26:32,960 --> 00:26:37,760
+best in class.
+
+760
+00:26:34,560 --> 00:26:39,600
+And so what I've experienced is that
+
+761
+00:26:37,760 --> 00:26:42,560
+whether it's research or just the entire
+
+762
+00:26:39,600 --> 00:26:44,600
+ecosystem, that traditional touch,
+
+763
+00:26:42,560 --> 00:26:46,200
+that ability to connect with a human
+
+764
+00:26:44,600 --> 00:26:47,480
+being who you have reps with, who you
+
+765
+00:26:46,200 --> 00:26:49,920
+trust
+
+766
+00:26:47,480 --> 00:26:51,040
+in moments where major decisions have to
+
+767
+00:26:49,920 --> 00:26:54,000
+get made
+
+768
+00:26:51,040 --> 00:26:57,440
+is as important as it's ever been
+
+769
+00:26:54,000 --> 00:27:00,000
+and we're all about that and we think
+
+770
+00:26:57,440 --> 00:27:02,160
+we're best in class in that human touch
+
+771
+00:27:00,000 --> 00:27:04,600
+and in that connectivity
+
+772
+00:27:02,160 --> 00:27:07,040
+and we've got really talented people
+
+773
+00:27:04,600 --> 00:27:10,120
+across the ecosystem and I'm just
+
+774
+00:27:07,040 --> 00:27:11,760
+constantly out on the trading floor
+
+775
+00:27:10,120 --> 00:27:12,960
+talking to clients, making sure
+
+776
+00:27:11,760 --> 00:27:15,000
+everybody's on the phone with their
+
+777
+00:27:12,960 --> 00:27:17,200
+clients and just making sure that the
+
+778
+00:27:15,000 --> 00:27:19,760
+right messages get cascaded particularly
+
+779
+00:27:17,200 --> 00:27:21,680
+like times like this.
+
+780
+00:27:19,760 --> 00:27:23,160
+There's a lot happening in markets. It's
+
+781
+00:27:21,680 --> 00:27:26,120
+been a really long year. People are
+
+782
+00:27:23,160 --> 00:27:28,920
+exhausted but there are major mega
+
+783
+00:27:26,120 --> 00:27:30,200
+trends that I think have tons of
+
+784
+00:27:28,920 --> 00:27:31,480
+momentum
+
+785
+00:27:30,200 --> 00:27:33,240
+and there are just lots of ways to win
+
+786
+00:27:31,480 --> 00:27:34,440
+out there and so it's very important
+
+787
+00:27:33,240 --> 00:27:36,080
+that
+
+788
+00:27:34,440 --> 00:27:38,360
+you don't get
+
+789
+00:27:36,080 --> 00:27:40,080
+overly fixated on
+
+790
+00:27:38,360 --> 00:27:41,680
+some bit of noise or some bit of
+
+791
+00:27:40,080 --> 00:27:44,040
+short-termism
+
+792
+00:27:41,680 --> 00:27:46,800
+when there's just a lot to play for if
+
+793
+00:27:44,040 --> 00:27:48,480
+you have perspective. And that permeates
+
+794
+00:27:46,800 --> 00:27:51,320
+the way we approach the business.
+
+795
+00:27:48,480 --> 00:27:54,000
+>> You mentioned talk you mentioned the
+
+796
+00:27:51,320 --> 00:27:55,320
+just strong growth in the hedge fund
+
+797
+00:27:54,000 --> 00:27:58,000
+complex
+
+798
+00:27:55,320 --> 00:27:59,840
+not going away continuing to
+
+799
+00:27:58,000 --> 00:28:01,240
+add lots of capital. It's
+
+800
+00:27:59,840 --> 00:28:04,560
+a global
+
+801
+00:28:01,240 --> 00:28:07,280
+growth but it's very US-centric as well.
+
+802
+00:28:04,560 --> 00:28:10,680
+As you go outside the United States and
+
+803
+00:28:07,280 --> 00:28:12,720
+you travel to to Asia to Europe it's a
+
+804
+00:28:10,680 --> 00:28:15,000
+different investor base. They consume
+
+805
+00:28:12,720 --> 00:28:16,520
+products differently.
+
+806
+00:28:15,000 --> 00:28:19,640
+Some of them are derivative products
+
+807
+00:28:16,520 --> 00:28:21,640
+that are very different than the US
+
+808
+00:28:19,640 --> 00:28:23,360
+derivative product landscape. To talk us
+
+809
+00:28:21,640 --> 00:28:25,240
+talk to us about that.
+
+810
+00:28:23,360 --> 00:28:27,640
+>> Sure so look
+
+811
+00:28:25,240 --> 00:28:30,200
+what I'll say is that
+
+812
+00:28:27,640 --> 00:28:31,680
+every pocket of capital globally in the
+
+813
+00:28:30,200 --> 00:28:33,880
+institutional realm
+
+814
+00:28:31,680 --> 00:28:35,400
+has become so dynamic over the last five
+
+815
+00:28:33,880 --> 00:28:37,000
+or 10 years.
+
+816
+00:28:35,400 --> 00:28:39,320
+And so
+
+817
+00:28:37,000 --> 00:28:41,200
+I think they're constantly searching for
+
+818
+00:28:39,320 --> 00:28:44,080
+the best opportunity set
+
+819
+00:28:41,200 --> 00:28:48,160
+and they're agnostic to asset class or
+
+820
+00:28:44,080 --> 00:28:50,280
+duration or liquidity profile
+
+821
+00:28:48,160 --> 00:28:52,080
+and so it's a
+
+822
+00:28:50,280 --> 00:28:53,360
+constant journey
+
+823
+00:28:52,080 --> 00:28:55,400
+to meet with these clients and
+
+824
+00:28:53,360 --> 00:28:58,520
+understand what they're thinking about
+
+825
+00:28:55,400 --> 00:29:00,920
+and just help them solve their problems
+
+826
+00:28:58,520 --> 00:29:03,200
+and find places to allocate capital.
+
+827
+00:29:00,920 --> 00:29:04,480
+What I'll say is a rising tide lifts all
+
+828
+00:29:03,200 --> 00:29:06,800
+boats
+
+829
+00:29:04,480 --> 00:29:10,080
+and so this whole AI impulse, this new
+
+830
+00:29:06,800 --> 00:29:13,360
+tech phase shift impulse is driving tons
+
+831
+00:29:10,080 --> 00:29:16,280
+of investment across power,
+
+832
+00:29:13,360 --> 00:29:18,200
+infrastructure, data center build-outs,
+
+833
+00:29:16,280 --> 00:29:21,480
+traditional equities
+
+834
+00:29:18,200 --> 00:29:24,280
+traditional credit, private credit
+
+835
+00:29:21,480 --> 00:29:27,520
+different hybrid capital solutions
+
+836
+00:29:24,280 --> 00:29:31,240
+commodities. It's just an unbelievably
+
+837
+00:29:27,520 --> 00:29:34,360
+interesting time for every investor
+
+838
+00:29:31,240 --> 00:29:36,560
+that has expertise in these worlds
+
+839
+00:29:34,360 --> 00:29:38,760
+across the globe. And so
+
+840
+00:29:36,560 --> 00:29:40,680
+I find my meetings everywhere I go to be
+
+841
+00:29:38,760 --> 00:29:45,080
+very dynamic and I find the capital to
+
+842
+00:29:40,680 --> 00:29:49,000
+be very global and facile across
+
+843
+00:29:45,080 --> 00:29:51,720
+geographies and different asset classes.
+
+844
+00:29:49,000 --> 00:29:53,520
+What I'll say is Asia is having a
+
+845
+00:29:51,720 --> 00:29:55,560
+massive resurgence.
+
+846
+00:29:53,520 --> 00:29:58,120
+When you look at the major growth and a
+
+847
+00:29:55,560 --> 00:29:59,760
+lot of the P&L drivers for some of the
+
+848
+00:29:58,120 --> 00:30:02,160
+multi-managers, some of the traditional
+
+849
+00:29:59,760 --> 00:30:03,160
+asset managers and a lot of the quant
+
+850
+00:30:02,160 --> 00:30:05,440
+funds
+
+851
+00:30:03,160 --> 00:30:07,560
+Asia is the biggest growth engine.
+
+852
+00:30:05,440 --> 00:30:09,800
+And there's been a lot of alpha in those
+
+853
+00:30:07,560 --> 00:30:12,640
+markets for people and I think it all
+
+854
+00:30:09,800 --> 00:30:15,840
+just comes back to the core mega trend
+
+855
+00:30:12,640 --> 00:30:19,200
+which is when you think about this new
+
+856
+00:30:15,840 --> 00:30:21,880
+technology phase shift the geographies
+
+857
+00:30:19,200 --> 00:30:23,440
+that are best positioned are obviously
+
+858
+00:30:21,880 --> 00:30:25,000
+the US. We talk a lot about US
+
+859
+00:30:23,440 --> 00:30:27,600
+exceptionalism, there's a desire to
+
+860
+00:30:25,000 --> 00:30:29,320
+diversify but Asia is its own tech
+
+861
+00:30:27,600 --> 00:30:33,080
+nexus.
+
+862
+00:30:29,320 --> 00:30:34,800
+And so people have figured that out
+
+863
+00:30:33,080 --> 00:30:35,880
+they've gone deep on the opportunity set
+
+864
+00:30:34,800 --> 00:30:37,760
+there
+
+865
+00:30:35,880 --> 00:30:40,200
+and they've shifted resources and
+
+866
+00:30:37,760 --> 00:30:42,840
+allocated resources and raised even more
+
+867
+00:30:40,200 --> 00:30:44,400
+capital to focus on Asia and so
+
+868
+00:30:42,840 --> 00:30:45,960
+I would just say that watch Asia
+
+869
+00:30:44,400 --> 00:30:48,160
+closely. Some of the best performing
+
+870
+00:30:45,960 --> 00:30:49,440
+stock markets in the world are there.
+
+871
+00:30:48,160 --> 00:30:51,520
+Some of the best performing quant
+
+872
+00:30:49,440 --> 00:30:54,040
+portfolios in the world are there. And
+
+873
+00:30:51,520 --> 00:30:56,800
+it's a true tech nexus, and so as we
+
+874
+00:30:54,040 --> 00:30:58,680
+continue with this AI arms race, I think
+
+875
+00:30:56,800 --> 00:31:01,000
+Asia needs to be a very important part
+
+876
+00:30:58,680 --> 00:31:02,480
+of any global investor's toolkit
+
+877
+00:31:01,000 --> 00:31:03,640
+alongside the rest of the world. Like
+
+878
+00:31:02,480 --> 00:31:05,120
+opportunities are going to pop up
+
+879
+00:31:03,640 --> 00:31:07,200
+everywhere, but
+
+880
+00:31:05,120 --> 00:31:08,280
+if you're focused on tech, Asia has to
+
+881
+00:31:07,200 --> 00:31:09,200
+be a part of your playbook, and we're
+
+882
+00:31:08,280 --> 00:31:12,200
+seeing that.
+
+883
+00:31:09,200 --> 00:31:15,120
+>> All right, let's shift to people. So,
+
+884
+00:31:12,200 --> 00:31:18,440
+you're running a a large team across the
+
+885
+00:31:15,120 --> 00:31:20,360
+globe, and these are the frontline folks
+
+886
+00:31:18,440 --> 00:31:22,800
+that are connecting with with clients
+
+887
+00:31:20,360 --> 00:31:24,680
+and trying to deliver the resources.
+
+888
+00:31:22,800 --> 00:31:25,440
+I'm curious again as we
+
+889
+00:31:24,680 --> 00:31:27,480
+uh
+
+890
+00:31:25,440 --> 00:31:29,680
+use change as the basis of our
+
+891
+00:31:27,480 --> 00:31:31,840
+conversation,
+
+892
+00:31:29,680 --> 00:31:35,000
+I'd love to get your thoughts on change
+
+893
+00:31:31,840 --> 00:31:36,720
+in the manner in which you think about
+
+894
+00:31:35,000 --> 00:31:39,120
+recruiting.
+
+895
+00:31:36,720 --> 00:31:40,680
+It's now finding the Ronnie Wexler from
+
+896
+00:31:39,120 --> 00:31:43,000
+2000.
+
+897
+00:31:40,680 --> 00:31:45,760
+So, that's the first one, and then, you
+
+898
+00:31:43,000 --> 00:31:47,880
+know, once an individual is in the
+
+899
+00:31:45,760 --> 00:31:50,480
+organization,
+
+900
+00:31:47,880 --> 00:31:53,760
+maximizing the potential that uh he or
+
+901
+00:31:50,480 --> 00:31:55,440
+she reaches, you know,
+
+902
+00:31:53,760 --> 00:31:56,920
+do really was able to contribute. What
+
+903
+00:31:55,440 --> 00:31:59,320
+is what does that look like? So, so
+
+904
+00:31:56,920 --> 00:32:01,600
+let's first start with recruiting. The
+
+905
+00:31:59,320 --> 00:32:03,120
+world's a lot different than it was 25
+
+906
+00:32:01,600 --> 00:32:04,840
+years ago. It we're mentioning we're
+
+907
+00:32:03,120 --> 00:32:06,120
+talking about AI and
+
+908
+00:32:04,840 --> 00:32:08,840
+the degree to which things are
+
+909
+00:32:06,120 --> 00:32:10,440
+quantitative.
+
+910
+00:32:08,840 --> 00:32:13,240
+Talk to us about how you think about
+
+911
+00:32:10,440 --> 00:32:14,440
+recruiting now versus, you know, a
+
+912
+00:32:13,240 --> 00:32:16,600
+decade ago.
+
+913
+00:32:14,440 --> 00:32:18,400
+>> I think about it in a lot of ways, but
+
+914
+00:32:16,600 --> 00:32:21,880
+but maybe two of the things that just
+
+915
+00:32:18,400 --> 00:32:24,320
+jump off the page at me is getting
+
+916
+00:32:21,880 --> 00:32:26,240
+the entry-level positioning right
+
+917
+00:32:24,320 --> 00:32:27,680
+for a major firm like Barclays is
+
+918
+00:32:26,240 --> 00:32:30,320
+critical.
+
+919
+00:32:27,680 --> 00:32:33,840
+And so, we have internship programs that
+
+920
+00:32:30,320 --> 00:32:35,200
+then feed uh full-time analyst programs
+
+921
+00:32:33,840 --> 00:32:37,640
+that then
+
+922
+00:32:35,200 --> 00:32:39,160
+feed into our ecosystem, and that's
+
+923
+00:32:37,640 --> 00:32:41,520
+incredibly important because this is an
+
+924
+00:32:39,160 --> 00:32:44,040
+apprenticeship culture. And the way you
+
+925
+00:32:41,520 --> 00:32:46,000
+come in, the network you come in with,
+
+926
+00:32:44,040 --> 00:32:47,520
+and the understanding of the firm and
+
+927
+00:32:46,000 --> 00:32:50,080
+the business that you learn in those
+
+928
+00:32:47,520 --> 00:32:52,200
+training programs is critical to hitting
+
+929
+00:32:50,080 --> 00:32:55,440
+the ground running when you
+
+930
+00:32:52,200 --> 00:32:57,480
+enter one of these roles. And so, I take
+
+931
+00:32:55,440 --> 00:32:59,000
+that very seriously. Like,
+
+932
+00:32:57,480 --> 00:33:01,240
+who are we recruiting? Who are we
+
+933
+00:32:59,000 --> 00:33:03,240
+bringing in for the internship program?
+
+934
+00:33:01,240 --> 00:33:05,040
+So, you have to get that right. And I
+
+935
+00:33:03,240 --> 00:33:07,120
+think we do an excellent job at that.
+
+936
+00:33:05,040 --> 00:33:08,960
+And that's also a great opportunity to
+
+937
+00:33:07,120 --> 00:33:11,160
+inculcate people in the culture of the
+
+938
+00:33:08,960 --> 00:33:12,360
+firm and just have them rise through the
+
+939
+00:33:11,160 --> 00:33:14,400
+ranks the right way with the right
+
+940
+00:33:12,360 --> 00:33:16,600
+network.
+
+941
+00:33:14,400 --> 00:33:18,560
+Then it's about lateral recruiting and
+
+942
+00:33:16,600 --> 00:33:20,080
+how you bring in people that make the
+
+943
+00:33:18,560 --> 00:33:23,000
+most sense for your ecosystem that are
+
+944
+00:33:20,080 --> 00:33:25,240
+right for you. In each instance,
+
+945
+00:33:23,000 --> 00:33:26,640
+quality of human being. Do you want to
+
+946
+00:33:25,240 --> 00:33:29,120
+sit next to this person for 12 hours a
+
+947
+00:33:26,640 --> 00:33:30,520
+day? Are they interesting? Are they
+
+948
+00:33:29,120 --> 00:33:31,960
+interested?
+
+949
+00:33:30,520 --> 00:33:34,920
+Those are things that drive a lot for
+
+950
+00:33:31,960 --> 00:33:36,920
+me. And then it's about curiosity.
+
+951
+00:33:34,920 --> 00:33:39,560
+People can learn this industry. People
+
+952
+00:33:36,920 --> 00:33:41,680
+can learn the tasks that go into making
+
+953
+00:33:39,560 --> 00:33:43,320
+you good at these jobs. But the question
+
+954
+00:33:41,680 --> 00:33:45,800
+is, will they want to push outside of
+
+955
+00:33:43,320 --> 00:33:47,240
+that? Will they want to focus on the
+
+956
+00:33:45,800 --> 00:33:49,680
+mega trends in the markets? Will they
+
+957
+00:33:47,240 --> 00:33:52,480
+want to focus on things outside of
+
+958
+00:33:49,680 --> 00:33:54,760
+the core competency of their particular
+
+959
+00:33:52,480 --> 00:33:56,320
+job? Like, those are the people that
+
+960
+00:33:54,760 --> 00:33:58,680
+tend to drive
+
+961
+00:33:56,320 --> 00:34:02,440
+the most outsized change and the most
+
+962
+00:33:58,680 --> 00:34:04,160
+outsized positive sort of expectancy
+
+963
+00:34:02,440 --> 00:34:06,960
+into
+
+964
+00:34:04,160 --> 00:34:08,760
+this ecosystem. And so,
+
+965
+00:34:06,960 --> 00:34:10,440
+those two things are very very very
+
+966
+00:34:08,760 --> 00:34:11,600
+important for me. Like,
+
+967
+00:34:10,440 --> 00:34:13,679
+do you want to sit next to this person
+
+968
+00:34:11,600 --> 00:34:15,720
+for 12 hours a day? And then what's
+
+969
+00:34:13,679 --> 00:34:18,399
+their curiosity quotient?
+
+970
+00:34:15,720 --> 00:34:20,800
+And then, as it relates to senior hiring
+
+971
+00:34:18,399 --> 00:34:22,120
+and lateral hiring,
+
+972
+00:34:20,800 --> 00:34:24,800
+we're on a really interesting journey
+
+973
+00:34:22,120 --> 00:34:26,440
+here. We have a very ascendant firm,
+
+974
+00:34:24,800 --> 00:34:28,280
+ascendant global markets franchise,
+
+975
+00:34:26,440 --> 00:34:30,440
+ascendant global equities business. And
+
+976
+00:34:28,280 --> 00:34:32,360
+so, who are the people that want to be a
+
+977
+00:34:30,440 --> 00:34:34,040
+part of that for the right reasons?
+
+978
+00:34:32,360 --> 00:34:35,679
+Who are the people that want to be part
+
+979
+00:34:34,040 --> 00:34:37,240
+of this journey, want to be able to
+
+980
+00:34:35,679 --> 00:34:39,679
+focus on their clients, want to be able
+
+981
+00:34:37,240 --> 00:34:42,240
+to focus on managing risk if they're on
+
+982
+00:34:39,679 --> 00:34:45,120
+the trading side, want to be focused on
+
+983
+00:34:42,240 --> 00:34:47,800
+building a business and being evaluated
+
+984
+00:34:45,120 --> 00:34:49,200
+in a zone of meritocracy.
+
+985
+00:34:47,800 --> 00:34:51,800
+That's something that's very important
+
+986
+00:34:49,200 --> 00:34:54,679
+to us and we've been able to attract and
+
+987
+00:34:51,800 --> 00:34:55,879
+recruit some unbelievable lateral talent
+
+988
+00:34:54,679 --> 00:34:57,840
+because they believe in what we're
+
+989
+00:34:55,879 --> 00:35:00,440
+doing, they like the culture of
+
+990
+00:34:57,840 --> 00:35:02,960
+collaboration, and they feel like this
+
+991
+00:35:00,440 --> 00:35:05,280
+is the best place to ply their craft and
+
+992
+00:35:02,960 --> 00:35:07,200
+be evaluated with merit.
+
+993
+00:35:05,280 --> 00:35:08,960
+>> And you mentioned this apprenticeship
+
+994
+00:35:07,200 --> 00:35:12,520
+culture as well.
+
+995
+00:35:08,960 --> 00:35:14,640
+And you know, I think of just my own
+
+996
+00:35:12,520 --> 00:35:17,120
+career, you know, having a couple people
+
+997
+00:35:14,640 --> 00:35:19,920
+that have been impactful in in different
+
+998
+00:35:17,120 --> 00:35:21,880
+ways, whether it's on products or on you
+
+999
+00:35:19,920 --> 00:35:24,320
+know, the big picture of
+
+1000
+00:35:21,880 --> 00:35:26,680
+leading a large organization. These
+
+1001
+00:35:24,320 --> 00:35:27,600
+days, and I think this is again, some of
+
+1002
+00:35:26,680 --> 00:35:29,840
+what we're talking about, there's so
+
+1003
+00:35:27,600 --> 00:35:32,440
+much to know, there's so much to learn.
+
+1004
+00:35:29,840 --> 00:35:34,240
+And you can't just be siloed. Right?
+
+1005
+00:35:32,440 --> 00:35:37,160
+It's almost like the salesperson is a
+
+1006
+00:35:34,240 --> 00:35:38,240
+microcosm of the fact that there's very
+
+1007
+00:35:37,160 --> 00:35:39,840
+few,
+
+1008
+00:35:38,240 --> 00:35:40,680
+you know, single strategy hedge funds
+
+1009
+00:35:39,840 --> 00:35:40,840
+anymore.
+
+1010
+00:35:40,680 --> 00:35:42,400
+>> Yeah.
+
+1011
+00:35:40,840 --> 00:35:44,000
+>> You've got to kind of do everything. And
+
+1012
+00:35:42,400 --> 00:35:46,360
+as a salesperson, you kind of have to do
+
+1013
+00:35:44,000 --> 00:35:49,400
+everything as well. Link that to the
+
+1014
+00:35:46,360 --> 00:35:52,400
+apprenticeship culture and how the young
+
+1015
+00:35:49,400 --> 00:35:55,560
+person gets into Barclays and gets
+
+1016
+00:35:52,400 --> 00:35:58,320
+exposure across asset classes, across
+
+1017
+00:35:55,560 --> 00:36:00,000
+different functional disciplines, etc.
+
+1018
+00:35:58,320 --> 00:36:02,240
+>> Sure. Look,
+
+1019
+00:36:00,000 --> 00:36:04,840
+I remember showing up
+
+1020
+00:36:02,240 --> 00:36:06,760
+at work and being told, "Read Barron's
+
+1021
+00:36:04,840 --> 00:36:08,720
+on the weekend. Read the Wall Street
+
+1022
+00:36:06,760 --> 00:36:11,240
+Journal every morning. Read this
+
+1023
+00:36:08,720 --> 00:36:13,120
+research. Focus on these analysts." And
+
+1024
+00:36:11,240 --> 00:36:15,520
+that was what it was like back then.
+
+1025
+00:36:13,120 --> 00:36:18,120
+And now just the the mediums of change,
+
+1026
+00:36:15,520 --> 00:36:19,840
+the speed of delivery has changed. And
+
+1027
+00:36:18,120 --> 00:36:21,840
+so everyone has to figure out what works
+
+1028
+00:36:19,840 --> 00:36:23,400
+for them. Look, they should listen to
+
+1029
+00:36:21,840 --> 00:36:26,520
+the Alpha Exchange.
+
+1030
+00:36:23,400 --> 00:36:28,240
+The podcast mediums are thriving and and
+
+1031
+00:36:26,520 --> 00:36:30,640
+really um
+
+1032
+00:36:28,240 --> 00:36:33,160
+a great place to learn and a great place
+
+1033
+00:36:30,640 --> 00:36:35,720
+to stay ahead of trends like figure out
+
+1034
+00:36:33,160 --> 00:36:37,840
+which podcasts are interesting to you.
+
+1035
+00:36:35,720 --> 00:36:40,160
+We've started a podcast or we have
+
+1036
+00:36:37,840 --> 00:36:42,160
+sister podcasts, one out of research
+
+1037
+00:36:40,160 --> 00:36:44,360
+called the flip side and one out of
+
+1038
+00:36:42,160 --> 00:36:46,600
+markets called the Barclays Brief which
+
+1039
+00:36:44,360 --> 00:36:48,280
+I co-host and we started that a little
+
+1040
+00:36:46,600 --> 00:36:49,880
+bit less than a year ago
+
+1041
+00:36:48,280 --> 00:36:52,320
+and there's great information in there.
+
+1042
+00:36:49,880 --> 00:36:54,320
+It's 10 minutes
+
+1043
+00:36:52,320 --> 00:36:55,840
+every week or every other week.
+
+1044
+00:36:54,320 --> 00:36:58,280
+It's about what we think is the most
+
+1045
+00:36:55,840 --> 00:36:59,920
+topical thing in markets at the time
+
+1046
+00:36:58,280 --> 00:37:02,240
+and it's just an unbelievable kind of
+
+1047
+00:36:59,920 --> 00:37:04,160
+cheat sheet as to
+
+1048
+00:37:02,240 --> 00:37:06,680
+what some senior people in the industry
+
+1049
+00:37:04,160 --> 00:37:08,040
+are curating for everybody to focus on.
+
+1050
+00:37:06,680 --> 00:37:11,000
+So I think the ability to get up to
+
+1051
+00:37:08,040 --> 00:37:12,600
+speed on markets and get up to speed on
+
+1052
+00:37:11,000 --> 00:37:14,240
+everything that matters for how you
+
+1053
+00:37:12,600 --> 00:37:16,600
+allocate capital
+
+1054
+00:37:14,240 --> 00:37:18,080
+is much faster, easier and at your
+
+1055
+00:37:16,600 --> 00:37:19,760
+fingertips today.
+
+1056
+00:37:18,080 --> 00:37:22,840
+So I just encourage everybody to be
+
+1057
+00:37:19,760 --> 00:37:25,000
+curious and to find their own medium and
+
+1058
+00:37:22,840 --> 00:37:28,040
+to figure out what works for them but
+
+1059
+00:37:25,000 --> 00:37:30,360
+not to let this moment slip away because
+
+1060
+00:37:28,040 --> 00:37:32,480
+as our chief operating officer who
+
+1061
+00:37:30,360 --> 00:37:34,840
+handles a lot of our tech mentioned at
+
+1062
+00:37:32,480 --> 00:37:37,160
+our offsite last week
+
+1063
+00:37:34,840 --> 00:37:38,560
+the world is moving
+
+1064
+00:37:37,160 --> 00:37:40,440
+changing by the day.
+
+1065
+00:37:38,560 --> 00:37:42,920
+It's never moved and changed so quickly
+
+1066
+00:37:40,440 --> 00:37:46,200
+from a tech perspective and that is
+
+1067
+00:37:42,920 --> 00:37:47,880
+going to matter for everything markets,
+
+1068
+00:37:46,200 --> 00:37:49,640
+life, personal
+
+1069
+00:37:47,880 --> 00:37:51,120
+and so you have to figure out what your
+
+1070
+00:37:49,640 --> 00:37:53,120
+tool kit is
+
+1071
+00:37:51,120 --> 00:37:55,160
+between the traditional research,
+
+1072
+00:37:53,120 --> 00:37:57,080
+traditional
+
+1073
+00:37:55,160 --> 00:37:59,560
+media and then
+
+1074
+00:37:57,080 --> 00:38:01,920
+everything else out there including
+
+1075
+00:37:59,560 --> 00:38:03,520
+great podcasts like the Alpha Exchange
+
+1076
+00:38:01,920 --> 00:38:05,480
+to just stay ahead of the curve and stay
+
+1077
+00:38:03,520 --> 00:38:07,720
+interested and stay curious and
+
+1078
+00:38:05,480 --> 00:38:09,240
+help find those things that are
+
+1079
+00:38:07,720 --> 00:38:11,480
+going to be defining for you and your
+
+1080
+00:38:09,240 --> 00:38:13,200
+clients and the way you allocate capital
+
+1081
+00:38:11,480 --> 00:38:15,120
+in these changing times.
+
+1082
+00:38:13,200 --> 00:38:16,840
+>> On the Barclays Brief which I'm a
+
+1083
+00:38:15,120 --> 00:38:19,480
+listener to, I've seen you talk about
+
+1084
+00:38:16,840 --> 00:38:21,520
+AI, I've seen you talk about um
+
+1085
+00:38:19,480 --> 00:38:23,880
+certainly the
+
+1086
+00:38:21,520 --> 00:38:25,680
+um credit issues on
+
+1087
+00:38:23,880 --> 00:38:28,240
+private credit, some of the concerns
+
+1088
+00:38:25,680 --> 00:38:31,200
+there, whether they're overblown or not.
+
+1089
+00:38:28,240 --> 00:38:33,360
+How do you wind up thinking about topics
+
+1090
+00:38:31,200 --> 00:38:35,320
+and I can imagine it's also a great
+
+1091
+00:38:33,360 --> 00:38:37,440
+opportunity for
+
+1092
+00:38:35,320 --> 00:38:39,560
+folks at a senior level to to really
+
+1093
+00:38:37,440 --> 00:38:41,800
+collaborate. So it's
+
+1094
+00:38:39,560 --> 00:38:44,200
+it's a it's a benefit to clients, but I
+
+1095
+00:38:41,800 --> 00:38:45,720
+think it's probably also a strong
+
+1096
+00:38:44,200 --> 00:38:47,600
+way of of
+
+1097
+00:38:45,720 --> 00:38:48,760
+you know, collaborating internally.
+
+1098
+00:38:47,600 --> 00:38:51,800
+>> Definitely. Look, for our markets
+
+1099
+00:38:48,760 --> 00:38:54,400
+management team picking that topic each
+
+1100
+00:38:51,800 --> 00:38:55,760
+week is a collective effort.
+
+1101
+00:38:54,400 --> 00:38:56,960
+And [snorts] so there are moments where
+
+1102
+00:38:55,760 --> 00:38:58,440
+the credit markets really matter
+
+1103
+00:38:56,960 --> 00:39:00,760
+disproportionately and they're sending a
+
+1104
+00:38:58,440 --> 00:39:02,640
+signal that's differentiated from other
+
+1105
+00:39:00,760 --> 00:39:04,240
+markets and so
+
+1106
+00:39:02,640 --> 00:39:06,440
+our global head of credit will will call
+
+1107
+00:39:04,240 --> 00:39:08,160
+me and position that and
+
+1108
+00:39:06,440 --> 00:39:09,800
+we'll mobilize a podcast around it.
+
+1109
+00:39:08,160 --> 00:39:11,640
+Similarly, like everybody takes the
+
+1110
+00:39:09,800 --> 00:39:13,080
+intellectual curiosity of it very
+
+1111
+00:39:11,640 --> 00:39:16,600
+seriously
+
+1112
+00:39:13,080 --> 00:39:18,160
+in curating what is the thing that
+
+1113
+00:39:16,600 --> 00:39:20,000
+people will appreciate, that people will
+
+1114
+00:39:18,160 --> 00:39:21,600
+want to tune in and listen to, that will
+
+1115
+00:39:20,000 --> 00:39:22,920
+actually add value, that will also
+
+1116
+00:39:21,600 --> 00:39:25,600
+display our firm and our thought
+
+1117
+00:39:22,920 --> 00:39:27,720
+leadership and a lot of our senior folks
+
+1118
+00:39:25,600 --> 00:39:30,000
+and thought leaders um
+
+1119
+00:39:27,720 --> 00:39:31,520
+in this new medium. And so
+
+1120
+00:39:30,000 --> 00:39:33,920
+look, I take it very seriously. I'm a
+
+1121
+00:39:31,520 --> 00:39:36,240
+total markets junkie, so I kind of live
+
+1122
+00:39:33,920 --> 00:39:39,480
+and breathe these things, but I also
+
+1123
+00:39:36,240 --> 00:39:41,360
+want to put out timely content that
+
+1124
+00:39:39,480 --> 00:39:44,080
+people want to listen to and
+
+1125
+00:39:41,360 --> 00:39:45,520
+want to develop a podcast that the world
+
+1126
+00:39:44,080 --> 00:39:49,360
+finds value in.
+
+1127
+00:39:45,520 --> 00:39:51,040
+>> So let's talk about the products now.
+
+1128
+00:39:49,360 --> 00:39:53,080
+These are also
+
+1129
+00:39:51,040 --> 00:39:54,920
+in constant change.
+
+1130
+00:39:53,080 --> 00:39:58,880
+Quantitative investment strategy as a
+
+1131
+00:39:54,920 --> 00:40:00,640
+business is a substantial growth area
+
+1132
+00:39:58,880 --> 00:40:02,520
+for all of Wall Street and certainly for
+
+1133
+00:40:00,640 --> 00:40:04,240
+Barclays
+
+1134
+00:40:02,520 --> 00:40:05,600
+specifically.
+
+1135
+00:40:04,240 --> 00:40:07,520
+There's
+
+1136
+00:40:05,600 --> 00:40:09,360
+products again like private credit that
+
+1137
+00:40:07,520 --> 00:40:11,360
+are being delivered
+
+1138
+00:40:09,360 --> 00:40:13,200
+in different ways.
+
+1139
+00:40:11,360 --> 00:40:15,400
+There are tokenized products. I mean,
+
+1140
+00:40:13,200 --> 00:40:16,600
+there's all kinds of interesting things
+
+1141
+00:40:15,400 --> 00:40:18,520
+that are
+
+1142
+00:40:16,600 --> 00:40:20,480
+you know, being developed now.
+
+1143
+00:40:18,520 --> 00:40:22,600
+I'd love to just learn a little bit more
+
+1144
+00:40:20,480 --> 00:40:24,200
+about you know, as you've gotten into
+
+1145
+00:40:22,600 --> 00:40:26,440
+this role,
+
+1146
+00:40:24,200 --> 00:40:28,240
+some of the new products that you're
+
+1147
+00:40:26,440 --> 00:40:30,080
+finding interesting by way of your
+
+1148
+00:40:28,240 --> 00:40:32,320
+conversations with clients and and how
+
+1149
+00:40:30,080 --> 00:40:34,640
+you're investing in in growing them.
+
+1150
+00:40:32,320 --> 00:40:36,520
+>> I think we continue to evolve. We
+
+1151
+00:40:34,640 --> 00:40:38,760
+continue to evolve in every realm of the
+
+1152
+00:40:36,520 --> 00:40:41,640
+business, and so
+
+1153
+00:40:38,760 --> 00:40:44,480
+when I think about new products,
+
+1154
+00:40:41,640 --> 00:40:47,400
+it's all about like how can you
+
+1155
+00:40:44,480 --> 00:40:48,960
+access things that are very very hard to
+
+1156
+00:40:47,400 --> 00:40:51,000
+create on your own.
+
+1157
+00:40:48,960 --> 00:40:52,400
+It's this solutions mindset, right? And
+
+1158
+00:40:51,000 --> 00:40:54,160
+and and that
+
+1159
+00:40:52,400 --> 00:40:56,080
+we think about that in the way we apply
+
+1160
+00:40:54,160 --> 00:40:58,720
+our craft in every part of our business,
+
+1161
+00:40:56,080 --> 00:41:00,400
+and our clients really respond to it.
+
+1162
+00:40:58,720 --> 00:41:02,000
+But when I think about how some of these
+
+1163
+00:41:00,400 --> 00:41:04,440
+different
+
+1164
+00:41:02,000 --> 00:41:06,360
+newer parts of the market provide value
+
+1165
+00:41:04,440 --> 00:41:07,680
+to clients, if you think about the
+
+1166
+00:41:06,360 --> 00:41:10,240
+quantitative investment solutions
+
+1167
+00:41:07,680 --> 00:41:12,840
+toolkit, what is that? That's
+
+1168
+00:41:10,240 --> 00:41:14,400
+our IP,
+
+1169
+00:41:12,840 --> 00:41:16,720
+our data,
+
+1170
+00:41:14,400 --> 00:41:19,400
+our academic literature that we sort of
+
+1171
+00:41:16,720 --> 00:41:22,120
+put together to create these strategies
+
+1172
+00:41:19,400 --> 00:41:24,680
+that are hard to create, and then we
+
+1173
+00:41:22,120 --> 00:41:26,680
+deliver them to clients. They basically
+
+1174
+00:41:24,680 --> 00:41:28,920
+get to port not only our IP, but they
+
+1175
+00:41:26,680 --> 00:41:31,840
+get to port our ecosystem and our
+
+1176
+00:41:28,920 --> 00:41:33,680
+infrastructure in implementing them.
+
+1177
+00:41:31,840 --> 00:41:36,000
+And so there's a lot of value in that,
+
+1178
+00:41:33,680 --> 00:41:37,560
+and we we've seen
+
+1179
+00:41:36,000 --> 00:41:39,640
+clients
+
+1180
+00:41:37,560 --> 00:41:41,440
+really like that stuff and ask for more
+
+1181
+00:41:39,640 --> 00:41:43,440
+of it, and so we continue to really
+
+1182
+00:41:41,440 --> 00:41:46,240
+build that out and think about more
+
+1183
+00:41:43,440 --> 00:41:48,040
+products, improving the platform, doing
+
+1184
+00:41:46,240 --> 00:41:50,520
+more bespoke things that are specific to
+
+1185
+00:41:48,040 --> 00:41:52,320
+clients, and that area of the market
+
+1186
+00:41:50,520 --> 00:41:54,200
+just continues to grow, continues to
+
+1187
+00:41:52,320 --> 00:41:55,400
+grow around
+
+1188
+00:41:54,200 --> 00:41:57,040
+the type of risk premium you want to
+
+1189
+00:41:55,400 --> 00:41:59,960
+access,
+
+1190
+00:41:57,040 --> 00:42:02,560
+the type of risk you want to manage,
+
+1191
+00:41:59,960 --> 00:42:05,400
+and also just thinking about the porting
+
+1192
+00:42:02,560 --> 00:42:07,640
+our infrastructure to execute different
+
+1193
+00:42:05,400 --> 00:42:10,040
+trading strategies that are maybe more
+
+1194
+00:42:07,640 --> 00:42:11,680
+cost effective for us to do versus
+
+1195
+00:42:10,040 --> 00:42:14,160
+clients to do on their own.
+
+1196
+00:42:11,680 --> 00:42:17,280
+And so, it's it's like this intersection
+
+1197
+00:42:14,160 --> 00:42:19,680
+of rule-based value chain back and forth
+
+1198
+00:42:17,280 --> 00:42:21,280
+between us and clients, and
+
+1199
+00:42:19,680 --> 00:42:23,680
+it's something that we're actively
+
+1200
+00:42:21,280 --> 00:42:25,160
+investing in and growing, and is a big
+
+1201
+00:42:23,680 --> 00:42:27,440
+part of our business.
+
+1202
+00:42:25,160 --> 00:42:29,840
+And then I think there's
+
+1203
+00:42:27,440 --> 00:42:32,720
+a lot of symbiotic kind of risk transfer
+
+1204
+00:42:29,840 --> 00:42:34,080
+that goes on between us and clients.
+
+1205
+00:42:32,720 --> 00:42:37,360
+Part of running a good business and
+
+1206
+00:42:34,080 --> 00:42:39,120
+running a good ecosystem is making sure
+
+1207
+00:42:37,360 --> 00:42:40,480
+you can recycle risk, and you know the
+
+1208
+00:42:39,120 --> 00:42:41,440
+cost of
+
+1209
+00:42:40,480 --> 00:42:44,360
+getting in and out of different
+
+1210
+00:42:41,440 --> 00:42:46,640
+positions, and so that is starting to be
+
+1211
+00:42:44,360 --> 00:42:48,000
+a bigger thing, um just in general in
+
+1212
+00:42:46,640 --> 00:42:49,320
+the market.
+
+1213
+00:42:48,000 --> 00:42:51,240
+And then
+
+1214
+00:42:49,320 --> 00:42:53,120
+exotic options.
+
+1215
+00:42:51,240 --> 00:42:55,640
+The ability to
+
+1216
+00:42:53,120 --> 00:42:57,240
+hedge multiple outcomes at the same time
+
+1217
+00:42:55,640 --> 00:43:00,000
+with one product.
+
+1218
+00:42:57,240 --> 00:43:02,760
+Coming into the Iran conflict, we put a
+
+1219
+00:43:00,000 --> 00:43:06,240
+lot of clients into different positions
+
+1220
+00:43:02,760 --> 00:43:07,640
+that were oil higher, S&P lower,
+
+1221
+00:43:06,240 --> 00:43:08,800
+and different versions of things that
+
+1222
+00:43:07,640 --> 00:43:11,240
+looked like that. They were just like
+
+1223
+00:43:08,800 --> 00:43:12,480
+really interesting risk management tools
+
+1224
+00:43:11,240 --> 00:43:14,120
+that
+
+1225
+00:43:12,480 --> 00:43:16,440
+they would have been unable to create on
+
+1226
+00:43:14,120 --> 00:43:19,160
+their own in the market. And so, I think
+
+1227
+00:43:16,440 --> 00:43:23,160
+as we continue to live in a world where
+
+1228
+00:43:19,160 --> 00:43:24,920
+multiple truths can be true at once,
+
+1229
+00:43:23,160 --> 00:43:27,240
+oil can be higher, the stock market can
+
+1230
+00:43:24,920 --> 00:43:29,360
+be higher, right? Rates can be higher,
+
+1231
+00:43:27,240 --> 00:43:31,080
+the stock market can be higher. I think
+
+1232
+00:43:29,360 --> 00:43:32,600
+we're continuing to to to break
+
+1233
+00:43:31,080 --> 00:43:34,440
+historical paradigms and break
+
+1234
+00:43:32,600 --> 00:43:36,680
+historical correlations in the way we
+
+1235
+00:43:34,440 --> 00:43:39,200
+think about the interconnectedness of
+
+1236
+00:43:36,680 --> 00:43:42,240
+the world. And so, we have a whole suite
+
+1237
+00:43:39,200 --> 00:43:45,200
+of what we call light exotic that are
+
+1238
+00:43:42,240 --> 00:43:47,720
+dual binaries, uh conditional options,
+
+1239
+00:43:45,200 --> 00:43:50,280
+things like that that help clients hedge
+
+1240
+00:43:47,720 --> 00:43:52,480
+risk or or implement
+
+1241
+00:43:50,280 --> 00:43:54,720
+multivariable, um
+
+1242
+00:43:52,480 --> 00:43:56,840
+bets that they want to make that fit
+
+1243
+00:43:54,720 --> 00:43:58,840
+their portfolio well. So, just the
+
+1244
+00:43:56,840 --> 00:44:00,640
+customization of it all.
+
+1245
+00:43:58,840 --> 00:44:03,440
+Just expect more and more customization
+
+1246
+00:44:00,640 --> 00:44:07,160
+in the intersection of
+
+1247
+00:44:03,440 --> 00:44:09,040
+um sell-side firms and investing clients
+
+1248
+00:44:07,160 --> 00:44:12,000
+to
+
+1249
+00:44:09,040 --> 00:44:13,120
+be more and more partnership oriented in
+
+1250
+00:44:12,000 --> 00:44:15,480
+everything that we do.
+
+1251
+00:44:13,120 --> 00:44:17,080
+>> You did a really great job of describing
+
+1252
+00:44:15,480 --> 00:44:19,480
+the QIS
+
+1253
+00:44:17,080 --> 00:44:22,560
+business and that that framing of
+
+1254
+00:44:19,480 --> 00:44:24,400
+porting your IP, porting your research,
+
+1255
+00:44:22,560 --> 00:44:27,360
+your trading capabilities and allowing
+
+1256
+00:44:24,400 --> 00:44:29,200
+clients to sort of face it directly,
+
+1257
+00:44:27,360 --> 00:44:31,480
+whether it's via swap. Um some of these
+
+1258
+00:44:29,200 --> 00:44:33,680
+things are incredibly complex, but also
+
+1259
+00:44:31,480 --> 00:44:35,240
+very easy to turn on and off.
+
+1260
+00:44:33,680 --> 00:44:36,640
+>> I never thought the QIS would become a
+
+1261
+00:44:35,240 --> 00:44:38,040
+flow product.
+
+1262
+00:44:36,640 --> 00:44:40,760
+And it's it's not for everybody, but it
+
+1263
+00:44:38,040 --> 00:44:42,800
+is for some. Which just goes to show
+
+1264
+00:44:40,760 --> 00:44:44,840
+how how quickly the industry evolves and
+
+1265
+00:44:42,800 --> 00:44:46,840
+changes and
+
+1266
+00:44:44,840 --> 00:44:47,920
+caters to the solutions that the client
+
+1267
+00:44:46,840 --> 00:44:50,920
+base wants.
+
+1268
+00:44:47,920 --> 00:44:52,760
+>> Yeah, listen, I'm a a you know, early uh
+
+1269
+00:44:50,920 --> 00:44:55,320
+entrant into the variance swap business
+
+1270
+00:44:52,760 --> 00:44:58,440
+and I always thought it was so cool that
+
+1271
+00:44:55,320 --> 00:45:01,960
+a client could effectively access a
+
+1272
+00:44:58,440 --> 00:45:04,040
+delta hedged product so cleanly and not
+
+1273
+00:45:01,960 --> 00:45:05,800
+have to do anything and it was really a
+
+1274
+00:45:04,040 --> 00:45:09,080
+tribute to the notion of comparative
+
+1275
+00:45:05,800 --> 00:45:11,080
+advantage where the dealer is just got a
+
+1276
+00:45:09,080 --> 00:45:14,880
+cost advantage to doing so and can pass
+
+1277
+00:45:11,080 --> 00:45:18,040
+that along. QIS is that on steroids. Um
+
+1278
+00:45:14,880 --> 00:45:20,680
+it's an entire derivatives market that's
+
+1279
+00:45:18,040 --> 00:45:22,840
+not lit. It's in the dark. Right? You
+
+1280
+00:45:20,680 --> 00:45:26,520
+see you see a straddle trade on the S&P
+
+1281
+00:45:22,840 --> 00:45:29,920
+500 uh in listed options. You see VIX
+
+1282
+00:45:26,520 --> 00:45:32,760
+options trade. But this entire ecosystem
+
+1283
+00:45:29,920 --> 00:45:34,280
+of very complicated risk,
+
+1284
+00:45:32,760 --> 00:45:37,880
+whether they're on the hedging side or
+
+1285
+00:45:34,280 --> 00:45:39,200
+the carry side, um it's large, but you
+
+1286
+00:45:37,880 --> 00:45:41,200
+can't see it.
+
+1287
+00:45:39,200 --> 00:45:43,600
+And I just wanted you to just
+
+1288
+00:45:41,200 --> 00:45:46,600
+reflect on that because there's a lot of
+
+1289
+00:45:43,600 --> 00:45:48,640
+focus on um positioning.
+
+1290
+00:45:46,600 --> 00:45:50,000
+Right? We all talk about the big collar
+
+1291
+00:45:48,640 --> 00:45:52,280
+that gets rolled and so forth, but
+
+1292
+00:45:50,000 --> 00:45:54,240
+that's really the stuff that we see.
+
+1293
+00:45:52,280 --> 00:45:57,640
+And your uh
+
+1294
+00:45:54,240 --> 00:45:59,400
+world is that, but also this giant QIS
+
+1295
+00:45:57,640 --> 00:46:00,520
+world of things we just can't really
+
+1296
+00:45:59,400 --> 00:46:03,360
+see.
+
+1297
+00:46:00,520 --> 00:46:05,200
+And I'm just curious when you um
+
+1298
+00:46:03,360 --> 00:46:09,360
+you know, think through this lit market
+
+1299
+00:46:05,200 --> 00:46:12,400
+of listed and this dark market of QIS
+
+1300
+00:46:09,360 --> 00:46:13,840
+and the big picture of positioning,
+
+1301
+00:46:12,400 --> 00:46:14,640
+how does that how do you think through
+
+1302
+00:46:13,840 --> 00:46:16,600
+that?
+
+1303
+00:46:14,640 --> 00:46:17,760
+>> I come at it from a place of humility.
+
+1304
+00:46:16,600 --> 00:46:19,600
+Meaning,
+
+1305
+00:46:17,760 --> 00:46:21,680
+as the world becomes more bespoke and
+
+1306
+00:46:19,600 --> 00:46:23,280
+more solutions oriented, more things
+
+1307
+00:46:21,680 --> 00:46:25,320
+sort of end up in this dark market
+
+1308
+00:46:23,280 --> 00:46:27,320
+versus in the visible market. They end
+
+1309
+00:46:25,320 --> 00:46:30,160
+up in the OTC space and the bilateral
+
+1310
+00:46:27,320 --> 00:46:31,320
+OTC space versus exchange cleared and
+
+1311
+00:46:30,160 --> 00:46:32,560
+visible.
+
+1312
+00:46:31,320 --> 00:46:35,000
+And so what does that mean? And that
+
+1313
+00:46:32,560 --> 00:46:37,040
+that that is happening at a time where
+
+1314
+00:46:35,000 --> 00:46:40,000
+the multi-manager AUM unlevered has
+
+1315
+00:46:37,040 --> 00:46:41,560
+grown, the multi-manager AUM levered has
+
+1316
+00:46:40,000 --> 00:46:43,640
+grown a lot.
+
+1317
+00:46:41,560 --> 00:46:45,960
+Different quant investment profiles have
+
+1318
+00:46:43,640 --> 00:46:47,560
+grown a lot. And so
+
+1319
+00:46:45,960 --> 00:46:49,800
+the risk management has become more
+
+1320
+00:46:47,560 --> 00:46:53,960
+immediate in markets
+
+1321
+00:46:49,800 --> 00:46:56,000
+because what do these large alpha
+
+1322
+00:46:53,960 --> 00:46:57,760
+industrial scale players
+
+1323
+00:46:56,000 --> 00:46:59,807
+focus on? Like they they focus on alpha
+
+1324
+00:46:57,760 --> 00:46:59,840
+and they focus on risk management.
+
+1325
+00:46:59,807 --> 00:47:01,480
+>> [snorts]
+
+1326
+00:46:59,840 --> 00:47:03,080
+>> And so a lot of times you'll see the
+
+1327
+00:47:01,480 --> 00:47:05,040
+markets moving
+
+1328
+00:47:03,080 --> 00:47:07,440
+and you can't quite find a headline.
+
+1329
+00:47:05,040 --> 00:47:09,680
+Right? I remember
+
+1330
+00:47:07,440 --> 00:47:11,080
+it'll be two summers ago when we walked
+
+1331
+00:47:09,680 --> 00:47:13,320
+in and all of a sudden there was a lot
+
+1332
+00:47:11,080 --> 00:47:15,600
+of volatility in Japan and the VIX was
+
+1333
+00:47:13,320 --> 00:47:17,520
+printing at very high levels on Monday
+
+1334
+00:47:15,600 --> 00:47:19,720
+morning that
+
+1335
+00:47:17,520 --> 00:47:20,880
+didn't seem to make a lot of sense.
+
+1336
+00:47:19,720 --> 00:47:22,960
+And
+
+1337
+00:47:20,880 --> 00:47:26,320
+it forces you to kind of question
+
+1338
+00:47:22,960 --> 00:47:27,960
+everything and just have a uh uh try try
+
+1339
+00:47:26,320 --> 00:47:30,160
+to triangulate around what's driving
+
+1340
+00:47:27,960 --> 00:47:31,840
+things. And the truth is
+
+1341
+00:47:30,160 --> 00:47:34,800
+you just have to be
+
+1342
+00:47:31,840 --> 00:47:36,840
+humble and diversified and risk managed
+
+1343
+00:47:34,800 --> 00:47:38,560
+appropriately in a world like this
+
+1344
+00:47:36,840 --> 00:47:40,600
+because a lot of the
+
+1345
+00:47:38,560 --> 00:47:42,680
+invisible flow can really affect
+
+1346
+00:47:40,600 --> 00:47:44,760
+markets. And so
+
+1347
+00:47:42,680 --> 00:47:46,240
+I just I I think
+
+1348
+00:47:44,760 --> 00:47:47,560
+the way I think about it and the way we
+
+1349
+00:47:46,240 --> 00:47:50,160
+think about it
+
+1350
+00:47:47,560 --> 00:47:52,800
+is we just have a lot of humility around
+
+1351
+00:47:50,160 --> 00:47:54,960
+the the possibilities within markets
+
+1352
+00:47:52,800 --> 00:47:56,680
+because more and more products are
+
+1353
+00:47:54,960 --> 00:47:57,960
+coming into the ecosystem even if
+
+1354
+00:47:56,680 --> 00:47:59,280
+they're visible.
+
+1355
+00:47:57,960 --> 00:48:01,160
+And they're
+
+1356
+00:47:59,280 --> 00:48:03,200
+very levered, like some of these new ETF
+
+1357
+00:48:01,160 --> 00:48:05,640
+products.
+
+1358
+00:48:03,200 --> 00:48:07,880
+You just you don't know what the risk
+
+1359
+00:48:05,640 --> 00:48:10,320
+management is going to do without
+
+1360
+00:48:07,880 --> 00:48:11,960
+visibility to broader markets in the
+
+1361
+00:48:10,320 --> 00:48:14,440
+moment. And so,
+
+1362
+00:48:11,960 --> 00:48:16,160
+that's how I think about it.
+
+1363
+00:48:14,440 --> 00:48:18,480
+I think about for our what what I tell
+
+1364
+00:48:16,160 --> 00:48:20,560
+our investing clients is you just should
+
+1365
+00:48:18,480 --> 00:48:23,280
+always have dry powder.
+
+1366
+00:48:20,560 --> 00:48:25,720
+Cuz you don't know when some dislocation
+
+1367
+00:48:23,280 --> 00:48:28,200
+is going to occur just based on
+
+1368
+00:48:25,720 --> 00:48:30,360
+positioning or
+
+1369
+00:48:28,200 --> 00:48:31,360
+some issue or liquidation in one place
+
+1370
+00:48:30,360 --> 00:48:33,200
+that
+
+1371
+00:48:31,360 --> 00:48:36,480
+cascades other places because of the
+
+1372
+00:48:33,200 --> 00:48:37,920
+risk management in the industry.
+
+1373
+00:48:36,480 --> 00:48:39,520
+I think it's another piece of the puzzle
+
+1374
+00:48:37,920 --> 00:48:42,200
+that people need to be very focused on.
+
+1375
+00:48:39,520 --> 00:48:43,960
+And I personally spend a lot of time
+
+1376
+00:48:42,200 --> 00:48:46,680
+um thinking about and helping clients
+
+1377
+00:48:43,960 --> 00:48:50,840
+think through in moments of dislocation.
+
+1378
+00:48:46,680 --> 00:48:53,520
+>> You bring up the August 5th of 2024 VIX
+
+1379
+00:48:50,840 --> 00:48:55,880
+event. And it's kind of a butterfly
+
+1380
+00:48:53,520 --> 00:48:57,800
+flapping its wings in Japan.
+
+1381
+00:48:55,880 --> 00:49:00,400
+You know, you get this illiquid session.
+
+1382
+00:48:57,800 --> 00:49:03,080
+I think there was just a giant rally in
+
+1383
+00:49:00,400 --> 00:49:05,480
+the yen after people were just so
+
+1384
+00:49:03,080 --> 00:49:06,960
+offsides on positioning. And then it
+
+1385
+00:49:05,480 --> 00:49:10,520
+flows through to the VIX on an overnight
+
+1386
+00:49:06,960 --> 00:49:12,960
+basis. So, the connectivity is really
+
+1387
+00:49:10,520 --> 00:49:15,000
+interesting. And you've always got to
+
+1388
+00:49:12,960 --> 00:49:17,200
+pay really a close attention to it.
+
+1389
+00:49:15,000 --> 00:49:20,280
+>> Have to pay very close attention.
+
+1390
+00:49:17,200 --> 00:49:21,480
+Humility is the key. And uh look,
+
+1391
+00:49:20,280 --> 00:49:24,120
+again,
+
+1392
+00:49:21,480 --> 00:49:25,920
+signal, noise,
+
+1393
+00:49:24,120 --> 00:49:27,160
+and just being prepared for the
+
+1394
+00:49:25,920 --> 00:49:28,920
+unexpected.
+
+1395
+00:49:27,160 --> 00:49:33,240
+>> So, let's
+
+1396
+00:49:28,920 --> 00:49:37,280
+talk about the team and the new way in
+
+1397
+00:49:33,240 --> 00:49:39,880
+which um sales, trading, research,
+
+1398
+00:49:37,280 --> 00:49:40,880
+structuring, et cetera, interact. I
+
+1399
+00:49:39,880 --> 00:49:42,600
+think
+
+1400
+00:49:40,880 --> 00:49:44,640
+that Barclays is a a very large
+
+1401
+00:49:42,600 --> 00:49:46,960
+organization. You've got a global
+
+1402
+00:49:44,640 --> 00:49:49,360
+footprint. Uh it takes a lot. You
+
+1403
+00:49:46,960 --> 00:49:51,200
+mentioned you used the term engine. Um
+
+1404
+00:49:49,360 --> 00:49:54,280
+and so, in order for the engine to
+
+1405
+00:49:51,200 --> 00:49:56,240
+really work, you've got to synchronize
+
+1406
+00:49:54,280 --> 00:49:58,840
+and optimize the way in which the
+
+1407
+00:49:56,240 --> 00:50:01,680
+different functional titles interact.
+
+1408
+00:49:58,840 --> 00:50:03,680
+Um, I would say that uh from my old days
+
+1409
+00:50:01,680 --> 00:50:05,120
+at uh Bank of America and having
+
+1410
+00:50:03,680 --> 00:50:07,680
+overseen uh
+
+1411
+00:50:05,120 --> 00:50:09,640
+uh a scuffle uh here and there between
+
+1412
+00:50:07,680 --> 00:50:11,080
+sales and trading,
+
+1413
+00:50:09,640 --> 00:50:13,760
+you know, you're you're a sales person
+
+1414
+00:50:11,080 --> 00:50:15,520
+sitting in between two uh parties,
+
+1415
+00:50:13,760 --> 00:50:18,120
+counterparties that sometimes have
+
+1416
+00:50:15,520 --> 00:50:20,240
+disparate interests. Um, and so trying
+
+1417
+00:50:18,120 --> 00:50:22,280
+to create alignment is not always the
+
+1418
+00:50:20,240 --> 00:50:25,440
+easiest thing, but it's critical.
+
+1419
+00:50:22,280 --> 00:50:28,800
+Um, so give us the the the sort of big
+
+1420
+00:50:25,440 --> 00:50:32,120
+picture of the the client you know,
+
+1421
+00:50:28,800 --> 00:50:33,120
+facing businesses um and and how you
+
+1422
+00:50:32,120 --> 00:50:35,040
+bring them together.
+
+1423
+00:50:33,120 --> 00:50:38,240
+>> I think at a very high level, before we
+
+1424
+00:50:35,040 --> 00:50:39,920
+kind of get into the specifics,
+
+1425
+00:50:38,240 --> 00:50:42,800
+it's all about
+
+1426
+00:50:39,920 --> 00:50:44,440
+your culture and your philosophy.
+
+1427
+00:50:42,800 --> 00:50:45,680
+And with us, the client is at the center
+
+1428
+00:50:44,440 --> 00:50:47,320
+of everything.
+
+1429
+00:50:45,680 --> 00:50:48,960
+And so when we think about businesses,
+
+1430
+00:50:47,320 --> 00:50:50,560
+we don't think about sales, trading,
+
+1431
+00:50:48,960 --> 00:50:51,880
+structuring
+
+1432
+00:50:50,560 --> 00:50:53,760
+as it relates to the client. We think
+
+1433
+00:50:51,880 --> 00:50:55,000
+about a team of people working closely
+
+1434
+00:50:53,760 --> 00:50:56,760
+together
+
+1435
+00:50:55,000 --> 00:50:57,575
+to service the client at the highest
+
+1436
+00:50:56,760 --> 00:50:57,640
+level.
+
+1437
+00:50:57,575 --> 00:51:00,640
+>> [snorts]
+
+1438
+00:50:57,640 --> 00:51:03,120
+>> And so our expectation of the way people
+
+1439
+00:51:00,640 --> 00:51:04,640
+behave is that they put the client first
+
+1440
+00:51:03,120 --> 00:51:06,440
+and that they're all bought into the
+
+1441
+00:51:04,640 --> 00:51:08,280
+client, bought into the firm to firm
+
+1442
+00:51:06,440 --> 00:51:09,280
+relationship, and understand the big
+
+1443
+00:51:08,280 --> 00:51:11,480
+picture.
+
+1444
+00:51:09,280 --> 00:51:13,720
+And so just by setting the culture right
+
+1445
+00:51:11,480 --> 00:51:17,560
+at a high level, we've largely been able
+
+1446
+00:51:13,720 --> 00:51:19,000
+to there's disagreements, but
+
+1447
+00:51:17,560 --> 00:51:20,480
+at the end of the day, like we the the
+
+1448
+00:51:19,000 --> 00:51:21,720
+client is our real true north, and
+
+1449
+00:51:20,480 --> 00:51:23,680
+people do the right thing, and I think
+
+1450
+00:51:21,720 --> 00:51:25,200
+that's part of what's helped us grow our
+
+1451
+00:51:23,680 --> 00:51:26,240
+business so significantly in recent
+
+1452
+00:51:25,200 --> 00:51:29,280
+years.
+
+1453
+00:51:26,240 --> 00:51:31,960
+And then like at the desk level,
+
+1454
+00:51:29,280 --> 00:51:33,360
+at the individual sales person, trader
+
+1455
+00:51:31,960 --> 00:51:35,600
+level,
+
+1456
+00:51:33,360 --> 00:51:37,600
+you get what you measure.
+
+1457
+00:51:35,600 --> 00:51:39,320
+So if you get the culture right, and you
+
+1458
+00:51:37,600 --> 00:51:40,880
+make it very clear to people what you
+
+1459
+00:51:39,320 --> 00:51:42,920
+expect of them and where you're trying
+
+1460
+00:51:40,880 --> 00:51:44,320
+to grow, it's amazing. Like we've been
+
+1461
+00:51:42,920 --> 00:51:45,880
+fortunate in some of the places that
+
+1462
+00:51:44,320 --> 00:51:48,360
+we've been trying to grow, custom
+
+1463
+00:51:45,880 --> 00:51:50,520
+baskets being a big part of that,
+
+1464
+00:51:48,360 --> 00:51:53,480
+in highlighting it and setting the right
+
+1465
+00:51:50,520 --> 00:51:53,480
+strategy for it,
+
+1466
+00:51:53,520 --> 00:51:58,720
+and getting the right collaboration,
+
+1467
+00:51:56,840 --> 00:52:00,760
+both in terms of
+
+1468
+00:51:58,720 --> 00:52:02,360
+sales, trading, and the content piece
+
+1469
+00:52:00,760 --> 00:52:03,920
+that goes into it,
+
+1470
+00:52:02,360 --> 00:52:05,440
+we've been able to grow that product
+
+1471
+00:52:03,920 --> 00:52:07,040
+very successfully, and that's another
+
+1472
+00:52:05,440 --> 00:52:09,360
+bespoke product that's very helpful to
+
+1473
+00:52:07,040 --> 00:52:10,960
+clients in implementing risk and hedging
+
+1474
+00:52:09,360 --> 00:52:12,160
+risk. And so,
+
+1475
+00:52:10,960 --> 00:52:14,000
+the irony is like you get what you
+
+1476
+00:52:12,160 --> 00:52:15,480
+measure, and we care a lot about market
+
+1477
+00:52:14,000 --> 00:52:18,000
+share, we care a lot about our client
+
+1478
+00:52:15,480 --> 00:52:21,520
+share of wallet, a lot about being top
+
+1479
+00:52:18,000 --> 00:52:23,000
+five with all of our critical clients um
+
+1480
+00:52:21,520 --> 00:52:25,800
+at a markets level and certainly at an
+
+1481
+00:52:23,000 --> 00:52:28,840
+equities level. And so,
+
+1482
+00:52:25,800 --> 00:52:30,120
+that mindset permeates our business, and
+
+1483
+00:52:28,840 --> 00:52:32,320
+because we got the culture right,
+
+1484
+00:52:30,120 --> 00:52:35,440
+because we don't have a sales versus
+
+1485
+00:52:32,320 --> 00:52:37,080
+trading mentality, I think in order to
+
+1486
+00:52:35,440 --> 00:52:39,240
+survive and thrive, we've had to kind of
+
+1487
+00:52:37,080 --> 00:52:42,360
+get that very right. And so,
+
+1488
+00:52:39,240 --> 00:52:44,320
+uh I can proudly say that I I referee
+
+1489
+00:52:42,360 --> 00:52:46,720
+almost zero sales versus trading death
+
+1490
+00:52:44,320 --> 00:52:49,160
+matches today, and that used to be a big
+
+1491
+00:52:46,720 --> 00:52:51,480
+part of my job 10 or 15 years ago.
+
+1492
+00:52:49,160 --> 00:52:55,400
+>> So, measuring the attribution of a
+
+1493
+00:52:51,480 --> 00:52:57,280
+client on a single desk is never
+
+1494
+00:52:55,400 --> 00:52:59,440
+that straightforward, uh especially when
+
+1495
+00:52:57,280 --> 00:53:02,040
+you deal with derivatives and loss
+
+1496
+00:52:59,440 --> 00:53:04,280
+ratios and so forth. It It can get a
+
+1497
+00:53:02,040 --> 00:53:06,320
+little tricky. But when you do it around
+
+1498
+00:53:04,280 --> 00:53:07,800
+the world and across products, it gets
+
+1499
+00:53:06,320 --> 00:53:09,560
+especially
+
+1500
+00:53:07,800 --> 00:53:11,080
+challenging.
+
+1501
+00:53:09,560 --> 00:53:14,040
+Tell us a little bit about how you think
+
+1502
+00:53:11,080 --> 00:53:17,120
+about attribution from a global
+
+1503
+00:53:14,040 --> 00:53:18,880
+standpoint for a client who's touching
+
+1504
+00:53:17,120 --> 00:53:20,240
+different businesses in different
+
+1505
+00:53:18,880 --> 00:53:22,320
+geographies.
+
+1506
+00:53:20,240 --> 00:53:23,560
+>> This is a multi-variable answer, but I'm
+
+1507
+00:53:22,320 --> 00:53:26,120
+I'm just going to
+
+1508
+00:53:23,560 --> 00:53:27,480
+try to simplify it a little bit.
+
+1509
+00:53:26,120 --> 00:53:29,480
+We want to be top five with all of our
+
+1510
+00:53:27,480 --> 00:53:31,000
+clients in aggregate.
+
+1511
+00:53:29,480 --> 00:53:33,480
+How we get there is less important to
+
+1512
+00:53:31,000 --> 00:53:36,520
+us, right? Like we we want the client to
+
+1513
+00:53:33,480 --> 00:53:38,240
+know how to interact with our ecosystem
+
+1514
+00:53:36,520 --> 00:53:39,362
+in a way that's symbiotic, in a way that
+
+1515
+00:53:38,240 --> 00:53:39,440
+works for them.
+
+1516
+00:53:39,362 --> 00:53:42,320
+>> [snorts]
+
+1517
+00:53:39,440 --> 00:53:44,440
+>> And we want the end result of that to be
+
+1518
+00:53:42,320 --> 00:53:46,600
+be a top-tier counterparty for them. And
+
+1519
+00:53:44,440 --> 00:53:48,520
+so sometimes they'll lean into their
+
+1520
+00:53:46,600 --> 00:53:49,720
+derivatives wallet with you. Sometimes
+
+1521
+00:53:48,520 --> 00:53:51,720
+they'll lean into their prime wallet
+
+1522
+00:53:49,720 --> 00:53:53,120
+with you. Sometimes they'll lean into
+
+1523
+00:53:51,720 --> 00:53:54,520
+their cash wallet with you. They'll lean
+
+1524
+00:53:53,120 --> 00:53:56,120
+into electronic trading. They'll lean
+
+1525
+00:53:54,520 --> 00:53:57,480
+into custom baskets.
+
+1526
+00:53:56,120 --> 00:53:59,280
+For us,
+
+1527
+00:53:57,480 --> 00:54:00,680
+we don't want to be mercenary and we
+
+1528
+00:53:59,280 --> 00:54:02,080
+need this here and this here and this
+
+1529
+00:54:00,680 --> 00:54:03,760
+here and that here.
+
+1530
+00:54:02,080 --> 00:54:05,240
+Now look, sometimes and and we have such
+
+1531
+00:54:03,760 --> 00:54:06,240
+deep partnerships with these clients
+
+1532
+00:54:05,240 --> 00:54:08,840
+that
+
+1533
+00:54:06,240 --> 00:54:10,560
+there are times where
+
+1534
+00:54:08,840 --> 00:54:12,200
+our returns on capital with them aren't
+
+1535
+00:54:10,560 --> 00:54:14,640
+where they need to be. And we let them
+
+1536
+00:54:12,200 --> 00:54:16,520
+know that and we work on the solutions
+
+1537
+00:54:14,640 --> 00:54:18,720
+to get us to the right place to keep the
+
+1538
+00:54:16,520 --> 00:54:20,120
+relationship thriving. But the truth is
+
+1539
+00:54:18,720 --> 00:54:21,640
+we want it to be very easy for clients
+
+1540
+00:54:20,120 --> 00:54:23,800
+to do business with us.
+
+1541
+00:54:21,640 --> 00:54:26,800
+We want to earn a top-tier ranking with
+
+1542
+00:54:23,800 --> 00:54:29,520
+them. We want them to be able to
+
+1543
+00:54:26,800 --> 00:54:32,000
+choose their buckets to get there as
+
+1544
+00:54:29,520 --> 00:54:33,720
+long as they're getting the value from
+
+1545
+00:54:32,000 --> 00:54:36,200
+the service that we provide.
+
+1546
+00:54:33,720 --> 00:54:38,960
+And so the beauty of having a global
+
+1547
+00:54:36,200 --> 00:54:41,000
+cross-product integrated offering
+
+1548
+00:54:38,960 --> 00:54:43,160
+is there's a lot of ways to win.
+
+1549
+00:54:41,000 --> 00:54:44,520
+And there's a lot of ways for clients to
+
+1550
+00:54:43,160 --> 00:54:45,280
+benefit from their relationship with
+
+1551
+00:54:44,520 --> 00:54:47,640
+you.
+
+1552
+00:54:45,280 --> 00:54:49,480
+>> And just with respect to the different
+
+1553
+00:54:47,640 --> 00:54:53,120
+touchpoints you mentioned
+
+1554
+00:54:49,480 --> 00:54:54,520
+prime, cash, electronic trading, you
+
+1555
+00:54:53,120 --> 00:54:56,960
+know, of course the different
+
+1556
+00:54:54,520 --> 00:54:58,320
+derivatives franchises
+
+1557
+00:54:56,960 --> 00:55:01,600
+as well.
+
+1558
+00:54:58,320 --> 00:55:04,320
+What are the means by which folks in the
+
+1559
+00:55:01,600 --> 00:55:07,400
+seats in a in specific
+
+1560
+00:55:04,320 --> 00:55:10,200
+uh areas, whether it's prime or you
+
+1561
+00:55:07,400 --> 00:55:11,640
+know, OTC derivatives out of Japan,
+
+1562
+00:55:10,200 --> 00:55:14,320
+what are there some of the ideas you've
+
+1563
+00:55:11,640 --> 00:55:19,360
+had around bringing them together? Where
+
+1564
+00:55:14,320 --> 00:55:21,360
+you know, we we we all benefit from um
+
+1565
+00:55:19,360 --> 00:55:23,880
+a degree of interaction that builds
+
+1566
+00:55:21,360 --> 00:55:24,760
+trust. How do you How do you start to do
+
+1567
+00:55:23,880 --> 00:55:26,080
+that?
+
+1568
+00:55:24,760 --> 00:55:27,880
+>> If you have all the pieces of the
+
+1569
+00:55:26,080 --> 00:55:29,240
+puzzle, which we do,
+
+1570
+00:55:27,880 --> 00:55:30,640
+you have to tie them together the right
+
+1571
+00:55:29,240 --> 00:55:32,960
+time the right way. We spend a lot of
+
+1572
+00:55:30,640 --> 00:55:35,160
+time on what I call smashing together of
+
+1573
+00:55:32,960 --> 00:55:37,480
+the franchise. Smashing together of
+
+1574
+00:55:35,160 --> 00:55:39,720
+prime and derivatives and cash so that
+
+1575
+00:55:37,480 --> 00:55:42,080
+there are no walls and no silos, and so
+
+1576
+00:55:39,720 --> 00:55:43,560
+that we present the entire ecosystem to
+
+1577
+00:55:42,080 --> 00:55:44,920
+clients the right way.
+
+1578
+00:55:43,560 --> 00:55:46,560
+And then for us,
+
+1579
+00:55:44,920 --> 00:55:47,920
+what I one of our key differentiators,
+
+1580
+00:55:46,560 --> 00:55:50,560
+one that
+
+1581
+00:55:47,920 --> 00:55:52,560
+we created in recent years, is what we
+
+1582
+00:55:50,560 --> 00:55:54,480
+call a tactical strategies team.
+
+1583
+00:55:52,560 --> 00:55:56,400
+So, we have the Barclays Equities
+
+1584
+00:55:54,480 --> 00:55:58,080
+Tactical Strategies team, BETS for
+
+1585
+00:55:56,400 --> 00:55:58,920
+short.
+
+1586
+00:55:58,080 --> 00:56:00,240
+And
+
+1587
+00:55:58,920 --> 00:56:02,520
+>> Just like Bali market.
+
+1588
+00:56:00,240 --> 00:56:03,480
+>> Right. And well, not exactly, but
+
+1589
+00:56:02,520 --> 00:56:06,920
+>> No, I'm just kidding.
+
+1590
+00:56:03,480 --> 00:56:08,960
+>> It's a global team run by um
+
+1591
+00:56:06,920 --> 00:56:11,280
+Alex Altman. And and they just do an
+
+1592
+00:56:08,960 --> 00:56:13,280
+amazing job of helping our clients
+
+1593
+00:56:11,280 --> 00:56:16,720
+navigate the markets inside and out
+
+1594
+00:56:13,280 --> 00:56:20,280
+24/7. They do an amazing job of
+
+1595
+00:56:16,720 --> 00:56:21,880
+delivering signal versus noise
+
+1596
+00:56:20,280 --> 00:56:24,160
+in the market day in and day out,
+
+1597
+00:56:21,880 --> 00:56:26,600
+publishing day in and day out,
+
+1598
+00:56:24,160 --> 00:56:28,360
+and really helping clients focus on what
+
+1599
+00:56:26,600 --> 00:56:30,080
+they need to be focused on in the here
+
+1600
+00:56:28,360 --> 00:56:32,280
+and now. And so, that's been an
+
+1601
+00:56:30,080 --> 00:56:34,560
+unbelievable amplification strategy for
+
+1602
+00:56:32,280 --> 00:56:37,440
+us. And for me, it all starts with the
+
+1603
+00:56:34,560 --> 00:56:40,360
+alpha. It all starts with
+
+1604
+00:56:37,440 --> 00:56:42,280
+are you a significant extension of your
+
+1605
+00:56:40,360 --> 00:56:44,000
+clients' investment process?
+
+1606
+00:56:42,280 --> 00:56:46,120
+And this team has really helped us do
+
+1607
+00:56:44,000 --> 00:56:47,680
+that. And so,
+
+1608
+00:56:46,120 --> 00:56:49,240
+for us, when you think about all of it
+
+1609
+00:56:47,680 --> 00:56:50,560
+in the blender,
+
+1610
+00:56:49,240 --> 00:56:51,720
+the way that you make the world feel
+
+1611
+00:56:50,560 --> 00:56:53,320
+small
+
+1612
+00:56:51,720 --> 00:56:54,960
+is that you get the content right. And
+
+1613
+00:56:53,320 --> 00:56:56,640
+if you get the content and the mind mind
+
+1614
+00:56:54,960 --> 00:56:58,800
+share right with the clients, then it's
+
+1615
+00:56:56,640 --> 00:57:01,000
+very easy for them to come into your
+
+1616
+00:56:58,800 --> 00:57:03,480
+ecosystem in all the different ways to
+
+1617
+00:57:01,000 --> 00:57:04,760
+express those views and to
+
+1618
+00:57:03,480 --> 00:57:07,080
+change their portfolio and their
+
+1619
+00:57:04,760 --> 00:57:09,160
+positioning and around the way the
+
+1620
+00:57:07,080 --> 00:57:11,600
+world's changing. And so, we want to be
+
+1621
+00:57:09,160 --> 00:57:13,840
+at the forefront of that, and I think
+
+1622
+00:57:11,600 --> 00:57:17,000
+I just took the unbelievable debt of
+
+1623
+00:57:13,840 --> 00:57:19,120
+gratitude to Alex and the BETS team.
+
+1624
+00:57:17,000 --> 00:57:21,000
+They've done an amazing job driving our
+
+1625
+00:57:19,120 --> 00:57:22,920
+connectivity to clients
+
+1626
+00:57:21,000 --> 00:57:24,640
+at the CIO level, at the analyst level,
+
+1627
+00:57:22,920 --> 00:57:27,440
+at the trader level, at the treasurer
+
+1628
+00:57:24,640 --> 00:57:29,520
+level, every which way globally.
+
+1629
+00:57:27,440 --> 00:57:33,120
+>> Let's close with two questions, kind of
+
+1630
+00:57:29,520 --> 00:57:36,040
+related. Um one is, as you think about
+
+1631
+00:57:33,120 --> 00:57:37,840
+the challenges that you're up against.
+
+1632
+00:57:36,040 --> 00:57:39,120
+Um, you know, it's incredibly
+
+1633
+00:57:37,840 --> 00:57:41,920
+competitive.
+
+1634
+00:57:39,120 --> 00:57:44,200
+The world in which we live and certainly
+
+1635
+00:57:41,920 --> 00:57:45,920
+the financial market services world in
+
+1636
+00:57:44,200 --> 00:57:47,880
+which we compete.
+
+1637
+00:57:45,920 --> 00:57:51,080
+Um, the the things that you are really
+
+1638
+00:57:47,880 --> 00:57:53,280
+trying to solve for or improve that are
+
+1639
+00:57:51,080 --> 00:57:55,720
+areas of focus. And then I think it's
+
+1640
+00:57:53,280 --> 00:57:57,480
+related as you look forward to your
+
+1641
+00:57:55,720 --> 00:57:58,800
+business plan and and the Barclays
+
+1642
+00:57:57,480 --> 00:58:00,760
+business plan that the things that
+
+1643
+00:57:58,800 --> 00:58:03,080
+you're super excited about. You know,
+
+1644
+00:58:00,760 --> 00:58:06,080
+where you're just excited to
+
+1645
+00:58:03,080 --> 00:58:07,480
+put some resources towards tech.
+
+1646
+00:58:06,080 --> 00:58:10,000
+>> Tech is everything.
+
+1647
+00:58:07,480 --> 00:58:12,640
+And from the board, um,
+
+1648
+00:58:10,000 --> 00:58:14,360
+the CEO on down,
+
+1649
+00:58:12,640 --> 00:58:16,960
+our firm gets that. And so we have a
+
+1650
+00:58:14,360 --> 00:58:18,560
+very large tech budget and we recognize
+
+1651
+00:58:16,960 --> 00:58:20,000
+the importance of getting tech right.
+
+1652
+00:58:18,560 --> 00:58:21,480
+Getting tech right internally is
+
+1653
+00:58:20,000 --> 00:58:22,840
+critical.
+
+1654
+00:58:21,480 --> 00:58:25,640
+Getting tech right in a lot of the
+
+1655
+00:58:22,840 --> 00:58:28,200
+client-facing external mechanisms is
+
+1656
+00:58:25,640 --> 00:58:31,840
+also critical. I'll give you a stat.
+
+1657
+00:58:28,200 --> 00:58:36,000
+On a busy month in Asia,
+
+1658
+00:58:31,840 --> 00:58:38,960
+we do 3.7 million structured products
+
+1659
+00:58:36,000 --> 00:58:42,080
+auto quotes a month.
+
+1660
+00:58:38,960 --> 00:58:42,720
+3.7 million no hands, no touch.
+
+1661
+00:58:42,080 --> 00:58:45,320
+>> Amazing.
+
+1662
+00:58:42,720 --> 00:58:46,680
+>> Comes in via API, price goes out via
+
+1663
+00:58:45,320 --> 00:58:48,160
+API.
+
+1664
+00:58:46,680 --> 00:58:50,280
+And it's only going to get more and more
+
+1665
+00:58:48,160 --> 00:58:52,640
+significant. And the way your tech
+
+1666
+00:58:50,280 --> 00:58:55,640
+represents you to your clients, the way
+
+1667
+00:58:52,640 --> 00:58:58,200
+your tech works internally,
+
+1668
+00:58:55,640 --> 00:59:01,160
+is your architecture simplified? Do you
+
+1669
+00:58:58,200 --> 00:59:03,840
+have single points of entry for sales
+
+1670
+00:59:01,160 --> 00:59:06,040
+people, traders to go into one area and
+
+1671
+00:59:03,840 --> 00:59:08,880
+get everything they need?
+
+1672
+00:59:06,040 --> 00:59:11,360
+Are your systems interoperable? Getting
+
+1673
+00:59:08,880 --> 00:59:12,920
+that right is so critical because and
+
+1674
+00:59:11,360 --> 00:59:14,440
+getting your data right is so critical
+
+1675
+00:59:12,920 --> 00:59:16,720
+because you want to be able to
+
+1676
+00:59:14,440 --> 00:59:18,480
+participate in all of the benefits that
+
+1677
+00:59:16,720 --> 00:59:19,840
+AI is going to bring.
+
+1678
+00:59:18,480 --> 00:59:21,600
+And in order to do that, you need to get
+
+1679
+00:59:19,840 --> 00:59:23,920
+your data layer right. You need to get
+
+1680
+00:59:21,600 --> 00:59:27,520
+your simplification right. And you need
+
+1681
+00:59:23,920 --> 00:59:29,920
+to get the right tech systems in place
+
+1682
+00:59:27,520 --> 00:59:31,840
+internally facing and externally facing
+
+1683
+00:59:29,920 --> 00:59:32,960
+to drive the next leg of of of this
+
+1684
+00:59:31,840 --> 00:59:34,720
+journey.
+
+1685
+00:59:32,960 --> 00:59:37,920
+And people get it. They're investing
+
+1686
+00:59:34,720 --> 00:59:40,000
+heavily. The user experience from
+
+1687
+00:59:37,920 --> 00:59:41,160
+technology drives a lot and we're very
+
+1688
+00:59:40,000 --> 00:59:42,560
+aware of it.
+
+1689
+00:59:41,160 --> 00:59:44,720
+>> Well, Ronnie, it has been an absolute
+
+1690
+00:59:42,560 --> 00:59:46,680
+pleasure to host this conversation. I'm
+
+1691
+00:59:44,720 --> 00:59:50,120
+really glad we had a chance
+
+1692
+00:59:46,680 --> 00:59:52,600
+to do it and uh for my listeners to
+
+1693
+00:59:50,120 --> 00:59:55,480
+learn more about you and the business
+
+1694
+00:59:52,600 --> 00:59:57,120
+plan that uh you're utilizing to grow
+
+1695
+00:59:55,480 --> 00:59:57,880
+the equities franchise at Barclays. So,
+
+1696
+00:59:57,120 --> 00:59:59,480
+thank you.
+
+1697
+00:59:57,880 --> 01:00:01,920
+>> It's been great for me, Dean, as I
+
+1698
+00:59:59,480 --> 01:00:03,560
+mentioned when we got started. Uh I have
+
+1699
+01:00:01,920 --> 01:00:05,520
+a lot of respect, a lot of admiration
+
+1700
+01:00:03,560 --> 01:00:07,600
+for you. I feel very fortunate to be
+
+1701
+01:00:05,520 --> 01:00:10,000
+your friend. I've always admired your
+
+1702
+01:00:07,600 --> 01:00:12,000
+curiosity. I've always appreciated your
+
+1703
+01:00:10,000 --> 01:00:14,840
+mentorship and not just to me. There are
+
+1704
+01:00:12,000 --> 01:00:16,560
+a lot of folks in my cohort uh who you
+
+1705
+01:00:14,840 --> 01:00:18,360
+had a massive impact on their career and
+
+1706
+01:00:16,560 --> 01:00:20,120
+I'm proud to say that I'm one of them.
+
+1707
+01:00:18,360 --> 01:00:22,600
+>> No, that's very kind of you. Very kind.
+
+1708
+01:00:20,120 --> 01:00:22,600
+Thank you.
+

@@ -1,32 +1,23 @@
-# Quant Podcast
+# 量化播客库
 
-量化播客检索、中文资料和研究笔记项目，独立运行，不依赖 AE 或第三方翻译 API。
+## 从这里开始
 
-## 内容
+|入口|用途|
+|---|---|
+|[候选区](candidates/README.md)|18 期推荐候选，决定下一批收录什么|
+|[新增待读](inbox/README.md)|4 期已收录、待阅读的节目|
+|[全部播客](library/README.md)|87 期统一存放，不再区分新库和旧库|
+|[研究笔记](RESEARCH-CATALOG.md)|7 份现有研究笔记|
 
-- [独立 Skill](quant-podcast/SKILL.md) · [安装说明](quant-podcast/INSTALL.md)
-- [原有 83 期播客库](PodcastKit/CATALOG.md)：保留中文讲稿、英文逐字稿及个人资料。
-- [补充播客目录](PodcastLibrary/CATALOG.md)：包含额外一期 Ori Ben-Akiva。
-- [本次新节目筛选](quant-podcasts/LATEST.md)：三期新节目保存在 quant-podcasts/yt-*。
-- [六份研究笔记及实证优先级](RESEARCH-CATALOG.md)。
-- verification/：安装后的资料保全和研究笔记验收记录。
+候选 → 收录到统一库 → 加入待读 → 标为已读。每期只有一份资料，阅读状态和译稿完成度分别记录。
 
-本库共 87 期节目目录（83 期历史库、1 期补充、3 期新增），另有原项目示例。三期新增仅完成下载、中文摘要和原创研究笔记，没有全文译稿；research-archive.json 表示研究资料归档，不等于完整翻译完成。所有研究设计均未回测。研究数据可在其他服务器提供。
+新增三期目前是“中文摘要＋研究笔记”；补充的 Ori Ben-Akiva 一期已有中文讲稿。旧库 83 期阅读状态未记录，不默认已读。
 
-## 获取与安装
+## 安装与维护
 
-视频和语音模型通过 Git LFS 保存。先安装 Git LFS，再克隆：
+- [独立技能与安装说明](quant-podcast/INSTALL.md)：不依赖 AE，不调用第三方翻译 API。
+- 视频和模型由 Git LFS 管理，克隆前安装 Git LFS，克隆后执行 `git lfs pull`。
+- [项目维护约定](AGENTS.md)：新增节目、候选更新和阅读状态维护。
+- tools/legacy 保留原项目工具；docs/history 与 docs/verification 保存历史目录和验收记录。
 
-```sh
-git lfs install
-git clone https://github.com/Avery-Xv/quant-podcast.git
-cd quant-podcast
-git lfs pull
-python3.13 quant-podcast/install_codex.py --upgrade
-```
-
-依赖环境由安装器创建，不提交虚拟环境、缓存或登录凭据。保留 PodcastKit 工具源文件用于原项目兼容；旧名 podcast-to-zh 的技能安装副本不再包含。
-
-## 内容来源
-
-节目及字幕来源见各集文件与原片链接，原始内容权利归对应权利人。项目收录不意味着取得对第三方内容的再许可；本仓库没有为播客内容额外授予开源许可。
+节目及字幕权利归原权利人；收录不为第三方内容额外授予开源许可。

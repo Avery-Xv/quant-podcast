@@ -1,0 +1,818 @@
+{
+  "window": [
+    "2026-08-14",
+    "2026-12-21"
+  ],
+  "candidates": [
+    {
+      "id": "IAo9YK2zS-g",
+      "title": "Hedge Fund Manager Joseph Walsh: Always Play Weaker Players",
+      "channel": "Odds on Open",
+      "date": "2026-10-15",
+      "duration": 5318,
+      "score": 76,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ],
+        "组合与风险": [
+          "drawdown",
+          "portfolio construction",
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "dJE7aUsUn4Q",
+      "title": "270: Amanda Lynam, Chief Credit Strategist in Global Investment Research, Goldman Sachs",
+      "channel": "The Alpha Exchange",
+      "date": "2026-09-23",
+      "duration": 3133,
+      "score": 60,
+      "hits": {
+        "财务与选股": [
+          "fundamentals"
+        ],
+        "组合与风险": [
+          "crowding",
+          "portfolio construction"
+        ]
+      }
+    },
+    {
+      "id": "3lwHdrqYU1E",
+      "title": "Ex-HRT Quant: Every Decision You Make Is a Bet",
+      "channel": "Odds on Open",
+      "date": "2026-12-17",
+      "duration": 4032,
+      "score": 98,
+      "hits": {
+        "量价与微观结构": [
+          "hft",
+          "low-latency",
+          "market makers"
+        ],
+        "组合与风险": [
+          "factor exposure",
+          "factor exposures",
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "GD09t89a6xA",
+      "title": "276: Bruce Darringer, Founder BSD Strategic Advisors",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-04",
+      "duration": 3812,
+      "score": 46,
+      "hits": {
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "zYAYoBNwg1Y",
+      "title": "271: Brij Khurana, Fixed Income Portfolio Manager, Wellington",
+      "channel": "The Alpha Exchange",
+      "date": "2026-10-01",
+      "duration": 3305,
+      "score": 46,
+      "hits": {
+        "组合与风险": [
+          "crowding"
+        ]
+      }
+    },
+    {
+      "id": "UFhgGdoEwIo",
+      "title": "278: Paul Kedrosky, Managing Partner, SK Ventures",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-20",
+      "duration": 3297,
+      "score": 0,
+      "hits": {}
+    },
+    {
+      "id": "uGH08bOB1O0",
+      "title": "280: The Six Stressors",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-27",
+      "duration": 1704,
+      "score": 57,
+      "hits": {
+        "财务与选股": [
+          "valuation"
+        ],
+        "组合与风险": [
+          "crowding"
+        ]
+      }
+    },
+    {
+      "id": "JcYT99SCwp0",
+      "title": "Ex-$6 Billion Fund Manager: You Can Be Right and Still Get Wiped Out",
+      "channel": "Odds on Open",
+      "date": "2026-11-12",
+      "duration": 4199,
+      "score": 89,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency",
+          "market makers",
+          "momentum",
+          "statistical arbitrage"
+        ],
+        "组合与风险": [
+          "crowding",
+          "portfolio construction",
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "57EgAdqUG6o",
+      "title": "What $450M Portfolio Manager Learned From Paul Tudor Jones  · Andrew Perry",
+      "channel": "Chat With Traders",
+      "date": "2026-10-14",
+      "duration": 4670,
+      "score": 56,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "NZbQdnNcrKI",
+      "title": "The Psychology of Losing: Why Winners Add & Losers Hope · Tom Hougaard & David Capablanca",
+      "channel": "Chat With Traders",
+      "date": "2026-11-25",
+      "duration": 4588,
+      "score": 51,
+      "hits": {
+        "财务与选股": [
+          "fundamentally"
+        ]
+      }
+    },
+    {
+      "id": "w7RLrTm9ymw",
+      "title": "EPISODE 268 The Case for Tail Hedging",
+      "channel": "The Alpha Exchange",
+      "date": "2026-09-09",
+      "duration": 2571,
+      "score": 0,
+      "hits": {}
+    },
+    {
+      "id": "c3-j5E9F4OA",
+      "title": "Ex-Goldman MD: \"Credit Markets Move in Step Functions\"",
+      "channel": "Odds on Open",
+      "date": "2026-10-08",
+      "duration": 4939,
+      "score": 0,
+      "hits": {}
+    },
+    {
+      "id": "6lyl7flPOOU",
+      "title": "Why Defense, Not Offense, Makes You a Profitable Trader · Tim Furey",
+      "channel": "Chat With Traders",
+      "date": "2026-09-30",
+      "duration": 4998,
+      "score": 46,
+      "hits": {
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "w68jk884Ocg",
+      "title": "275: Lori Calvasina, Managing Director, Head of US Equity Strategy, RBC Capital Markets",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-02",
+      "duration": 3229,
+      "score": 56,
+      "hits": {
+        "财务与选股": [
+          "earnings",
+          "valuation"
+        ]
+      }
+    },
+    {
+      "id": "A1EvrpyWtB4",
+      "title": "Macro Hedge Fund Manager Alf Peccatiello: Don't Start a Hedge Fund",
+      "channel": "Odds on Open",
+      "date": "2026-12-10",
+      "duration": 4341,
+      "score": 52,
+      "hits": {
+        "组合与风险": [
+          "drawdown"
+        ]
+      }
+    },
+    {
+      "id": "ZC4WFQ3KZ3s",
+      "title": "269: Kimberly Gallant, Global Head of QIS Structuring, CIBC",
+      "channel": "The Alpha Exchange",
+      "date": "2026-09-08",
+      "duration": 3353,
+      "score": 61,
+      "hits": {
+        "模型训练": [
+          "backtest"
+        ],
+        "组合与风险": [
+          "crowding",
+          "risk premia"
+        ]
+      }
+    },
+    {
+      "id": "b9eWDKXB5e4",
+      "title": "Ex-Millenium Quant: It's Never Been Easier to Start a Hedge Fund",
+      "channel": "Odds on Open",
+      "date": "2026-12-03",
+      "duration": 4042,
+      "score": 49,
+      "hits": {
+        "组合与风险": [
+          "crowding"
+        ]
+      }
+    },
+    {
+      "id": "UWDFkMaJXNw",
+      "title": "How Top Prop Traders Find and Scale Their Edge · Jeff Holden",
+      "channel": "Chat With Traders",
+      "date": "2026-09-02",
+      "duration": 5868,
+      "score": 64,
+      "hits": {
+        "量价与微观结构": [
+          "price action"
+        ],
+        "财务与选股": [
+          "profitability"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "hV3JWQAz8jw",
+      "title": "281: Samantha McLemore, Founder and CIO, Patient Capital",
+      "channel": "The Alpha Exchange",
+      "date": "2026-12-11",
+      "duration": 3308,
+      "score": 66,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "组合与风险": [
+          "portfolio construction",
+          "tracking error"
+        ]
+      }
+    },
+    {
+      "id": "EuoTg-wra24",
+      "title": "Ex-SIG Trader: “Volatility is amazing for market makers.”",
+      "channel": "Odds on Open",
+      "date": "2026-11-19",
+      "duration": 3583,
+      "score": 78,
+      "hits": {
+        "量价与微观结构": [
+          "market maker",
+          "market makers",
+          "market making",
+          "microstructure",
+          "order flow"
+        ]
+      }
+    },
+    {
+      "id": "_5bYsyJUx68",
+      "title": "Lucas Schuermann - Swapping Out Perpetual Futures (S7E34)",
+      "channel": "Flirting with Models",
+      "date": "2026-09-14",
+      "duration": 4397,
+      "score": 74,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market depth",
+          "market makers",
+          "order book"
+        ]
+      }
+    },
+    {
+      "id": "neLapYFcNoY",
+      "title": "Retail Trader vs. Hedge Fund Manager: Where Is the Real Alpha?",
+      "channel": "Odds on Open",
+      "date": "2026-09-24",
+      "duration": 5342,
+      "score": 91,
+      "hits": {
+        "量价与微观结构": [
+          "microstructure"
+        ],
+        "模型训练": [
+          "backtests"
+        ],
+        "另类数据": [
+          "alternative data",
+          "llms",
+          "sentiment"
+        ],
+        "组合与风险": [
+          "crowding",
+          "drawdown",
+          "drawdowns",
+          "market-neutral",
+          "portfolio construction",
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "AxzVdJEi8lA",
+      "title": "274: Randy Cohen, Prof of Entrepreneurship & Finance Harvard Business School Co-Founder PEO Partners",
+      "channel": "The Alpha Exchange",
+      "date": "2026-10-28",
+      "duration": 3490,
+      "score": 66,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "财务与选股": [
+          "equity factors",
+          "profitability"
+        ]
+      }
+    },
+    {
+      "id": "XRjztIV1ySA",
+      "title": "267: Ulrike Hoffmann-Burchardi, Chief Investment Officer Americas and Head of Global Equities, UBS",
+      "channel": "The Alpha Exchange",
+      "date": "2026-09-01",
+      "duration": 3450,
+      "score": 64,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ],
+        "组合与风险": [
+          "portfolio construction"
+        ]
+      }
+    },
+    {
+      "id": "3mVzznXgkCo",
+      "title": "I Was the Algorithm Before Algorithms Then I Had to Start Over · Scott Pulcini",
+      "channel": "Chat With Traders",
+      "date": "2026-11-11",
+      "duration": 4326,
+      "score": 58,
+      "hits": {
+        "量价与微观结构": [
+          "order flow"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ]
+      }
+    },
+    {
+      "id": "3vlFMLuH-oM",
+      "title": "Why Your Trading Strategy Might Be Wrong for You · Alex Temiz and Bao Nguyen",
+      "channel": "Chat With Traders",
+      "date": "2026-10-28",
+      "duration": 5456,
+      "score": 64,
+      "hits": {
+        "量价与微观结构": [
+          "momentum"
+        ],
+        "财务与选股": [
+          "stock selection"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "ioYJthseLgk",
+      "title": "Philip & Allan Maymin – Compounding Through Risk, Not Return (S7E35)",
+      "channel": "Flirting with Models",
+      "date": "2026-10-12",
+      "duration": 3881,
+      "score": 56,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency"
+        ],
+        "组合与风险": [
+          "drawdowns"
+        ]
+      }
+    },
+    {
+      "id": "iqEFMb1aKNU",
+      "title": "⁠Greed Makes Markets: Market Making From First Principles With an HFT Quant",
+      "channel": "Odds on Open",
+      "date": "2026-09-03",
+      "duration": 2697,
+      "score": 83,
+      "hits": {
+        "量价与微观结构": [
+          "hft",
+          "high-frequency",
+          "liquidity",
+          "market makers",
+          "market making",
+          "microstructure",
+          "order book"
+        ]
+      }
+    },
+    {
+      "id": "ds4VNf0XHgA",
+      "title": "277: Meredith Whitney, Founder and CEO, Meredith Whitney Advisors",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-09",
+      "duration": 2572,
+      "score": 56,
+      "hits": {
+        "财务与选股": [
+          "accounting",
+          "earnings"
+        ]
+      }
+    },
+    {
+      "id": "E-kC8n9Q1_E",
+      "title": "Ex-Lehman Trader: AI Won't Give You Edge",
+      "channel": "Odds on Open",
+      "date": "2026-10-01",
+      "duration": 3383,
+      "score": 72,
+      "hits": {
+        "量价与微观结构": [
+          "microstructure"
+        ],
+        "模型训练": [
+          "backtesting"
+        ],
+        "另类数据": [
+          "llms"
+        ],
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "-ZTyn55eEXM",
+      "title": "He Started a Quant Fund in His Dorm. Now He's Building the Brokerage for Everything.",
+      "channel": "Odds on Open",
+      "date": "2026-08-21",
+      "duration": 4435,
+      "score": 88,
+      "hits": {
+        "量价与微观结构": [
+          "hft",
+          "liquidity",
+          "market maker",
+          "market makers",
+          "market making"
+        ],
+        "另类数据": [
+          "llms"
+        ],
+        "组合与风险": [
+          "market-neutral"
+        ]
+      }
+    },
+    {
+      "id": "e_M9lbaTPQ0",
+      "title": "22-Year-Old Hedge Fund Manager: How I Raised From America's Wealthiest Families",
+      "channel": "Odds on Open",
+      "date": "2026-08-27",
+      "duration": 3926,
+      "score": 62,
+      "hits": {
+        "量价与微观结构": [
+          "momentum"
+        ],
+        "组合与风险": [
+          "drawdown",
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "yN22ApB0z8s",
+      "title": "266: Tobias Adrian, Director of the Monetary and Capital Markets Department, IMF",
+      "channel": "The Alpha Exchange",
+      "date": "2026-08-21",
+      "duration": 3514,
+      "score": 58,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ],
+        "财务与选股": [
+          "valuation"
+        ]
+      }
+    },
+    {
+      "id": "CF8WNfKX0sw",
+      "title": "Hedge Fund Manager Alix Pasquet: How to Build Sustainable Edge",
+      "channel": "Odds on Open",
+      "date": "2026-09-10",
+      "duration": 5572,
+      "score": 55,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ],
+        "另类数据": [
+          "alt data"
+        ]
+      }
+    },
+    {
+      "id": "sdBhXlC3Vxs",
+      "title": "Semiconductors Quant Trader: AI Is Good Enough to Beat the S&P 500",
+      "channel": "Odds on Open",
+      "date": "2026-09-17",
+      "duration": 3873,
+      "score": 80,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity",
+          "market makers",
+          "market making",
+          "order flow"
+        ],
+        "组合与风险": [
+          "drawdown"
+        ]
+      }
+    },
+    {
+      "id": "W8eV1aPf5Zk",
+      "title": "282: Jim Chanos, President & Founder, Chanos & Company L.P.",
+      "channel": "The Alpha Exchange",
+      "date": "2026-12-17",
+      "duration": 3780,
+      "score": 74,
+      "hits": {
+        "财务与选股": [
+          "accounting",
+          "fundamental",
+          "profitability"
+        ]
+      }
+    },
+    {
+      "id": "8Zii9xl-Md8",
+      "title": "272: Harley Bassman, The Convexity Maven",
+      "channel": "The Alpha Exchange",
+      "date": "2026-10-06",
+      "duration": 3096,
+      "score": 0,
+      "hits": {}
+    },
+    {
+      "id": "7h7QZEtzm-8",
+      "title": "273: Chris Hentemann, Founder and CIO, 400 Capital Management",
+      "channel": "The Alpha Exchange",
+      "date": "2026-10-09",
+      "duration": 3654,
+      "score": 46,
+      "hits": {
+        "组合与风险": [
+          "risk management"
+        ]
+      }
+    },
+    {
+      "id": "ANbO-i3-GxY",
+      "title": "The Man Who Introduced Candlestick Charting to the West · Steve Nison",
+      "channel": "Chat With Traders",
+      "date": "2026-09-16",
+      "duration": 2782,
+      "score": 68,
+      "hits": {
+        "量价与微观结构": [
+          "market makers",
+          "price action"
+        ],
+        "财务与选股": [
+          "fundamentally"
+        ]
+      }
+    },
+    {
+      "id": "JirKNhEYg2s",
+      "title": "Ex-FINRA Regulator Reveals How to Spot Toxic Dilution Before a Stock Dumps · Justin Hibbard",
+      "channel": "Chat With Traders",
+      "date": "2026-12-09",
+      "duration": 2872,
+      "score": 63,
+      "hits": {
+        "模型训练": [
+          "machine learning"
+        ],
+        "财务与选股": [
+          "fundamentals"
+        ]
+      }
+    },
+    {
+      "id": "RgiRLCsZKUw",
+      "title": "Hedge Fund Manager David Orr: Investing is 99% Talent",
+      "channel": "Odds on Open",
+      "date": "2026-10-22",
+      "duration": 4200,
+      "score": 66,
+      "hits": {
+        "量价与微观结构": [
+          "high-frequency",
+          "momentum"
+        ],
+        "组合与风险": [
+          "portfolio construction"
+        ]
+      }
+    },
+    {
+      "id": "C-A9VKh1Uyk",
+      "title": "Welcome to Gas Vegas: Commodities Trading From First Principles With Ex-Goldman Commodities Trader",
+      "channel": "Odds on Open",
+      "date": "2026-11-05",
+      "duration": 3163,
+      "score": 48,
+      "hits": {
+        "财务与选股": [
+          "fundamental"
+        ]
+      }
+    },
+    {
+      "id": "i5dUXg_t1nw",
+      "title": "From Chicago Pit Trader to Robinhood Exec · Steve Quirk",
+      "channel": "Chat With Traders",
+      "date": "2026-08-19",
+      "duration": 2997,
+      "score": 0,
+      "hits": {}
+    },
+    {
+      "id": "8HD8OhGu3yA",
+      "title": "279: Vineer Bhansali, Founder and CIO, LongTail Alpha",
+      "channel": "The Alpha Exchange",
+      "date": "2026-11-21",
+      "duration": 2789,
+      "score": 53,
+      "hits": {
+        "量价与微观结构": [
+          "liquidity"
+        ]
+      }
+    }
+  ],
+  "selected": [
+    {
+      "id": "iqEFMb1aKNU",
+      "tier": "优先",
+      "title": "Annanay Kapila：做市第一性原理",
+      "rationale": "订单簿、公允价、队列优先与逆向选择；适合形成 LV2 执行成本和盘口信号实验。"
+    },
+    {
+      "id": "ioYJthseLgk",
+      "tier": "优先",
+      "title": "Philip & Allan Maymin：通过风险管理改善复利",
+      "rationale": "期权隐含上下行风险与动态配置；可比较期权信息相对历史波动的风险预测增量。"
+    },
+    {
+      "id": "ZC4WFQ3KZ3s",
+      "tier": "优先",
+      "title": "Kimberly Gallant：QIS、风险溢价与拥挤",
+      "rationale": "区分 alpha、风险转移补偿和拥挤；可做 carry/波动率溢价的状态与尾部损失研究。"
+    },
+    {
+      "id": "8HD8OhGu3yA",
+      "tier": "优先",
+      "title": "Vineer Bhansali：离散度、双峰分布与尾部",
+      "rationale": "单股/指数波动及 dispersion 拥挤；适合检验隐含相关性与尾部风险。"
+    },
+    {
+      "id": "AxzVdJEi8lA",
+      "tier": "优先",
+      "title": "Randy Cohen：用公开股票复制私募股权暴露",
+      "rationale": "盈利、估值、现金流、行业与杠杆；适合检验所谓私募收益能被公开因子解释多少。"
+    },
+    {
+      "id": "JirKNhEYg2s",
+      "tier": "优先",
+      "title": "Justin Hibbard：股权供给与稀释风险",
+      "rationale": "把公告中的融资、认股权证与股权供给变化转成风险特征；迁移 A 股须重新映射再融资制度。"
+    },
+    {
+      "id": "sdBhXlC3Vxs",
+      "tier": "优先",
+      "title": "Lihong Wang：期权做市、订单流与相关性冲击",
+      "rationale": "优先研究结构化产品对冲流、良性流量和库存风险；不把标题中的 AI 收益主张当实证。"
+    },
+    {
+      "id": "neLapYFcNoY",
+      "tier": "优先",
+      "title": "Chris Camillo × Tom Costello：另类数据是否真有 alpha",
+      "rationale": "社交信息、搜索趋势与专业投资流程的争论；适合检验信息时间戳、扩散速度与信号衰减。"
+    },
+    {
+      "id": "RgiRLCsZKUw",
+      "tier": "优先",
+      "title": "David Orr：动态因子篮子与组合相关性",
+      "rationale": "动态相关性、定制风险篮子与尾部控制；节目自述收益未经本次独立核验。"
+    },
+    {
+      "id": "3lwHdrqYU1E",
+      "tier": "优先",
+      "title": "Ian Chen：HFT 的容量边界与中频扩展",
+      "rationale": "高频容量、策略扩展、alpha 与 beta 区分；后半创业内容按需阅读。"
+    },
+    {
+      "id": "EuoTg-wra24",
+      "tier": "优先",
+      "title": "Alex Monahan：波动冲击下的期权做市",
+      "rationale": "报价偏移、价差、库存与有毒订单流；重点前半，体育博彩部分与当前主线较远。"
+    },
+    {
+      "id": "W8eV1aPf5Zk",
+      "tier": "优先",
+      "title": "Jim Chanos：财务取证、资本回报与做空风险",
+      "rationale": "会计质量、资本开支、利润与现金流背离；可先做风险排除指标，不假设 A 股可自由做空。"
+    },
+    {
+      "id": "_5bYsyJUx68",
+      "tier": "备选",
+      "title": "Lucas Schuermann：RFQ、流量分层与融资成本",
+      "rationale": "微观结构研究价值高；交易场所与 A 股有差异，优先此期而非同嘉宾 8 月重复主题。"
+    },
+    {
+      "id": "C-A9VKh1Uyk",
+      "tier": "备选",
+      "title": "John Knorring：商品库存与储存约束",
+      "rationale": "库存、基差、天气和能源供需；如果扩展商品期货研究，可升为优先。"
+    },
+    {
+      "id": "8Zii9xl-Md8",
+      "tier": "备选",
+      "title": "Harley Bassman：MOVE 与利率凸性",
+      "rationale": "利率隐含波动、期限与股债联动；偏跨资产风险。"
+    },
+    {
+      "id": "w7RLrTm9ymw",
+      "tier": "备选",
+      "title": "Dean Curnutt：尾部对冲的理由",
+      "rationale": "适合设计尾部保险成本与压力场景比较；避免将宏观观点当择时结论。"
+    },
+    {
+      "id": "b9eWDKXB5e4",
+      "tier": "备选",
+      "title": "Jon Freedman：交易前分析与 AI 研究基础设施",
+      "rationale": "内部数据、交易工具和研究流程；更适合工程流程建设，未必直接生成因子。"
+    },
+    {
+      "id": "JcYT99SCwp0",
+      "tier": "备选",
+      "title": "Roger Ehrenberg：多团队风险预算与危机相关性",
+      "rationale": "风险预算、持有期和危机分散；后半 VC 内容可后置。"
+    }
+  ]
+}

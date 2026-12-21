@@ -1,6 +1,6 @@
 # PodcastKit · 从这里开始
 
-[83 期中英文目录](CATALOG.md) · [Renee Yao 离线示例](example/README.md) · [英文逐字稿](example/transcript.en.md) · [中文访谈](example/LECTURE-NOTES.zh.md)
+[83 期中英文目录](../../docs/history/original-kit-catalog.md) · [Renee Yao 离线示例](example/README.md) · [英文逐字稿](example/transcript.en.md) · [中文访谈](example/LECTURE-NOTES.zh.md)
 
 只阅读时，解压后用 Markdown 阅读器打开 CATALOG.md 即可。library 保留原库正文和附属材料，原 README 中的 AE 命令、相邻仓库链接是历史说明。原库只有 82 份英文 Markdown，Ronnie Wexler 一期用原有 SRT 补齐，来源写在文件头。example 是另存的独立复现实验，和库中一集重复。只有这期含 360p 完整视频。全包可以离线阅读。
 

@@ -1,0 +1,700 @@
+{
+  "episodes": [
+    {
+      "id": "n4JLDt9dqNw",
+      "path": "library/yt-n4JLDt9dqNw",
+      "published": "2026-12-14",
+      "title": "Ori Ben-Akiva 谈如何为下一场量化寒冬做准备（中文讲稿）",
+      "reading_status": "unread",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "ebYPcpQfxmU",
+      "path": "library/yt-ebYPcpQfxmU",
+      "published": "2026-11-26",
+      "title": "Michael Watson：AI 与股票研究流程",
+      "reading_status": "unread",
+      "materials": "summary-and-research"
+    },
+    {
+      "id": "mfut6-Ak_o4",
+      "path": "library/yt-mfut6-Ak_o4",
+      "published": "2026-11-16",
+      "title": "Richard Falk-Wallace：前台风险模型",
+      "reading_status": "unread",
+      "materials": "summary-and-research"
+    },
+    {
+      "id": "0tkTutfc_gQ",
+      "path": "library/yt-0tkTutfc_gQ",
+      "published": "2026-10-29",
+      "title": "Simranjeet Singh：动量、均值回归与交易实现",
+      "reading_status": "unread",
+      "materials": "summary-and-research"
+    },
+    {
+      "id": "Cboz_q1ewas",
+      "path": "library/2026-08-13-ooo-camilo-saravia-prediction-markets",
+      "published": "2026-08-13",
+      "title": "Odds on Open — Camilo Saravia：预测市场对冲基金的边缘所在",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "byV7GtcQGww",
+      "path": "library/2026-08-03-fwm-stacie-mintz-qualitative-quant-factors",
+      "published": "2026-08-03",
+      "title": "Flirting with Models S7E33 — Stacie Mintz：将定性基本面转化为量化因子（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "3LFV27B3A-U",
+      "path": "library/2026-07-30-ooo-suhaimi-zainul-abidi-quantedge",
+      "published": "2026-07-30",
+      "title": "Odds on Open — Suhaimi Zainul-Abidi：亚洲最隐秘的 60 亿美元量化基金 Quantedge",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "fG-pl1mFQVY",
+      "path": "library/2026-07-23-ooo-ying-hua-quantamental",
+      "published": "2026-07-23",
+      "title": "Odds on Open — Ying Hua：量化像 21 点，基本面像扑克",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "fVTepbK7fK8",
+      "path": "library/2026-07-16-ooo-erik-smolinski-retail-vrp",
+      "published": "2026-07-16",
+      "title": "Odds on Open — Erik Smolinski：找 edge 不难，只是它长得不好看",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Kcn7HK45C8w",
+      "path": "library/2026-07-09-ooo-rich-falk-wallace-portfolio-construction",
+      "published": "2026-07-09",
+      "title": "Odds on Open — Rich Falk-Wallace：90% 对冲基金的失败都是组合构建的失败",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "GiP_kNOJeXU",
+      "path": "library/2026-07-06-fwm-ben-wellington-feature-engineering",
+      "published": "2026-07-06",
+      "title": "Flirting with Models S7E32 — Ben Wellington：Two Sigma 的复杂特征工程",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "uqYbVIwCBy4",
+      "path": "library/2026-07-02-ooo-omer-cedar-signal-aggregation",
+      "published": "2026-07-02",
+      "title": "Odds on Open — Omer Cedar：为什么要押注\"信念反转\"，而不是顺着信念走",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "8QNBS-sadLE",
+      "path": "library/2026-06-29-fwm-peter-hecht-portable-alpha",
+      "published": "2026-06-29",
+      "title": "Flirting with Models S7E31 — Peter Hecht：Portable Alpha 与另类资产的融资难题",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "yxsLP55oEgs",
+      "path": "library/2026-06-25-ooo-neel-somani-power-natgas",
+      "published": "2026-06-25",
+      "title": "Odds on Open — Neel Somani：电力,是最不对称的市场",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "J38nDELR8s4",
+      "path": "library/2026-06-20-ooo-victor-haghani-position-sizing",
+      "published": "2026-06-20",
+      "title": "Odds on Open — Victor Haghani：仓位才是投资的生死线",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "FgscC75uzt4",
+      "path": "library/2026-06-04-ooo-dewayne-louis-capital-raising",
+      "published": "2026-06-04",
+      "title": "Odds on Open — DeWayne Louis：为什么筹钱比赚钱更难",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "wlchEZYVgRE",
+      "path": "library/2026-06-02-alpha-exchange-255-ronnie-wexler-equities",
+      "published": "2026-06-02",
+      "title": "股票市场结构与生态 — 卖方视角（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "nRLZ-XwyPyo",
+      "path": "library/2026-05-28-ooo-matt-ober-alt-data",
+      "published": "2026-05-28",
+      "title": "Odds on Open — Matt Ober：另类数据、WorldQuant 工厂与预测市场的下一站",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "eT4iZzJXCyA",
+      "path": "library/2026-05-24-ooo-leigh-drogen-starkiller-defi",
+      "published": "2026-05-24",
+      "title": "Odds on Open — Leigh Drogen：Starkiller Capital 如何在 DeFi 里做出夏普 4 的不相关 Alpha",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "2cV3tRftRic",
+      "path": "library/2026-05-14-ooo-george-livadas-solo-pm",
+      "published": "2026-05-14",
+      "title": "Odds on Open — George Livadas：市场崩盘反而对我的策略有利",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "S1r6Jpdeomk",
+      "path": "library/2026-05-11-fwm-john-gu-crypto-mm-cold-start",
+      "published": "2026-05-11",
+      "title": "Flirting with Models S7E30 — John Gu：加密做市与冷启动问题",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "xI6ncO_bf6U",
+      "path": "library/2026-05-07-ooo-matt-schrager-muni-mm",
+      "published": "2026-05-07",
+      "title": "Odds on Open — Matt Schrager：市政债做市里的「越丑越有 edge」",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "mzdgrDCeozI",
+      "path": "library/2026-04-30-ooo-tom-tudor-no-new-ideas",
+      "published": "2026-04-30",
+      "title": "Odds on Open — Tom：华尔街交易圈15年没有新想法",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "0Ah1sMq6o9w",
+      "path": "library/2026-04-23-ooo-sean-emory-alt-data-inflection",
+      "published": "2026-04-23",
+      "title": "Odds on Open — Sean Emory：另类数据与集中策略跑赢指数之道",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "m9Ay_8B5FFg",
+      "path": "library/2026-04-16-ooo-scott-phillips-crypto-quant",
+      "published": "2026-04-16",
+      "title": "Odds on Open — Scott Phillips：加密里最愚蠢的市场",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "lgDC4200x0U",
+      "path": "library/2026-04-09-ooo-brett-caughran-junior-analyst",
+      "published": "2026-04-09",
+      "title": "Odds on Open — Brett Caughran：AI 时代做初级分析师的黄金窗口",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "IJSg-SrMj18",
+      "path": "library/2026-04-06-fwm-faheem-osman-commodity-qis",
+      "published": "2026-04-06",
+      "title": "Flirting with Models S7E29 — Faheem Osman：商品 QIS，被低估的系统化收益来源？",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Eh8pYEVtDcg",
+      "path": "library/2026-03-27-ooo-matei-zatreanu-genai-fundamental",
+      "published": "2026-03-27",
+      "title": "Odds on Open — Matei Zatreanu：基本面对冲基金如何用生成式 AI 做投研",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "H8oAeS6C5L0",
+      "path": "library/2026-03-13-alpha-exchange-248-kris-abdelmessih-moontower",
+      "published": "2026-03-13",
+      "title": "Alpha Exchange #248 — Kris Abdelmessih (Moontower.ai)（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "_ugul1WyiGU",
+      "path": "library/2026-03-12-ooo-annie-duke-thinking-in-bets",
+      "published": "2026-03-12",
+      "title": "Odds on Open — Annie Duke：思考如同下注，赢家也可能是错的",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "EacHSxUjy78",
+      "path": "library/2026-03-05-ooo-zachary-levitt-multi-manager",
+      "published": "2026-03-05",
+      "title": "Odds on Open — Zachary A. Levitt：25 岁执掌一家多经理对冲基金",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "byEXabVAxus",
+      "path": "library/2026-02-26-ooo-kirk-mckeown-alpha-migration",
+      "published": "2026-02-26",
+      "title": "Odds on Open — Kirk McKeown：Alpha 来自差异化视角",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "w__p7uL5Mtk",
+      "path": "library/2026-02-23-fwm-richard-craib-numerai",
+      "published": "2026-02-23",
+      "title": "Flirting with Models S7E28 — Richard Craib：Numerai 的众包 Alpha（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "z5Jf3i5zPoU",
+      "path": "library/2026-02-19-ooo-alfonso-pecatiello-macro",
+      "published": "2026-02-19",
+      "title": "Odds on Open — Alfonso Pecatiello：德鲁肯米勒式投资错在哪，宏观交易的edge到底是什么",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "MXDozNbr7Js",
+      "path": "library/2026-02-12-ooo-andrew-courtney-sig-mm",
+      "published": "2026-02-12",
+      "title": "Odds on Open — Andrew Courtney：把一切看作一笔赌注",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "B3EG2k6G29M",
+      "path": "library/2026-02-09-fwm-angana-jacob-data-moat",
+      "published": "2026-02-09",
+      "title": "Flirting with Models S7E26 — Angana Jacob：数据才是真正的护城河（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "h9o3gA377Rg",
+      "path": "library/2026-02-05-ooo-sinan-xin-em-tech",
+      "published": "2026-02-05",
+      "title": "Odds on Open — Sinan Xin：新兴市场科技投资的\"边际优势\"与\"危险的信念\"",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "2KHOVOBO19M",
+      "path": "library/2026-01-29-ooo-alix-pasquet-analog-training",
+      "published": "2026-01-29",
+      "title": "Odds on Open — Alix Pasquet：模拟训练——人类 + AI 才能双双跑赢",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "rr6UBXU4iJU",
+      "path": "library/2026-01-22-ooo-claudia-quintela-fund-business",
+      "published": "2026-01-22",
+      "title": "Odds on Open — Cláudia Quintela：为什么20%的对冲基金活不过第一年",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Dnq_IsUsrJY",
+      "path": "library/2026-01-15-ooo-deepak-gurnani-versor-founding",
+      "published": "2026-01-15",
+      "title": "Odds on Open — Deepak Gurnani：从 Investcorp 到 14 亿美元量化基金 Versor 的创业之路",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "uReM9KnXYBw",
+      "path": "library/2026-01-12-ooo-jesse-skaff-multistrat-hiring",
+      "published": "2026-01-12",
+      "title": "Odds on Open — Jesse Skaff：大型多策略基金到底怎么招人（对冲基金人才战争）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Zi5_WrGMpVk",
+      "path": "library/2026-01-12-fwm-moritz-trend-following-spreads",
+      "published": "2026-01-12",
+      "title": "Flirting with Models S7E25 — Trend-Following Spreads（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "NpqZ2QVRhYw",
+      "path": "library/2026-01-12-ooo-david-orr-betting-against-beta",
+      "published": "2026-01-12",
+      "title": "Odds on Open — David Orr：前职业扑克选手如何靠\"做空 Beta\"建起一家对冲基金",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "jtTl_QKxyq4",
+      "path": "library/2025-12-29-fwm-annanay-kapila-perpetual-futures",
+      "published": "2025-12-29",
+      "title": "Flirting with Models S7E24 — Annanay Kapila：永续合约，无处不在，无时不停",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "VdY_bvYphts",
+      "path": "library/2025-12-27-ooo-kris-abdelmessih-sig-hedging",
+      "published": "2025-12-27",
+      "title": "Odds on Open — Kris Abdelmessih：为什么 SIG 不让交易员对冲",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "t1lstZIkAE0",
+      "path": "library/2025-12-26-ooo-annanay-kapila-hft",
+      "published": "2025-12-26",
+      "title": "Odds on Open — Annanay Kapila：高频交易如何变成「最残酷的生意」",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "NiuqPPD1CvI",
+      "path": "library/2025-12-25-ooo-michael-watson-citadel-md",
+      "published": "2025-12-25",
+      "title": "Odds on Open — Michael Watson：Citadel 最年轻 MD，与 Ken Griffin 共事是什么感觉",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "o-bisBqlpqo",
+      "path": "library/2025-12-24-ooo-todd-simkin-sig-poker",
+      "published": "2025-12-24",
+      "title": "Odds on Open — Todd Simkin：Susquehanna 如何用扑克训练顶尖交易员",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "T0pNIIL1NCI",
+      "path": "library/2025-11-20-ooo-john-knorring-natgas-pre-algo",
+      "published": "2025-11-20",
+      "title": "Odds on Open — John Knorring：从高盛天然气交易台，到亲手搭建菲律宾电力市场",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "nmLDggk2q68",
+      "path": "library/2025-11-11-ooo-daniel-xystus-fund-setup",
+      "published": "2025-11-11",
+      "title": "Odds on Open — Daniel Xystus：每一支失败的对冲基金，都栽在这个错误上",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "8Tpdw1OcbS0",
+      "path": "library/2025-11-10-ooo-versor-partners-genai",
+      "published": "2025-11-10",
+      "title": "Odds on Open — Versor 合伙人：AI 驱动的量化边际优势",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "_fn57juEQYE",
+      "path": "library/2025-11-09-ooo-doug-garber-citadel-millennium",
+      "published": "2025-11-09",
+      "title": "Odds on Open — Doug Garber：Citadel 与 Millennium 内部是什么样",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "92yXQLpAFRo",
+      "path": "library/2025-11-08-ooo-alix-pasquet-why-smart-people-lose",
+      "published": "2025-11-08",
+      "title": "Odds on Open — Alix Pasquet：为什么聪明人会亏钱",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "SUDKvKev1Js",
+      "path": "library/2025-11-06-ooo-cory-paddock-power-regime-change",
+      "published": "2025-11-06",
+      "title": "Odds on Open — Cory Paddock：伟大的交易员，知道范式转移什么时候要来了",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Y4nYGpGj0Vs",
+      "path": "library/2025-11-05-ooo-christina-qi-domeyard-databento",
+      "published": "2025-11-05",
+      "title": "Odds on Open — Christina Qi：从宿舍对冲基金到 Databento，自下而上颠覆彭博",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "XEkVYF8tz3A",
+      "path": "library/2025-11-04-ooo-jason-hsu-beyond-sp500",
+      "published": "2025-11-04",
+      "title": "Odds on Open — Jason Hsu：跳出 S&P 500，重新理解 Smart Beta 与市场效率",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "LPQGl6Ju16U",
+      "path": "library/2025-10-14-the-block-gaevoy-wintermute-liquidation",
+      "published": "2025-10-14",
+      "title": "The Block — Evgeny Gaevoy（Wintermute CEO）复盘 $200 亿清算事件",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "3u6qR5snViQ",
+      "path": "library/2025-10-13-fwm-jay-rajamony-beyond-factors",
+      "published": "2025-10-13",
+      "title": "Flirting with Models S7E23 — Jay Rajamony：超越因子，为现代重新构想量化股票",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "njyBkoK2uHg",
+      "path": "library/2025-09-23-ooo-renee-yao-ai-hedge-fund",
+      "published": "2025-09-23",
+      "title": "Odds on Open — Renee Yao：从 Citadel 出走，建起十亿美元级量化对冲基金",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "LH5wO9ywzsk",
+      "path": "library/2025-09-17-ooo-joe-mezrich-sellside-quant",
+      "published": "2025-09-17",
+      "title": "Odds on Open — Joe Mezrich：卖方如何缔造了现代量化金融",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "z2PQFQlGErs",
+      "path": "library/2025-09-15-fwm-antti-ilmanen-return-expectations",
+      "published": "2025-09-15",
+      "title": "Flirting with Models S7E21 — Antti Ilmanen：理解收益预期（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "-jfSjD9rQo8",
+      "path": "library/2025-09-09-ooo-kristine-hochbaum-commodities",
+      "published": "2025-09-09",
+      "title": "Odds on Open — Kristine Engman Hochbaum：优势始于人脉关系",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "VzF-tvz3DAk",
+      "path": "library/2025-09-02-ooo-ernie-chan-genai-risk",
+      "published": "2025-09-02",
+      "title": "Odds on Open — Ernie Chan：用生成式 AI 管理风险，而非预测收益（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "opgCrql4r1Q",
+      "path": "library/2025-09-02-fwm-chris-carrano-practical-factor-models",
+      "published": "2025-09-02",
+      "title": "Flirting with Models S7E20 — Chris Carrano：设计实用的因子模型",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "994x6I-XDos",
+      "path": "library/2025-08-26-ooo-vinesh-jha-quant-quake",
+      "published": "2025-08-26",
+      "title": "Odds on Open — Vinesh Jha：从 Quantquake 到另类数据生意",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "jaGjMiwv8Fs",
+      "path": "library/2025-08-19-ooo-bill-mann-genai-research",
+      "published": "2025-08-19",
+      "title": "Odds on Open — Bill Mann：量化基金将如何用生成式 AI 寻找新的 Edge（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "OoMhgMA2BoM",
+      "path": "library/2025-08-12-ooo-chris-kantos-nlp-alpha",
+      "published": "2025-08-12",
+      "title": "Odds on Open — Chris Kantos：用自然语言处理挖掘 alpha",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "VMYxAsTcmfc",
+      "path": "library/2025-08-05-ooo-grant-stenger-kinetic",
+      "published": "2025-08-05",
+      "title": "Odds on Open — Grant Stenger：量化交易员与 Kinetic 创始人——交易市场就像打扑克",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "y39Zf3GPpxE",
+      "path": "library/2025-07-29-ooo-robert-carver-solo-systematic",
+      "published": "2025-07-29",
+      "title": "Odds on Open — Robert Carver：从 Man AHL 的十亿美元亏损，到一个人的系统化组合",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2025-07-25-signals-threads-daniel-pontecorvo-thermodynamics",
+      "published": "2025-07-25",
+      "title": "Signals and Threads Ep #24 — The Thermodynamics of Trading（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "UmCRYENRp7Y",
+      "path": "library/2025-07-15-ooo-agustin-lebron-laws-of-trading",
+      "published": "2025-07-15",
+      "title": "Odds on Open — Agustin Lebron：如何在市场与人生中找到 Edge",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2025-05-28-signals-threads-ian-henry-building-tools-for-traders",
+      "published": "2025-05-28",
+      "title": "Signals and Threads Ep #23 — Building Tools for Traders（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "xHGKv0Cx7ao",
+      "path": "library/2025-05-13-bell-curve-s9e3-jeff-yan-hyperliquid",
+      "published": "2025-05-13",
+      "title": "Bell Curve S9E3 — Hyperliquid's Bold Vision for DeFi（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "yxqTervPZe8",
+      "path": "library/2024-09-02-fwm-gappy-paleologo-multi-manager",
+      "published": "2024-09-02",
+      "title": "Flirting with Models S7E11 — Giuseppe Paleologo：多经理对冲基金与把简单问题想深（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "cMUzuRzC6GM",
+      "path": "library/2024-02-05-fwm-clayton-gillespie-fundamental-quant-equity",
+      "published": "2024-02-05",
+      "title": "Flirting with Models S7E5 — Clayton Gillespie：基本面视角的量化股票（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "_On7A7-xoyU",
+      "path": "library/2023-12-11-fwm-bin-ren-text2quant",
+      "published": "2023-12-11",
+      "title": "Flirting with Models S7E2 — Bin Ren：text2quant（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2023-11-28-signals-threads-andrew-hunter-performance-engineering",
+      "published": "2023-11-28",
+      "title": "Signals and Threads Ep #18 — Performance Engineering on Hard Mode（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "Fqpgoitfxis",
+      "path": "library/2023-07-03-fwm-pim-van-vliet-low-volatility",
+      "published": "2023-07-03",
+      "title": "Flirting with Models S6E10 — Pim van Vliet：低波动投资深潜（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "r-QaxJgF5kY",
+      "path": "library/2023-06-12-fwm-michele-aghassi-unintended-bets",
+      "published": "2023-06-12",
+      "title": "Flirting with Models S6E7 — Michele Aghassi：到处都是无意暴露",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "ZQguNE5KDd0",
+      "path": "library/2023-05-22-fwm-roni-israelov-hf-factors-vrp",
+      "published": "2023-05-22",
+      "title": "Flirting with Models S6E4 — Roni Israelov：高频因子、波动率风险溢价与重新思考财务建议（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "HqCksxcX49w",
+      "path": "library/2023-05-08-fwm-jeff-yan-hf-crypto-mm-hyperliquid",
+      "published": "2023-05-08",
+      "title": "Flirting with Models S6E2 — Jeff Yan: HF Crypto MM & Hyperliquid（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "IknurQzmVhY",
+      "path": "library/2023-05-02-bell-curve-eugene-chen-lucas-bruder-solana-mev",
+      "published": "2023-05-02",
+      "title": "Bell Curve — Solana's MEV Problem（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2020-10-14-signals-threads-chris-perl-clock-synchronization",
+      "published": "2020-10-14",
+      "title": "Signals and Threads Ep #6 — Clock Synchronization（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2020-09-23-signals-threads-brian-nigito-multicast-markets",
+      "published": "2020-09-23",
+      "title": "Signals and Threads Ep #3 — Multicast and the Markets（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2020-09-09-signals-threads-andy-ray-programmable-hardware",
+      "published": "2020-09-09",
+      "title": "Signals and Threads Ep #1 — Programmable Hardware（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": null,
+      "path": "library/2020-06-10-corecursive-sean-allen-unproven-technology",
+      "published": "2020-06-10",
+      "title": "CoRecursive #055 — Unproven Technology Case Study（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    },
+    {
+      "id": "vIXkEjTGynk",
+      "path": "library/2016-04-28-cwt-049-haim-bodek-exposing-wall-st-cheats",
+      "published": "2016-04-28",
+      "title": "Chat With Traders #049 — Haim Bodek: Exposing the 'Cheats' on Wall St（中文讲稿）",
+      "reading_status": "unknown",
+      "materials": "full-transcript"
+    }
+  ]
+}

@@ -13,7 +13,7 @@
 辅助材料：
 - [video.en.srt](video.en.srt) — 原始字幕（核对原话）
 - [INDEX.md](INDEX.md) — 关键帧 + 时间戳跳转表（想跳着看视频时用）
-- [slides/](slides/) — 全部关键帧 JPG
+- [slides/](slides) — 全部关键帧 JPG
 
 ## 文件清单
 
@@ -24,7 +24,7 @@
 | [video.mp4](video.mp4) | 离线视频，360p |
 | [video.en.srt](video.en.srt) | 英文 ASR 字幕原文（核对原话） |
 | [INDEX.md](INDEX.md) | 关键帧 ↔ 时间戳 ↔ 字幕窗口 |
-| [slides/](slides/) | 106 张关键帧 |
+| [slides/](slides) | 106 张关键帧 |
 
 ## 章节速览
 
